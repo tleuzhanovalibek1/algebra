@@ -585,7 +585,127 @@ aside,.column,.rowtitle,.inside{min-width:0}
 #qstage .qformula,#qstage .qwarn,#qstage .qeRow>div{overflow-wrap:break-word;max-width:100%}
 #qstage input[type=range]{min-height:30px}
 @media(max-width:600px){#qstage .qtitle h1{font-size:1.22rem}.qtitle small{letter-spacing:1.3px}#toc .chapter8 .jumpLesson8{grid-template-columns:37px minmax(0,1fr) 15px;padding:11px 6px;gap:5px}#qstage .eFig .qgrid{max-width:240px}}
-</style><style>@media(max-width:460px){#qstage .jump8 .qback{display:none}#qstage .qbar .qflex{gap:2px}#qstage button.copyLesson{margin-inline:2px}}</style></head>
+</style><style>@media(max-width:460px){#qstage .jump8 .qback{display:none}#qstage .qbar .qflex{gap:2px}#qstage button.copyLesson{margin-inline:2px}}</style><style>
+
+/* Бақылау */
+.ag-covered #main,.ag-covered #screen{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.ag-covered #main :is(input,textarea,[contenteditable=true]){-webkit-user-select:text;user-select:text}
+#ag-water{position:fixed;top:0;left:0;right:0;bottom:0;pointer-events:none;z-index:45;background-repeat:repeat}
+.ag-away #main,.ag-away #viewer,.ag-away #ag-dialog{visibility:hidden}
+.ag-running .top,.ag-running footer,.ag-running #banner{display:none!important}
+.ag-running main.wrap{max-width:900px}
+#qstage .qtabs .ag-control{border:1px solid #c1e9ef9e;background:#bbf3ee1f}
+#qstage .qtabs .ag-control:hover{background:#ffffff38}
+.qtools .ag-control{background:#e0f7f1;color:#076651;border-color:#bde6dc}
+.ag-strip,.ag-between,.ag-actions,.ag-strip button,.ag-hero small,.ag-rules h2,.ag-clock,.ag-clock>span,.ag-book h2,.ag-check,.ag-btn,#ag-dialog header{display:flex;align-items:center;gap:9px}
+.ag-strip,.ag-between,.ag-clock,#ag-dialog header{justify-content:space-between}
+.ag-strip,.ag-between,.ag-actions{flex-wrap:wrap}
+.ag-strip{padding:5px 6px 0;line-height:1.3}
+.ag-strip button,.ag-strip a,.ag-text{color:#51468f;font-size:.84rem;font-weight:650;background:none;border:none;padding:7px 0;text-align:left}
+.ag-strip button:hover,.ag-strip a:hover,.ag-text:hover{text-decoration:underline}
+.ag-strip svg,.ag-clock svg,.ag-rules svg,.ag-book h2 svg,.ag-btn svg{flex:none}
+.ag-strip b{border-radius:9px;background:#e8e6fa;min-width:23px;padding:3px;text-align:center}
+.ag-btn{display:inline-flex;justify-content:center;background:#efedff;color:#4c35c3;font-weight:650;font-size:.925rem;border:1px solid #dfdafb;min-height:44px;line-height:1.35;padding:10px 15px;border-radius:12px;cursor:pointer;max-width:100%;transition:background .15s}
+.ag-btn:not(:disabled):hover{background:#ded9ff}
+.ag-btn:disabled{opacity:.48;cursor:default}
+.ag-btn.ag-primary{background:#5640cf;color:white;border-color:#5640cf}
+.ag-btn.ag-primary:hover{background:#402ba7}
+.ag-wide{width:100%}
+.ag-mini{padding:6px 10px;min-height:33px;font-size:.81rem;gap:5px}
+.ag-cross{font-size:1.42rem;line-height:1;min-height:36px;padding:5px 11px}
+#ag-dialog{margin:auto;width:min(92vw,600px);max-height:86vh;border-radius:22px;border:0;background:white;color:#19203b;box-shadow:0 16px 72px #17124935;padding:0;overflow:auto;line-height:1.55;overscroll-behavior:contain}
+#ag-dialog::backdrop{background:#1716418c}
+#ag-dialog header{position:sticky;top:0;z-index:2;padding:17px 22px;border-bottom:1px solid #e7e6f2;background:#faf9ff;font-size:1.12rem}
+.ag-dialog-content{padding:6px 22px 24px}
+.ag-dialog-content p,.ag-page p,.ag-book p{margin:13px 0}
+.ag-dialog-content h3{font-size:1rem;margin:10px 0}
+.ag-page>.ag-between{margin-bottom:13px}
+.ag-hero,.ag-clock{color:white;background:radial-gradient(ellipse at right top,#745ded,transparent 60%),linear-gradient(115deg,#2b207d,#5544cf);border-radius:22px;padding:clamp(19px,3vw,32px);margin:0 0 20px}
+.ag-hero small{letter-spacing:.07em;font-size:.78rem;font-weight:680;color:#ecebff}
+#qstage .ag-hero h1{font-size:clamp(1.48rem,3.2vw,2.1rem);color:#fff;margin:.4em 0 .24em;line-height:1.24}
+.ag-hero>div{font-weight:550;color:#edebff}
+.ag-setup{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:18px;align-items:start}
+.ag-setup>*{min-width:0}
+#qstage .ag-setup h2,.ag-book h2{margin:0 0 10px;font-size:1.17rem;line-height:1.32}
+.ag-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:18px 0}
+.ag-fields label:first-child{grid-column:1/-1}
+.ag-fields label,.ag-idrow label,.ag-check{font-size:.91rem;font-weight:650}
+.ag-fields select,.ag-idrow input{display:block;appearance:auto;box-sizing:border-box;min-height:46px;width:100%;border:1px solid #d7d7eb;border-radius:11px;background:#fafafe;color:#252249;padding:8px 10px;margin-top:5px;font-size:1rem;font-weight:550}
+.ag-fields select:disabled{opacity:1;background:#f3f3f9;color:#49466b}
+.ag-check{margin:20px 0;cursor:pointer}
+.ag-check input{height:18px;width:18px;accent-color:#5943ce}
+.ag-page small,.ag-book small,.ag-stats small{color:#5e6380;font-size:.835rem}
+.ag-idrow>small{display:block;margin-top:7px}
+.ag-rules p,.ag-teacher p{color:#39425f;font-size:.94rem}
+.ag-rules .ag-note,.ag-page .ag-note,.ag-note{padding:12px 14px;background:#f1f6fc;color:#365375;border-radius:12px;line-height:1.55;font-size:.88rem}
+.ag-rules .ag-note{margin-bottom:0}
+.ag-teacher.qcard{background:#f4f2ff;border-color:#ded9f9}
+#ag-sharemsg,#ag-message{color:#066751;font-size:.88rem;font-weight:600;margin:8px 0 0}
+#ag-err{display:block;color:#ab3c13;font-size:.9rem;margin-top:9px}
+#ag-err:empty,#ag-message:empty,#ag-sharemsg:empty{display:none}
+.ag-clock{position:sticky;top:5px;z-index:9;padding:11px 17px;border-radius:17px;font-weight:650;box-shadow:0 5px 25px #17124912;margin-bottom:10px}
+.ag-clock b{font-weight:500;font-size:.91rem}
+#ag-timer{letter-spacing:.03em;font-size:1.42rem;font-weight:750;font-variant-numeric:tabular-nums}
+.ag-short{color:#ffda91}
+.ag-finish{min-height:36px;padding:7px 13px;border-color:white;background:white;color:#413590}
+.ag-caption{padding:4px 2px;margin:0 0 10px;color:#585678;font-weight:650;font-size:.84rem}
+.ag-caption .ag-btn{margin-left:5px}
+#ag-exam h2{font-size:clamp(1.17rem,2.2vw,1.4rem);line-height:1.55;margin:16px 0 22px}
+#ag-form .ag-actions{margin:24px 0 0;padding-top:17px;border-top:1px solid #ecebf5}
+.ag-skip{background:none;border:0;color:#525a74}
+.ag-map #ag-count{font-weight:650;color:#454166}
+#ag-meter{display:block;width:100%;height:8px;accent-color:#198773;margin:10px 0 16px}
+.ag-pips{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}
+.ag-pip{min-width:40px;min-height:38px;padding:6px;background:#f7f7fc;color:#3c3a60;border:1px solid #dbdbea;border-radius:10px}
+.ag-pip.ag-done,.ag-pass{background:#e3f8f0;color:#09634e;border-color:#a6dfce}
+.ag-pip.ag-current{border:2px solid #5740cc;color:#5132c8}
+.ag-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:20px 0 12px}
+.ag-stats div{background:#f6f5ff;border-radius:12px;padding:13px 10px;text-align:center}
+.ag-stats b,.ag-stats small,.ag-book small{display:block}
+.ag-stats b{color:#4f39be;font-size:1.28rem;font-variant-numeric:tabular-nums}
+.ag-log{padding:0 2px;max-height:245px;overflow:auto;list-style:none}
+.ag-log li{display:flex;align-items:center;gap:12px;border-bottom:1px solid #edecf6;padding:9px 0;font-size:.88rem}
+.ag-log time{color:#64617c}
+.ag-log b{margin-left:auto;white-space:nowrap}
+.ag-review{border-top:1px solid #edecf5;padding:13px 0}
+.ag-review summary{cursor:pointer;font-weight:650}
+.ag-review summary>span:first-child{padding:5px 9px;border-radius:8px;display:inline-block;margin:2px 5px 2px 0}
+.ag-alert{color:#94400b;background:#fff2de}
+.ag-scroll{max-width:100%;overflow:auto;max-height:485px;margin-top:14px}
+.ag-scroll table{border-collapse:collapse;width:100%;min-width:500px;text-align:left;font-size:.9rem}
+.ag-scroll th,.ag-scroll td{padding:10px;border-bottom:1px solid #e3e2f3;overflow-wrap:anywhere}
+.ag-scroll th{background:#f4f2ff;position:sticky;top:0;white-space:nowrap}
+.ag-scroll td:first-child{min-width:95px}
+.ag-scroll td:nth-child(2){min-width:130px}
+@media(max-width:790px){.ag-setup{grid-template-columns:minmax(0,1fr);gap:0}.ag-setup>.qcard{margin-bottom:15px}.ag-hero{margin-bottom:15px}}
+@media(max-width:670px){
+ #qstage .qtabs{display:grid;grid-template-columns:1fr 1.2fr;gap:6px;margin-top:18px}
+ #qstage .qtabs .qbtn{min-width:0;padding:8px 4px;font-size:.83rem;white-space:normal;gap:5px;min-height:40px}
+ #qstage .qtabs svg{width:16px}
+ .ag-strip{padding:4px 0 0;gap:1px}.ag-strip button,.ag-strip a{font-size:.77rem;gap:6px}
+ .ag-hero small{font-size:.72rem}
+ .ag-clock{padding:11px;gap:7px;font-size:.9rem}.ag-clock b{display:none}#ag-timer{font-size:1.18rem}
+ .ag-btn{padding:10px 11px;font-size:.86rem}.ag-mini,.ag-finish{padding:6px 9px;font-size:.78rem}
+ .ag-caption{font-size:.76rem}.ag-caption .ag-btn{margin-left:0;margin-right:5px}
+ #ag-form .ag-actions{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+ .ag-skip{grid-row:2;grid-column:1/-1}
+ .ag-pips{gap:5px}.ag-pip{min-width:36px;min-height:36px;padding:5px}
+ .ag-stats{grid-template-columns:1fr 1fr}
+ .ag-dialog-content{padding:3px 16px 20px}#ag-dialog header{padding:14px 16px}
+ #viewerbar .ag-mini span{display:none}
+}
+@media(max-width:380px){.ag-clock svg,#qstage .qtabs svg{display:none}.ag-caption .ag-btn{font-size:.74rem}.ag-fields label{font-size:.8rem}}
+@media print{.ag-covered #shell,.ag-covered #viewer,.ag-covered #ag-dialog,.ag-covered #ag-water,.ag-covered #toast{display:none!important}}
+
+#ag-water{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,302px),1fr));grid-auto-rows:158px;overflow:hidden;justify-items:center;align-items:center;user-select:none;-webkit-user-select:none}
+#ag-water span{transform:rotate(-20deg);font:650 14px/1.45 Inter,Arial,sans-serif;letter-spacing:.02em;color:#42338a}
+#qstage .ag-hero>small{color:#f0efff}
+.ag-brief{display:none;color:#474665;font-size:.86rem}
+.ag-brief a{color:#4b34bb;font-weight:650;text-decoration:underline}
+@media(max-width:790px){.ag-brief{display:block}}
+@supports not (aspect-ratio:1){.ag-btn,.ag-strip svg,.ag-clock svg,.ag-book svg,.ag-rules svg,.ag-hero svg,.ag-strip span,.ag-log time{margin-right:5px}.ag-pip,.ag-actions .ag-btn{margin-bottom:5px}#ag-exam .qchoices b{margin-right:9px}}
+
+</style></head>
 <body>
 <div id="shell">
 <header class="top"><div class="wrap topin">
@@ -1004,7 +1124,7 @@ aside,.column,.rowtitle,.inside{min-width:0}
  <h2><span class="amath"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" displaystyle="true"><mrow><msup><mi mathvariant="normal">𝑥</mi><mrow><mn>2</mn></mrow></msup><mo lspace="0.175em" rspace="0.175em" stretchy="false">−</mo><mn>8</mn><mi mathvariant="normal">𝑥</mi><mo lspace="0.175em" rspace="0.175em" stretchy="false">+</mo><mn>12</mn><mo lspace="0.235em" rspace="0.235em" stretchy="false">=</mo><mn>0</mn></mrow></math></span> түбірлерін өсу ретімен геометриялық прогрессияның алғашқы екі мүшесі деп ал. Үшінші мүшені тап.</h2><div aria-live="polite" class="qeSolution"><div class="qeRow"><b>1</b><div><span class="amath"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" displaystyle="true"><mrow><mrow><mo lspace="0em" rspace="0em" stretchy="false">(</mo><mrow><mi mathvariant="normal">𝑥</mi><mo lspace="0.175em" rspace="0.175em" stretchy="false">−</mo><mn>2</mn></mrow><mo lspace="0em" rspace="0em" stretchy="false">)</mo></mrow><mrow><mo lspace="0em" rspace="0em" stretchy="false">(</mo><mrow><mi mathvariant="normal">𝑥</mi><mo lspace="0.175em" rspace="0.175em" stretchy="false">−</mo><mn>6</mn></mrow><mo lspace="0em" rspace="0em" stretchy="false">)</mo></mrow></mrow></math><wbr><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" displaystyle="true"><mrow><mo lspace="0.235em" rspace="0.235em" stretchy="false">=</mo><mn>0</mn></mrow></math></wbr></span> болғандықтан, мүшелері 2 және 6.</div></div><div class="qeRow"><b>2</b><div>Еселік <span class="amath afrac"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" displaystyle="true"><mrow><mfrac><mrow><mn>6</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo lspace="0.235em" rspace="0.235em" stretchy="false">=</mo><mn>3</mn></mrow></math></span>.</div></div>
  <div class="qeResult"><strong> Жауабы</strong><div>Үшінші мүше <span class="amath"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" displaystyle="true"><mrow><mn>6</mn><mo lspace="0.15em" rspace="0.15em" stretchy="false">·</mo><mn>3</mn><mo lspace="0.235em" rspace="0.235em" stretchy="false">=</mo><mn>18</mn></mrow></math></span>.</div></div></div>
  </article></div></details></div></div></main>
-<footer class="wrap"><span>Алгебра атласы &nbsp; · &nbsp; 7–9-сыныптар &nbsp; · &nbsp; 6-нұсқа</span><span id="storeHint"></span></footer>
+<footer class="wrap"><span>Алгебра атласы &nbsp; · &nbsp; 7–9-сыныптар &nbsp; · &nbsp; 7-нұсқа</span><span id="storeHint"></span></footer>
 </div>
 <section id="viewer" hidden aria-label="Сабақ терезесі"><div id="viewerbar"></div><div id="screen"></div></section>
 <dialog id="contents"><div class="book-top"><b id="tocTitle">МАЗМҰНЫ</b><button class="ico" id="closeBook" aria-label="Жабу">×</button></div><div id="toc"></div></dialog><dialog id="search" aria-label="Тақырып іздеу"><div class="field"><span id="lens"></span><input id="q" type="search" autocomplete="off" placeholder="Тақырып немесе тарау атауы" aria-label="Тақырып немесе тарау атауы"><button class="ico" id="exit" aria-label="Жабу"></button></div>
@@ -1508,6 +1628,7 @@ function readerBar(){
  let title=t?.section?full(t.section):t?t.label:modules[m][0];
  document.title=title+' · Алгебра атласы';
  $('viewerbar').innerHTML=`<a class="back" href="#${returnPage||keyC(c)}">${icon('layers')}<span>Мазмұн</span></a><div class="crumb"><small>${c.g}-сынып · ${esc(c.name)}</small><b>${esc(title)}</b></div><span class="spacer"></span>${t?fav(t):''}${location.protocol==='https:'?'<button class="ico" data-copy aria-label="Сабақ сілтемесін көшіру" title="Сабақ сілтемесін көшіру">'+icon('chain')+'</button>':''}`;
+ if(Watch.enabled)$('viewerbar').insertAdjacentHTML('beforeend',Watch.mini());
  if(t){write('atlas.last.'+grade,{id:t.id,link:keyM(m)+r})}
 }
 window.atlasStorage={getItem:get,setItem:set};
@@ -1552,7 +1673,7 @@ function openModule(m,r){
  const routeURL=location.protocol==='file:'?'':location.origin+location.pathname+location.hash;
  const safeURL=routeURL.replace(/['"<>\\]/g,c=>'%'+c.charCodeAt(0).toString(16));
  frame.srcdoc=pages[m].split('ATLAS_URL_ESCAPED').join(encodeURIComponent(safeURL)).split('ATLAS_URL_CURRENT').join(safeURL).replace('<head>',()=>'<head>'+script);
- $('screen').replaceChildren(frame);
+ if(Watch.enabled)frame.addEventListener('load',()=>Watch.frame(frame));$('screen').replaceChildren(frame);
  window.scrollTo(0,0);
 }
 let prev='';
@@ -1690,14 +1811,14 @@ function dashboard(c){
  return `<section class="qhome"><div class="qhline"><div class="qflex">${stat()}</div><a class="qsmall" href="#results/${G}">Жетістіктерім →</a></div>
  <div class="qhline"><div><small>${c.n}${G===8&&c.n===6?'*':''}-${G===7?'тарау':'бөлім'} · ${seq.length} сабақ</small><h3>${AtlasMath.heading(full(X[last]))}</h3></div>${link((S.last===last||done(qs(last))?'Жалғастыру':'Сабақты бастау')+' →',go(last),'qmain')}</div>
  <div class="qflex qprogress">${meter(dt,total)}<small>${dt} / ${total}</small></div>
- <div class="qflex qtools">${link(icon('game',18)+' Жұлдыздар жарысы',go(last,'game'))}${link(icon('test',17)+(G===8&&c.n===6?' Қосымша сынақ':' БЖБ-ға дайындық'),go(last,'exam'))}${wrong().length?link('Қателер · '+wrong().length,go(last,'retry'),'qorange'):''}${link('ТЖБ · Жылдық сынақ',go(last,'tests'))}</div></section>`
+ <div class="qflex qtools">${Watch.entry(go(last,'control'))}${link(icon('game',18)+' Жұлдыздар жарысы',go(last,'game'))}${link(icon('test',17)+(G===8&&c.n===6?' Қосымша сынақ':' БЖБ-ға дайындық'),go(last,'exam'))}${wrong().length?link('Қателер · '+wrong().length,go(last,'retry'),'qorange'):''}${link('ТЖБ · Жылдық сынақ',go(last,'tests'))}</div></section>`
 }
 function lessonLine(x){
  const d=done(qs(x.k));
  return `<a id="${rowId(x)}" class="lessonlink" href="${go(x.k)}" aria-label="${esc(full(x))} · Сабақты ашу"><span class="num">${x.k}${G===8&&x.k.startsWith('6.')?'*':''}.</span><span class="rowtitle">${AtlasMath.heading(x.name)}</span>${d?`<span class="donehint">${d===21?'✓ ':''}${d}/21</span>`:''}<span class="enter"><span>Сабақ</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span></a>`
 }
 function results(){
- return `<section class="qhome"><div class="qhline"><h2>${G}-сынып · Жеке жетістіктер</h2><div class="qflex">${stat()}</div></div>
+ return `${Watch.panel(G)}<section class="qhome"><div class="qhline"><h2>${G}-сынып · Жеке жетістіктер</h2><div class="qflex">${stat()}</div></div>
  <div class="qhline"><b>${num('done')} / ${all.length} есеп</b><small>Ең ұзақ серия · ${S.best} &nbsp; Ойындағы жеңіс · ${S.wins}</small></div>${meter(num('done'),all.length)}
  <div class="qbadges">${badgeDefs().map(([a,b,c])=>`<article class="${c?'won':''}">${icon(c?'cup':'mark',20)}<b>${a}</b><small>${b}</small></article>`).join('')}</div>
  <div class="qflex">${wrong().length?link('Қатені түзету · '+wrong().length,go(S.last||ks[0],'retry'),'qorange'):''}${link('Сынақ нәтижелері',go(S.last||ks[0],'tests'))}</div><p class="qmut">Әр есепке бір рет ұпай беріледі. A деңгейі 10 XP, B деңгейі 15 XP, C деңгейі 20 XP. Әр 300 XP сайын деңгейің өседі.</p>
@@ -1709,7 +1830,7 @@ function renderReview(item){
   $('screen').replaceChildren();active=null;$('viewer').hidden=true;$('shell').hidden=false;document.body.classList.remove('reading');prev=keyC(current);
   header();$('banner').hidden=true;document.title=item.name+' · Алгебра атласы';
   $('main').innerHTML=`<div id="qstage"><div class="qbar"><a class="qback" href="${indexJump(item)}">← Бөлімге оралу</a>${stat()}</div>
-  <div class="qtitle"><small>8-СЫНЫП &nbsp; / &nbsp; ҚАЙТАЛАУ</small><h1>${esc(item.name)}</h1></div>
+  <div class="qtitle"><small>8-СЫНЫП &nbsp; / &nbsp; ҚАЙТАЛАУ</small><h1>${esc(item.name)}</h1></div>${Watch.strip("", "review")}
   <div class="qbody"><article class="qcard"><div class="qkicker">${icon('book',18)} Қысқаша көбейту формулалары</div>
   <p>Түбірлер мен квадрат теңдеулерді зерттеу үшін қосындының квадратын және квадраттар айырмасын еске түсір.</p>
   <div class="qformula">${pretty('(a + b)² = a² + 2ab + b²')}<br>${pretty('a² − b² = (a − b)(a + b)')}</div>
@@ -1720,7 +1841,7 @@ function renderReview(item){
  $('screen').replaceChildren();active=null;$('viewer').hidden=true;$('shell').hidden=false;document.body.classList.remove('reading');prev=keyC(current);
  header();$('banner').hidden=true;document.title=item.name+' · Алгебра атласы';
  $('main').innerHTML=`<div id="qstage"><div class="qbar"><a class="qback" href="${indexJump(item)}">← Тарауға оралу</a><div class="qflex">${stat()}</div></div>
- <div class="qtitle"><small>${G}-СЫНЫП &nbsp; / &nbsp; ҚАЙТАЛАУ</small><h1>${esc(item.name)}</h1></div>
+ <div class="qtitle"><small>${G}-СЫНЫП &nbsp; / &nbsp; ҚАЙТАЛАУ</small><h1>${esc(item.name)}</h1></div>${Watch.strip("", "review")}
  <div class="qbody"><article class="qcard"><div class="qkicker">${icon('book',18)} ${pre?'Жай бөлшектерді қосу':'Рационал өрнекті ықшамдау'}</div>
  <p>${pre?'Бөлімдері әртүрлі бөлшектерді қосу үшін оларды ортақ бөлімге келтір. Алымдарын қосып, бөлімін өзгеріссіз қалдыр.':'Алдымен бөлімді нөлге айналдыратын мәнді анықта. Содан кейін алымды көбейткіштерге жіктеп, бөлшекті қысқарт.'}</p>
  <div class="qformula">${pretty(pre?'{a|b} + {c|d} = {ad + bc|bd}   (bd ≠ 0)':'a² − b² = (a − b)(a + b)')}</div>
@@ -1729,6 +1850,17 @@ function renderReview(item){
  window.scrollTo(0,0);return true
 }
 function routeQ(m,k){
+ if(grade===G&&m==='control'){
+  let [cid,...args]=k.split('/');
+  if(X[cid]&&chapterByKey.get(X[cid].id)===current){
+   K=cid;modeQ='control';session=null;locked=false;selected=[];tab=-1;
+   $('screen').replaceChildren();active=null;$('viewer').hidden=true;$('shell').hidden=false;document.body.classList.remove('reading');prev=keyC(current);
+   header();$('banner').hidden=true;document.title='Бақылау · '+full(X[K]);
+   Watch.setup({G,K,go,parts,scopes,label,qs,by,mix,name:full(X[K]),chapter:current.title,correct,number,numeric,solution,pretty,types,
+    present(q,opts,sel){session={list:[q],i:0,opts,kind:'control'};selected=sel.slice();locked=false;return controls(q)},
+    picked(){return selected.slice()},grid,dot},args);return true;
+  }
+ }
  if(grade===G&&m==='review'){
   const row=[current.intro,current.after].find(t=>t&&t.id===k);
   if(row)return renderReview(row);
@@ -1748,7 +1880,8 @@ function draw(scroll=true){
  let x=X[K],inLesson=tab>=0,saved=S.fav.includes(K),title=inLesson?full(x):modeQ==='pairs'?'Жұбын тап · '+x.name:modeQ==='tests'?'Бақылау жұмысына дайындық':session.name;
  let nav=`<div class="qbar">${G>=8?`<div class="jump8"><button class="grade-index" type="button" data-qa="allEight" aria-haspopup="dialog">${icon('list',18)} Барлық 24 сабақ</button><a class="qback" href="${indexJump(x)}">${current.n}-бөлім</a></div>`:`<div class="jump8"><button class="grade-index" type="button" data-qa="allEight">${icon('list',18)} Барлық 48 сабақ</button><a class="qback" href="${indexJump(x)}">${current.n}-тарау</a></div>`}<div class="qflex">${stat()}${/^https?:$/.test(location.protocol)?'<button class="qbtn qicon copyLesson" type="button" data-copy title="Сабақ сілтемесін көшіру" aria-label="Сабақ сілтемесін көшіру">'+icon('chain',18)+'</button>':''}${inLesson?btn(icon('mark',18,saved),'save','','qicon',`aria-label="Таңдаулыға қосу немесе одан алу" aria-pressed="${saved}"`):''}</div></div>`;
  $('main').innerHTML=`<div id="qstage">${nav}<div class="qtitle"><small>${G}-СЫНЫП &nbsp; / &nbsp; ${G===8&&K.startsWith('6.')?'ҚОСЫМША · ':''}${inLesson?'САБАҚ '+(ks.indexOf(K)+1)+' / '+ks.length:'СЫНАҚ'}</small><h1>${AtlasMath.heading(title)}</h1>
- ${inLesson?`<div class="qtabs">${['Теория','Зертхана','Жаттығу'].map((label,i)=>link(icon(['book','lab','pen'][i],18)+label+(i===2?' · '+done(qs(K))+'/21':''),go(K,['learn','lab','task'][i]),tab===i?'qactive':'')).join('')}</div>`:''}</div>
+ ${inLesson?`<div class="qtabs">${['Теория','Зертхана','Жаттығу'].map((label,i)=>link(icon(['book','lab','pen'][i],18)+label+(i===2?' · '+done(qs(K))+'/21':''),go(K,['learn','lab','task'][i]),tab===i?'qactive':'')).join('')}${Watch.entry(go(K,'control'))}</div>`:''}</div>
+ ${Watch.strip(go(K,'control'),modeQ)}
  <div class="qbody">${tab===0?theory():tab===1?laboratory():modeQ==='tests'?testList():modeQ==='pairs'?'<div id="qpairbox">'+pairsView()+'</div>':round()}</div>
  <div class="qbottom">${inLesson?bottom():link('Барлық сынақтар',go(K,'tests'))+link('Нәтижелерім','#results/'+G)}</div></div>`;
  if(scroll)window.scrollTo(0,0)
@@ -2516,8 +2649,428 @@ $('main').addEventListener('click',e=>{if(grade!==G)return;
 });
 return {route:routeQ,dashboard,lessonLine,results,savedRows,all,ks,count:()=>num('done'),tile,go}
 }
+const Watch=(()=>{
+const enabled=typeof document.addEventListener==='function'&&typeof document.documentElement!=='undefined'&&typeof document.createElement==='function';
+const shield=`<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 20 6v5c0 5-3 8.5-8 10.5C7 19.5 4 16 4 11V6Z"/><path d="m8.7 11.8 2.4 2.4 4.8-5"/></svg>`;
+const $w=id=>document.getElementById('ag-'+id), all=sel=>Array.from(document.querySelectorAll(sel));
+const action=(k,title,tone='',value='')=>`<button type="button" class="ag-btn ${tone}" data-ag="${k}" data-value="${esc(value)}">${title}</button>`;
+const keyRun='atlas.guard.run.v1',keyBook='atlas.guard.reports.v1',keyLearn='atlas.guard.study.v1';
+const watches={away:'Бет көрінбеді',screen:'Толық экраннан шықты',copy:'Көшіру әрекеті',paste:'Кірістіру әрекеті',print:'Басып шығару әрекеті',menu:'Мәтін мәзірі',route:'Басқа бетке өту әрекеті',reload:'Жұмысты қайта ашты'};
+let context=null,run=null,study=null,layer='',result=null,historyRows=[];
+let lastBlocked=0,fullWas=false,stopMark=0,stored=true,inMemory={};
+const id=()=>{let v=new Uint32Array(2);if(window.crypto&&window.crypto.getRandomValues)window.crypto.getRandomValues(v);else v=[Date.now(),Math.floor(Math.random()*1e6)];return Array.from(v,n=>n.toString(36).slice(-4).padStart(4,'0')).join('').toUpperCase()};
+function local(key,f=null){try{return JSON.parse(sessionStorage.getItem(key))||inMemory[key]||f}catch{return inMemory[key]||f}}
+function keep(key,obj){inMemory[key]=obj;try{if(obj)sessionStorage.setItem(key,JSON.stringify(obj));else sessionStorage.removeItem(key)}catch{stored=false}}
+function persist(){if(run)keep(keyRun,run);else if(study)keep(keyLearn,study)}
+function fresh(){return {code:id(),started:Date.now(),events:[],leaves:0,ms:0,full:0,blocked:0,away:0}}
+const live=()=>run||study, time=(v)=>new Date(v).toLocaleTimeString('kk-KZ',{hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});
+const stamp=t=>new Date(t).toLocaleDateString('kk-KZ')+' · '+time(t);
+const duration=ms=>{let sec=Math.max(0,Math.floor(ms/1000));return [Math.floor(sec/60),sec%60].map(n=>String(n).padStart(2,'0')).join(':')};
+function entry(url){return `<a class="qbtn ag-control" href="${url}">${shield} Бақылау</a>`}
+function mini(){return action('status',shield+' <span>Қорғаныс</span>','ag-mini')}
+function strip(url,mode){
+ let opt=['exam','term1','term2','term3','term4','year'].includes(mode)?mode:'';
+ return `<div class="ag-strip"><button type="button" data-ag="status">${shield}<span>Көшіру шектелген · Беттен шығу тіркеледі</span><b data-ag-count>${live()?.leaves||0}</b></button>${!url||['learn','lab','task'].includes(mode)?'':`<a href="${url+(opt?'/'+opt:'')}">Бақылау →</a>`}</div>`
+}
+function blockState(on){
+ if(!enabled)return;
+ document.body.classList.toggle('ag-covered',on);
+ const water=$w('water');if(!water)return;
+ water.innerHTML='';water.hidden=!on;
+ if(!on)return;
+ let s=live(),label=`${run?'№ '+s.code:'ID '+s.code}  ·  ${time(s.started).slice(0,5)}`;
+ water.innerHTML=('<span>'+esc(label)+'</span>').repeat(180);water.style.opacity=run?'.118':'.062';
+
+}
+function change(hash,m){
+ if(!enabled)return;
+ if(layer)close();
+ let bits=hash.split('/'),key=bits.slice(0,2).join('/')+'/'+(bits[3]||m);
+ result=null;context=null;
+ document.body.classList.remove('ag-away');
+ if(!m||m==='topic'||m==='control'||m==='review'&&!bits[3]){study=null;blockState(false);return}
+ if(!study||study.key!==key){
+   let last=local(keyLearn);
+   study=last&&last.key===key&&Array.isArray(last.events)?last:Object.assign(fresh(),{key});
+   if(!document.hidden&&study.away)back(false);
+ }
+ fullWas=isFull();persist();blockState(true)
+}
+function hold(){
+ if(!enabled||!run)return false;
+ if(location.hash!==run.url){
+  try{history.replaceState(null,'',run.url)}catch{location.hash=run.url}
+  record('route');notify('Алдымен бақылау жұмысын аяқтаңыз.');
+ }return true
+}
+function record(kind,at=Date.now(),ms=0){
+ const s=live();if(!s)return;
+ if(kind==='away'){s.leaves++;s.ms+=ms}
+ else if(kind==='screen')s.full++;
+ else if(kind!=='reload')s.blocked++;
+ s.events.push([kind,at,ms,run?run.i+1:0]);if(s.events.length>180)s.events.shift();
+ all('[data-ag-count]').forEach(n=>n.textContent=s.leaves);
+ persist()
+}
+function hide(){
+ const s=live();if(!s||s.away)return;
+ if(run&&tick())return;
+ if(run)capture();
+ s.away=Date.now();persist();document.body.classList.add('ag-away')
+}
+function back(warn=true){
+ document.body.classList.remove('ag-away');
+ const s=live();if(!s||!s.away)return;
+ const start=s.away;s.away=0;
+ const end=run?Math.min(Date.now(),run.until):Date.now(),ms=Math.max(0,end-start);
+ if(run&&start>=run.until){tick();return}
+ record('away',start,ms);
+ if(run&&Date.now()>=run.until){tick();return}
+ if(!warn)return;
+ const n=s.leaves;
+ const title=n===1?'Бірінші ескерту':n===2?'Екінші ескерту':'Мұғалімнің қарауына белгіленді';
+ modal('warning',title,`<p>Сабақ беті <b>${duration(ms)}</b> бойы көрінбеді. Бұл жағдай ${n} рет тіркелді.</p><p>Қойындыны ауыстыру, терезені кішірейту немесе телефон қоңырауы осындай белгі қалдыруы мүмкін. Ұпайыңыз өзгермейді.</p>${run?'<p class="ag-note">Бақылау уақыты жүріп жатыр.</p>':''}${action('close','Жалғастыру →','ag-primary')}`)
+}
+const isFull=()=>Boolean(document.fullscreenElement||document.webkitFullscreenElement);
+function fullscreenChanged(){
+ const on=isFull();
+ if(fullWas&&!on&&live()&&Date.now()>stopMark){
+  record('screen');if(!document.hidden)notify('Толық экраннан шығу тіркелді. Ұпай өзгермейді.')
+ }
+ fullWas=on;all('[data-ag="full"]').forEach(x=>x.textContent=on?'Толық экраннан шығу':'Толық экран')
+}
+function fullscreen(){
+ const el=document.documentElement,fn=isFull()?(document.exitFullscreen||document.webkitExitFullscreen):(el.requestFullscreen||el.webkitRequestFullscreen);
+ if(!fn){notify('Бұл браузерде толық экран қолжетімсіз. Жұмысты жалғастыра беріңіз.');return}
+ try{Promise.resolve(fn.call(isFull()?document:el)).catch(()=>notify('Толық экран ашылмады. Жұмысты жалғастыра беріңіз.'))}catch{notify('Толық экранды браузер мәзірінен ашуға болады.')}
+}
+function deny(e,kind){
+ if(!live())return;
+ if(e.target?.closest?.('#ag-dialog,.ag-exempt,#search,#contents,.top,#viewerbar')&&!run)return;
+ e.preventDefault();e.stopImmediatePropagation();
+ if(Date.now()-lastBlocked<400)return;
+ lastBlocked=Date.now();record(kind);
+ notify(kind==='paste'?'Жауапты өзіңіз енгізіңіз.':kind==='print'?'Сабақты басып шығару шектелген.':'Сабақтағы мәтінді көшіру шектелген.')
+}
+function hook(doc){
+ for(let [event,kind] of Object.entries({copy:'copy',cut:'copy',paste:'paste',contextmenu:'menu',drop:'paste'}))doc.addEventListener(event,e=>deny(e,kind),true);
+ doc.addEventListener('dragstart',e=>{if(live()&&e.target.closest?.('img,math,svg,a'))e.preventDefault()},true);
+ doc.addEventListener('keydown',e=>{
+  if(!live())return;
+  if(run&&(e.ctrlKey||e.metaKey)&&e.code==='KeyK'){e.preventDefault();e.stopImmediatePropagation();return}
+  let code=e.code;
+  if(e.metaKey||e.ctrlKey){
+   if(['KeyC','KeyX','Insert'].includes(code))deny(e,'copy');
+   else if(code==='KeyV')deny(e,'paste');
+   else if(code==='KeyP')deny(e,'print')
+  }else if(e.shiftKey&&code==='Insert')deny(e,'paste');
+ },true)
+}
+function frame(f){
+ if(!enabled||!f.contentDocument)return;
+ let d=f.contentDocument;hook(d);
+ let css=d.createElement('style');css.textContent='body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}input,textarea,[contenteditable=true]{user-select:text;-webkit-user-select:text}@media print{body{display:none!important}}';d.head?.appendChild(css)
+}
+function modal(which,heading,body){
+ const dlg=$w('dialog');layer=which;
+ dlg.innerHTML=`<header><strong id="ag-modal-title">${heading}</strong>${action('close','×','ag-cross')}</header><div class="ag-dialog-content">${body}</div>`;
+ dlg.querySelector('.ag-cross').setAttribute('aria-label','Жабу');
+ if(!dlg.open){if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}
+ dlg.scrollTop=0
+}
+function close(){let d=$w('dialog');if(d?.open){if(d.close)d.close();else d.removeAttribute('open')}layer=''}
+function logHTML(r){
+ const list=r.events.slice().reverse().map(([key,t,ms,i])=>`<li><time>${time(t)}</time><span>${esc(watches[key]||'Әрекет')}${i?' · '+Number(i):''}</span><b>${key==='away'?duration(ms):''}</b></li>`).join('');
+ return `<div class="ag-stats">${[['Беттен шығу',r.leaves],['Сыртта',duration(r.ms)],['Толық экраннан шығу',r.full],['Шектелген әрекет',r.blocked]].map(([a,b])=>`<div><b>${b}</b><small>${a}</small></div>`).join('')}</div>
+ <p class="ag-note">${r.leaves>=3?'Мұғалімнің қарауына белгіленді. ':''}Беттен шығу көшіруді дәлелдемейді. Ұпай автоматты түрде кемімейді.</p>
+ ${list?'<h3>Әрекеттер журналы</h3><ul class="ag-log">'+list+'</ul>':'<p>Тіркелген әрекет жоқ.</p>'}`
+}
+function info(){
+ const s=live();if(!s)return;
+ modal('info','Қорғаныс және журнал',`<p><b>ID ${esc(s.code)}</b> · ${stamp(s.started)}</p><p>Мәтін көшіру, жауапты сырттан қою және басып шығару шектелген. Бет көрінбей қалған уақыт пен толық экраннан шығу осы құрылғыда тіркеледі. Басқа қойындылардың мазмұны оқылмайды.</p><p>Экранға нұсқа коды қойылды. Скриншот түсірілгенін сайт анықтай алмайды.</p>${logHTML(s)}<div class="ag-actions">${action('full',isFull()?'Толық экраннан шығу':'Толық экран') }${action('close','Жалғастыру','ag-primary')}</div>`)
+}
+
+const formats=[6,9,12,15,21],minutes=[10,15,20,25,30,40,45,60];
+const labels={lesson:'Осы сабақ',exam:'Бөлім бойынша',term1:'1-тоқсан',term2:'2-тоқсан',term3:'3-тоқсан',term4:'4-тоқсан',year:'Жылдық жұмыс'};
+function jobTitle(sc){return sc==='lesson'?context.name:sc==='exam'?context.chapter:labels[sc]}
+function select(key,title,values,v,locked){
+ return `<label>${title}<select id="ag-${key}" ${locked?'disabled':''}>${values.map(x=>`<option value="${x}" ${String(x)===String(v)?'selected':''}>${labels[x]||x}</option>`).join('')}</select></label>`
+}
+function settings(){
+ let sc=$w('scope').value,n=+$w('qty').value,min=+$w('min').value;
+ return {sc,n,min,title:jobTitle(sc),url:context.go(context.K,'control')+'/'+sc+'/'+n+'/'+min}
+}
+function updateSetup(){
+ let c=settings();$w('target').textContent=c.title;$w('estimate').textContent=c.n+' тапсырма · '+c.min+' минут';
+}
+function setup(ctx,args){
+ context=ctx;let sc=Object.keys(labels).includes(args[0])?args[0]:'lesson';
+
+ let fixed=formats.includes(+args[1])&&minutes.includes(+args[2])&&args.length===3;
+ const tmp=local(keyRun);
+ if(tmp&&tmp.url===location.hash&&tmp.G===ctx.G&&tmp.K===ctx.K&&Array.isArray(tmp.ids)&&tmp.ids.length&&tmp.ids.every(i=>ctx.by[i])&&tmp.answers&&tmp.opts&&Array.isArray(tmp.events)){
+  run=tmp;record('reload');blockState(true);document.body.classList.add('ag-running');
+  if(run.away&&!document.hidden)back();
+  if(run){renderQ();tick()}return
+ }
+ let goBack=ctx.go(ctx.K);
+ $('main').innerHTML=`<div id="qstage" class="ag-page">
+ <div class="ag-between"><a class="qback" href="${goBack}">← Сабаққа оралу</a><a href="#results/${ctx.G}" class="ag-text">Нәтижелерім →</a></div>
+ <div class="ag-hero"><small>${shield} ${ctx.G}-СЫНЫП &nbsp; / &nbsp; БАҚЫЛАУ</small><h1 id="ag-target"></h1><div id="ag-estimate"></div></div>
+ <div class="ag-setup"><article class="qcard">
+ <h2>${fixed?'Мұғалімнің тапсырмасы':'Жұмыс параметрлері'}</h2>
+ <div class="ag-fields">${select('scope','Қамтылатын тақырыптар',Object.keys(labels),sc,fixed)}${select('qty','Тапсырма саны',formats,fixed?+args[1]:12,fixed)}${select('min','Уақыт (минут)',minutes,fixed?+args[2]:25,fixed)}</div>
+ <div class="ag-idrow"><label for="ag-number">Оқушы коды <small>· міндетті емес</small></label><input id="ag-number" aria-describedby="ag-number-help" inputmode="numeric" autocomplete="off" maxlength="6" placeholder="Мысалы, 035" pattern="[0-9]{1,6}"><small id="ag-number-help">Мұғалім берген 1–6 цифрды жазыңыз. Аты-жөніңізді енгізбеңіз.</small></div>
+ <label class="ag-check"><input type="checkbox" id="ag-fs" ${document.fullscreenEnabled||document.webkitFullscreenEnabled?'checked':''}> Толық экранда бастау</label>
+ <p class="ag-brief">Беттен шығу мен көшіру әрекеттері журналға жазылады. <a href="#ag-rules" data-ag="rules">Ережелерді оқу</a></p>
+ ${action('start','Бақылауды бастау →','ag-primary ag-wide')}<span id="ag-err" aria-live="polite"></span>
+ </article><div><article class="qcard ag-rules" id="ag-rules" tabindex="-1">
+ <h2>${shield} Жұмыс ережелері</h2>
+ <p>Әр нұсқада есептердің реті мен жауап нұсқалары араласады. Шешімдер жауап берген тапсырмаларыңыз үшін жұмыс аяқталғанда ашылады.</p>
+ <p>Мәтінді көшіру мен кірістіру шектелген. Экранда нұсқа коды көрсетіледі. Басқа қойындыға ауысу, бетті жасыру және толық экраннан шығу тіркеледі.</p>
+ <p>Үшінші рет беттен шыққанда журналда белгі пайда болады. Ұпай кемімейді. Уақыт біткенде енгізілген жауаптар автоматты есептеледі.</p>
+ <p class="ag-note">Деректер осы браузерде сақталады. Мұғалімге есепті өзіңіз жібересіз. Камера мен микрофон қолданылмайды.</p></article>
+ ${fixed?'':`<article class="qcard ag-teacher"><h3>Мұғалімге</h3><p>Параметрлерді таңдап, оқушыларға дайын сілтемені жіберіңіз. Сілтемеден ашылған жұмыстың уақыты мен есеп саны бекітіледі.</p>${action('share',icon('chain',17)+' Бақылау сілтемесін көшіру','ag-wide')}<p id="ag-sharemsg" role="status"></p></article>`}
+ </div></div></div>`;
+ updateSetup();window.scrollTo(0,0)
+}
+async function share(){
+ let cfg=settings(),url=location.href.split('#')[0]+cfg.url;
+ if(location.protocol==='file:')url='https://tleuzhanovalibek1.github.io/algebra/'+cfg.url;
+ try{await navigator.clipboard.writeText(url);if($w('sharemsg'))$w('sharemsg').textContent='Сілтеме көшірілді · '+cfg.n+' тапсырма, '+cfg.min+' минут.'}catch{window.prompt('Бақылау сілтемесін көшіріңіз',url)}
+}
+function drawList(c){
+ const {mix,parts,qs,K,scopes}=context;
+ const keys=c.sc==='lesson'?[K]:c.sc==='exam'?parts(+K[0]):scopes[c.sc].flatMap(parts);
+ let result=[],rotation=mix(keys);
+ for(let level=0;level<3;level++){
+  let pool=mix(keys),num=c.n/3;
+  for(let j=0;j<num;j++){
+   if(!rotation.length)rotation=mix(keys);
+   let topic=rotation.shift(),valid=qs(topic).filter(q=>q.d===level&&!result.includes(q));
+   if(!valid.length)valid=pool.flatMap(qs).filter(q=>q.d===level&&!result.includes(q));
+   result.push(mix(valid)[0])
+  }
+ }
+ return mix(result)
+}
+function start(){
+ if(run||!context||!$w('scope'))return;
+ let student=$w('number').value.trim();
+ if(student&&!/^[0-9]{1,6}$/.test(student)){$w('err').textContent='Оқушы кодына тек 1–6 цифр енгізіңіз.';$w('number').focus();return}
+ const {G,K,mix}=context,c=settings(),list=drawList(c),want=$w('fs').checked;
+ let opts=list.map(q=>{
+  if(['num','fill','plot'].includes(q.m))return [];
+  let src=['pair','order'].includes(q.m)?q.a:q.o,arr=mix(src);
+  if(['order','pair'].includes(q.m)&&arr.join('|')===q.a.join('|'))arr.push(arr.shift());return arr
+ });
+ run=Object.assign(fresh(),{G,K,student,sc:c.sc,title:c.title,url:c.url,ids:list.map(q=>q.id),opts,answers:list.map(()=>[]),i:0});
+ run.until=run.started+c.min*60000;
+ try{history.replaceState(null,'',run.url)}catch{run.url=location.hash}
+ document.body.classList.add('ag-running');blockState(true);persist();renderQ();
+ if(want&&!isFull())fullscreen();fullWas=isFull();tick()
+}
+function currentQ(){return context.by[run.ids[run.i]]}
+function choice(q){return ['order','one','many'].includes(q.m)}
+function capture(){
+ if(!run||!$w('exam'))return;
+ let q=currentQ();
+ run.answers[run.i]=choice(q)?context.picked():q.a.map((v,i)=>$('qv'+i)?.value.trim()||'');
+ persist()
+}
+function completeAnswer(q,a){
+ if(!Array.isArray(a)||!a.length)return false;
+ if(context.numeric(q))return q.a.length===a.length&&a.every(v=>Number.isFinite(context.number(v)));
+ if(q.m==='order'||q.m==='pair')return q.a.length===a.length&&a.every(Boolean);
+ return a.every(Boolean)
+}
+function countAnswered(){return run.ids.reduce((n,k,i)=>n+Number(completeAnswer(context.by[k],run.answers[i])),0)}
+function countPaint(){
+ if(!run||!$w('count'))return;
+ let n=countAnswered();
+ $w('count').textContent='Жауап берілді · '+n+' / '+run.ids.length;$w('meter').value=n;
+ all('.ag-pip').forEach((el,i)=>{let ok=completeAnswer(context.by[run.ids[i]],run.answers[i]);el.classList.toggle('ag-done',ok);el.setAttribute('aria-label',(i+1)+'-тапсырма'+(ok?', жауап берілді':''))})
+}
+function renderQ(){
+ const ctx=context,i=run.i,q=currentQ(),a=run.answers[i],len=run.ids.length;
+ let inputs=ctx.present(q,run.opts[i],choice(q)?a:[]);
+ $('main').innerHTML=`<div id="qstage" class="ag-page"><section id="ag-exam">
+  <div class="ag-clock"><span>${shield} Бақылау <b>· ${run.G}-сынып</b></span><span id="ag-timer" role="timer" aria-label="Қалған уақыт">${duration(run.until-Date.now())}</span>${action('finish','Аяқтау','ag-finish')}</div>
+  <div class="ag-between ag-caption"><span>№ ${esc(run.code)}${run.student?' · '+esc(run.student):''}</span><div>${action('status','Журнал · <b data-ag-count>'+run.leaves+'</b>','ag-mini')}${action('full',isFull()?'Толық экраннан шығу':'Толық экран','ag-mini')}</div></div>
+  <article class="qcard"><div class="ag-between"><div class="qkicker">${i+1}-тапсырма · ${['A','B','C'][q.d]}</div><small>${esc(ctx.types[q.m])}</small></div>
+  <h2>${ctx.pretty(q.p)}</h2>
+  <form id="ag-form" autocomplete="off" novalidate><div id="qanswer">${inputs}</div><div role="status" id="ag-err"></div>
+  <div class="ag-between ag-actions">${action('prev','← Артқа','ag-prev')}${action('skip','Кейінге қалдыру','ag-skip')}<button class="ag-btn ag-primary" type="submit">${i===len-1?'Қорытынды →':'Келесі →'}</button></div></form></article>
+  <article class="qcard ag-map"><div id="ag-count"></div><progress id="ag-meter" max="${len}" value="0"></progress><div class="ag-pips">${run.ids.map((key,j)=>action('jump',j+1,'ag-pip'+(i===j?' ag-current':''),j)).join('')}</div>
+  <small>${stored?'Жауаптар осы қойындыда сақталады.':'Браузер сақтауға рұқсат бермеді. Бетті жаппаңыз.'} Уақыт біткенше жауаптарды түзете аласыз.</small></article>
+ </section></div>`;
+ document.querySelector('.ag-prev').disabled=i===0;
+ if(!choice(q))a.forEach((v,j)=>{let el=$('qv'+j);if(el){el.value=v;if(el.tagName==='INPUT')AtlasMath.preview(el)}});
+ if(q.m==='plot'&&completeAnswer(q,a)){
+  let [x,y]=a.map(ctx.number);if(Math.abs(x)<=5&&Math.abs(y)<=5)$('qplot').innerHTML=ctx.grid(ctx.dot(x,y),true)
+ }
+ countPaint();window.scrollTo(0,0)
+}
+function step(n,required=false){
+ if(!run)return;
+ if(tick())return;capture();
+ if(required&&!completeAnswer(currentQ(),run.answers[run.i])){$w('err').textContent=context.numeric(currentQ())?'Сан немесе жай бөлшек енгізіңіз. Бөлімі нөл болмауы тиіс.':'Жауапты толық белгілеңіз.';return}
+ if(n>=run.ids.length){askFinish();return}
+ run.i=Math.max(0,n);persist();renderQ()
+}
+function askFinish(){
+ if(!run||tick())return;capture();
+ let left=run.ids.length-countAnswered();
+ modal('finish','Жұмысты аяқтайсыз ба?',`<p>${left?'Жауап берілмеген тапсырма саны — <b>'+left+'</b>. Олар үшін ұпай берілмейді.':'Барлық тапсырмаға жауап бердіңіз.'} Аяқтаған соң жауапты өзгерте алмайсыз.</p><div class="ag-actions">${action('close','Жалғастыру') }${action('submit','Жұмысты тапсыру','ag-primary')}</div>`)
+}
+function tick(){
+ if(!run)return false;
+ let left=run.until-Date.now();
+ if(left<=0){finish(true);return true}
+ let timer=$w('timer');if(timer){timer.textContent=duration(left+999);timer.classList.toggle('ag-short',left<60000)}
+ return false
+}
+
+
+function archive(){
+ let rows=read(keyBook,[]);return Array.isArray(rows)?rows.filter(valid):[]
+}
+function valid(r){
+ const int=(v,b=1e7)=>Number.isSafeInteger(v)&&v>=0&&v<=b;
+ return r&&r.format==='atlas-check-1'&&[7,8,9].includes(r.G)&&course(r.G).ks.includes(r.K)&&
+ typeof r.code==='string'&&/^[A-Z0-9]{8}$/.test(r.code)&&typeof r.student==='string'&&/^\d{0,6}$/.test(r.student)&&
+ typeof r.title==='string'&&r.title.length<=400&&formats.includes(r.total)&&int(r.answered,r.total)&&int(r.score,r.answered)&&
+ int(r.started,8.64e15)&&int(r.ended,8.64e15)&&int(r.ended-r.started,3600000)&&typeof r.expired==='boolean'&&
+ [r.leaves,r.full,r.blocked,r.ms].every(v=>int(v))&&Array.isArray(r.events)&&r.events.length<=180&&
+ r.events.every(ev=>Array.isArray(ev)&&ev.length===4&&typeof ev[0]==='string'&&Object.prototype.hasOwnProperty.call(watches,ev[0])&&int(ev[1],8.64e15)&&int(ev[2])&&int(ev[3],r.total))
+}
+function finish(expired){
+ if(!run)return;
+ let t=Date.now();if(!expired&&t<run.until)capture();else expired=true;
+ close();
+ let s=run,c=context,ended=Math.max(s.started,Math.min(t,s.until));
+ if(s.away){record('away',s.away,Math.max(0,ended-s.away));s.away=0}
+ let correct=0,answered=countAnswered();
+ let review=s.ids.map((key,i)=>{
+   let a=s.answers[i],q=c.by[key],complete=completeAnswer(q,a),ok=complete&&c.correct(q,a);
+   if(!complete)return '';
+   if(ok)correct++;
+   return `<details class="ag-review"><summary><span class="${ok?'ag-pass':'ag-alert'}">${ok?'✓':complete?'×':'–'} ${i+1}</span> ${c.pretty(q.p)}</summary><p>Сіздің жауабыңыз — <b>${a.length?a.map(x=>esc(x||'…')).join(' · '):'берілмеді'}</b></p>${c.solution(q)}</details>`
+ }).join('');
+ const {code,student,G,K,title,started,leaves,ms,full,blocked,events}=s;
+ let r=result={format:'atlas-check-1',code,student,G,K,title,started,ended,score:correct,total:s.ids.length,answered,expired,leaves,ms,full,blocked,events};
+ run=null;keep(keyRun,null);study=null;blockState(false);document.body.classList.remove('ag-running','ag-away');
+ write(keyBook,[r,...archive().filter(a=>a.code!==r.code)].slice(0,180));
+ if(isFull()){stopMark=Date.now()+900;fullscreen()}
+ $('main').innerHTML=`<div id="qstage" class="ag-page">
+ <div class="ag-between"><a class="qback" href="${c.go(K)}">← Сабаққа оралу</a><a href="#results/${G}" class="ag-text">Барлық нәтижелер →</a></div>
+ <div class="ag-hero"><small>${shield} ${expired?'УАҚЫТ АЯҚТАЛДЫ':'ЖҰМЫС АЯҚТАЛДЫ'} &nbsp; / &nbsp; № ${esc(code)}</small>
+ <h1>${correct} / ${r.total} &nbsp; · &nbsp; ${Math.round(correct*100/r.total)}%</h1><div>${esc(title)} · ${duration(ended-started)}</div></div>
+ <article class="qcard"><h2>Бақылау есебі</h2><p>${student?'Оқушы коды — <b>'+esc(student)+'</b> · ':''}Жауап берілді — ${answered} · Бос қалды — ${r.total-answered}</p>
+ <div class="ag-actions">${action('download','Есепті жүктеу (.json)','ag-primary') }${action('again','Қайта бастау')}</div>
+ <p class="ag-note">${persistent?'Нәтиже осы браузерде сақталды.':'Браузерде сақтау мүмкін болмады.'} Мұғалімге жіберу үшін есепті жүктеп, файлды өзіңіз бөлісіңіз. Есепте жауап кілті жоқ.</p>
+ ${logHTML(r)}</article><article class="qcard"><h2>Жауаптар мен шешімдер</h2>${review||'<p>Аяқталған тапсырма жоқ.</p>'}</article></div>`;
+ window.scrollTo(0,0)
+}
+function saveFile(data,type,name){
+ let url=URL.createObjectURL(new Blob([data],{type})),link=document.createElement('a');
+ link.href=url;link.download=name;document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)
+}
+function download(r){
+ if(r)saveFile(JSON.stringify(r,null,2),'application/json','Algebra_'+r.G+'_'+(r.student?r.student+'_':'')+r.code+'.json')
+}
+function csv(){
+ const data=[['Оқушы коды','Нұсқа','Сынып','Тақырып','Басталған уақыт','Ұзақтығы (секунд)','Дұрыс','Барлығы','Жауап берілді','Беттен шығу','Сыртта (секунд)','Толық экраннан шығу','Шектелген әрекет','Уақыт бітті'],
+ ...historyRows.map(r=>[r.student,r.code,r.G,r.title,stamp(r.started),Math.floor((r.ended-r.started)/1000),r.score,r.total,r.answered,r.leaves,Math.floor(r.ms/1000),r.full,r.blocked,r.expired?'Иә':'Жоқ'])];
+ const cell=v=>{let s=String(v).replace(/[\u0000-\u001f]/g,' ').trim();if(/^[=+\-@]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'};
+ saveFile('\ufeff'+data.map(row=>row.map(cell).join(';')).join('\r\n'),'text/csv;charset=utf-8','Algebra_'+grade+'_bakylau.csv')
+}
+function panel(G){
+ historyRows=archive().filter(r=>r.G===G);
+ return `<section class="qhome ag-book"><div class="ag-between"><h2>${shield} Бақылау · ${G}-сынып</h2><b>${historyRows.length} жұмыс</b></div>
+ <p class="ag-note">Осы браузерде соңғы 180 есеп сақталады. Мұғалім оқушылар жіберген JSON файлдарын осында аша алады. Есептерді өзгертуге болады, сондықтан журналды қосымша мәлімет ретінде қолданыңыз.</p>
+ <div class="ag-actions"><input type="file" id="ag-import" accept=".json,application/json" multiple hidden>${action('import','Есептерді ашу (.json)','ag-primary') }${historyRows.length?action('csv','Кестені жүктеу (.csv)'):''}</div>
+ <div id="ag-message" role="status"></div>
+ ${historyRows.length?`<div class="ag-scroll"><table><thead><tr><th>Код / Нұсқа</th><th>Жұмыс</th><th>Ұпай</th><th>Беттен шығу</th><th>Есеп</th></tr></thead><tbody>
+ ${historyRows.map((r,i)=>`<tr><td><b>${esc(r.student||'—')}</b><small>${esc(r.code)}</small></td><td>${esc(r.title)}<small>${stamp(r.started)}</small></td><td><b>${r.score}/${r.total}</b></td><td class="${r.leaves>=3?'ag-alert':''}">${r.leaves} рет<small>${duration(r.ms)}</small></td><td>${action('details','Ашу','ag-mini',i)}</td></tr>`).join('')}
+ </tbody></table></div>`:''}</section>`
+}
+function details(i){
+ let r=historyRows[i];if(!r)return;
+ modal('details','Бақылау есебі · '+esc(r.code),`<p>${esc(r.title)} · ${stamp(r.started)}</p><p><b>${r.score} / ${r.total}</b> · Оқушы коды — ${esc(r.student||'берілмеді')} · Уақыт — ${duration(r.ended-r.started)}</p>${logHTML(r)}<div class="ag-actions">${action('row','Есепті жүктеу','',''+i)}${action('close','Жабу','ag-primary')}</div>`)
+}
+async function loadReports(list){
+ let before=archive(),added=0,dupes=0,invalid=0,g=grade;
+ for(let file of Array.from(list).slice(0,180)){
+  try{
+   if(file.size>150000)throw Error();
+   let obj=JSON.parse(await file.text());
+   if(!valid(obj)||obj.G!==g)throw Error();
+   if(before.some(r=>r.code===obj.code)){dupes++;continue}
+   let {format,code,student,G,K,title,started,ended,score,total,answered,expired,leaves,ms,full,blocked,events}=obj;
+   before.unshift({format,code,student,G,K,title,started,ended,score,total,answered,expired,leaves,ms,full,blocked,events});added++
+  }catch{invalid++}
+ }
+ write(keyBook,before.slice(0,180));
+ if(!$w('import')||grade!==g)return;
+ $w('import').closest('.ag-book').outerHTML=panel(g);
+ $w('message').textContent=`Қосылды — ${added}. Қайталанды — ${dupes}. Басқа сынып немесе жарамсыз файл — ${invalid+Math.max(0,list.length-180)}.`
+}
+
+
+function boot(){
+ if(!enabled)return;
+ document.body.insertAdjacentHTML('beforeend','<div id="ag-water" hidden aria-hidden="true"></div><dialog aria-labelledby="ag-modal-title" id="ag-dialog"></dialog>');
+ const tmp=local(keyRun);
+ if(tmp&&typeof tmp.url==='string'&&/^#[789]\/[\w-]+\/control\/[\d.]+\/[a-z0-9]+\/\d+\/\d+$/.test(tmp.url)){
+  try{history.replaceState(null,'',tmp.url)}catch{}
+ }
+ hook(document);
+ $w('dialog').addEventListener('cancel',()=>{layer=''});
+ document.addEventListener('visibilitychange',()=>document.hidden?hide():back());
+ window.addEventListener('pagehide',()=>{if(run)hide()});
+ window.addEventListener('pageshow',ev=>{if(ev.persisted&&!document.hidden)back()});
+ for(const name of ['fullscreenchange','webkitfullscreenchange'])document.addEventListener(name,fullscreenChanged);
+ for(const event of ['input','change'])document.addEventListener(event,e=>{
+  if(e.target.closest('#ag-form')&&run){if(tick())return;capture();countPaint();$w('err').textContent=''}
+  if(event==='change'){
+   if(['ag-scope','ag-qty','ag-min'].includes(e.target.id))updateSetup();
+   if(e.target.id==='ag-import')loadReports(e.target.files)
+  }
+ });
+ document.addEventListener('submit',e=>{if(e.target.id==='ag-form'){e.preventDefault();if(run)step(run.i+1,true)}});
+ document.addEventListener('click',e=>{
+  if(run&&tick())return;
+  if(run&&e.target.closest('[data-qa="option"],[data-board]')){capture();countPaint();$w('err').textContent=''}
+  let el=e.target.closest('[data-ag]');if(!el)return;
+  let a=el.dataset.ag,v=+el.dataset.value;
+  if(a==='status')info();
+  if(a==='close')close();
+  if(a==='full')fullscreen();
+  if(a==='share')share();
+  if(a==='rules'){e.preventDefault();$w('rules').focus();$w('rules').scrollIntoView({block:'start'})}
+  if(a==='start')start();
+  if(a==='prev'&&run)step(run.i-1);
+  if(a==='skip'&&run)step(run.i+1);
+  if(a==='jump'&&run)step(v);
+  if(a==='finish')askFinish();
+  if(a==='submit')finish(false);
+  if(a==='again')route();
+  if(a==='download')download(result);
+  if(a==='csv')csv();
+  if(a==='import')$w('import').click();
+  if(a==='details')details(v);
+  if(a==='row')download(historyRows[v])
+ });
+ setInterval(tick,500)
+}
+return {enabled,entry,mini,strip,boot,change,hold,setup,frame,panel}
+})();
+
+
 const Quest=createQuest(7), Quest8=createQuest(8), Quest9=createQuest(9);
 function route(){
+ if(Watch.hold())return;
  const hash=location.hash.slice(1)||'9/systems/learn/1.1',bits=hash.split('/'),special=['results','saved'].includes(bits[0]);
  const num=Number(bits[special?1:0]);
  grade=[7,8,9].includes(num)?num:7;
@@ -2525,6 +3078,7 @@ function route(){
  mode=special?bits[0]:'study';
  set('atlas.chapter.'+grade,current.id);
  const m=bits[2],r=bits.slice(3).join('/')||'home';
+ Watch.change(hash,m);
  $('banner').hidden=false;
  if(!special&&grade<=9&&course().route(m,r))return;
  if(!special&&current.topics.some(t=>t.m===m)&&safeRoute(r)){
@@ -2543,7 +3097,7 @@ if(!location.hash){
  try{history.replaceState(null,'',Quest9.go('1.1'))}catch(e){location.hash=Quest9.go('1.1')}
 }
 window.addEventListener('hashchange',()=>set('atlas.g',String(grade)));
-route();set('atlas.g',String(grade));
+Watch.boot();route();set('atlas.g',String(grade));
 </script></body></html>
 
 <!--
