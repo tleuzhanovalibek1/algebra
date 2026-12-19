@@ -800,6 +800,140 @@ aside,.column,.rowtitle,.inside{min-width:0}
 .mp-extra .mp-keys{max-width:100%}
 .mp-box .mp-ops .mp-btn{white-space:normal}
 
+</style><style>
+/* Қадамдық сабақ */
+#s9stage,.s9draft,.s9res,.s9report{--vio:#5039c5;--mint:#05755c;--mut:#656782;--edge:#dfe1f3}
+#s9stage button,.s9draft button,.s9symbols button{font-family:inherit;cursor:pointer;touch-action:manipulation;line-height:1.24}
+.s9row,.s9toolbar,.s9choices,.s9actions,.s9links,.s9solrow,.s9score,.s9best{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:9px}
+.s9toolbar{margin:3px 0 14px}
+.s9toolbar a,.s9switch,.s9draft summary,.s9res h2{display:inline-flex;align-items:center;gap:8px}
+.s9toolbar a,.s9switch,.s9links a{color:#4c37bd;font-size:.94rem;font-weight:700;text-decoration:none}
+.s9switch{margin:0 0 10px}
+.s9toolbar a:hover,.s9switch:hover,.s9links a:hover{text-decoration:underline}
+.s9choices{border:1px solid var(--edge);padding:4px;border-radius:15px;background:#fff;gap:3px}
+.s9btn,.s9links a,.s9line button{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-size:.93rem;font-weight:700;border-radius:11px;border:1px solid transparent;background:#eeeaff;color:var(--vio);min-height:40px;padding:9px 14px;transition:background .12s}
+.s9choices .s9btn,.s9soft{background:transparent}
+.s9btn:hover,.s9line button:hover{background:#e5deff}
+.s9choices .s9on,.s9main{background:var(--vio);color:white}
+.s9main:hover,.s9choices .s9on:hover{background:#3f28b4}
+.s9main{min-height:45px;padding:10px 20px}
+.s9actions,.s9links{justify-content:flex-start;margin-top:13px}
+#s9stage .qcard{margin:0;padding:20px;min-width:0}
+#s9stage .s9problem{padding:16px 22px 18px;margin-bottom:16px;background:linear-gradient(105deg,#f8f7ff,#fff 76%);border-color:#dad4ff}
+.s9problem b,.s9label{letter-spacing:.075em;color:var(--vio);font-size:.8rem}
+.s9problem strong{color:var(--mint);font-size:1rem}
+#s9stage .s9problem h2{font-size:1.32rem;line-height:1.5;margin:10px 0 13px;font-weight:650;overflow-wrap:anywhere}
+.s9meter{display:flex;gap:7px}
+.s9meter i{flex:1;border-radius:5px;background:#e5e5f6;height:6px}
+.s9meter i.now{background:#9786ef}
+.s9meter i.won{background:#13a888}
+.s9meter i.seen{background:#e69764}
+.s9grid{display:grid;grid-template-columns:minmax(255px,.8fr) minmax(0,1.65fr);gap:16px;align-items:start}
+#s9stage .s9side h3{margin:0;font-size:1.09rem}
+.s9side small,.s9work small,.s9res p,.s9mut,.s9draft p,.s9solution p{color:var(--mut);font-size:.86rem;line-height:1.5}
+.s9items{display:grid;gap:10px;margin:16px 0}
+.s9pick{display:grid;grid-template-columns:32px minmax(0,1fr);align-items:start;text-align:left;gap:11px;width:100%;padding:14px 11px;border:1px solid var(--edge);border-radius:15px;background:#fff;color:#242949}
+.s9pick>b{border-radius:10px;background:#efeefe;color:#503dc4;display:grid;place-items:center;height:32px}
+.s9pick.active,.s9pick:hover{border-color:#9381f0;background:#f5f3ff}
+.s9pick.active>b{background:#5841d8;color:white}
+.s9pick.won>b{background:#097e63;color:white}
+.s9pick.won small,.s9pick.won .s9cap{color:var(--mint)}
+.s9pick.seen small{color:#ac4a18}
+.s9name,.s9pick small,.s9cap{display:block}
+.s9name{font-size:.96rem;margin:6px 0;line-height:1.45;font-weight:540;overflow-wrap:anywhere}
+.s9cap{font-size:.86rem;font-weight:720;color:var(--vio)}
+.s9best{margin:15px 0 0;padding:13px 0 0;border-top:1px solid var(--edge);font-size:.91rem}
+.s9best b{color:var(--mint)}
+.s9work{scroll-margin-top:14px}
+#s9stage .s9work h3{margin:8px 0 12px;line-height:1.4;font-size:1.23rem}
+.s9work .qfields{margin:8px 0}
+.s9work .mp-box{margin:9px auto 12px}
+.s9solution{margin:17px 0 0;color:#585a7b;font-size:.88rem}
+.s9solution summary,.s9draft summary{cursor:pointer;font-weight:640}
+.s9final,.s9bad,.s9hint,.s9summary,.s9sol,.s9prev{padding:14px 16px;border-radius:14px;margin:12px 0;font-size:.97rem;line-height:1.55;overflow-wrap:anywhere}
+.s9final.won,.s9hint,.s9sol{background:#e6f9f3;color:#03674e}
+.s9final.seen,.s9bad{background:#fff2e9;color:#963f16}
+.s9summary,.s9prev{background:#f4f2ff;color:#4936a6}
+.s9prev{display:flex;flex-wrap:wrap;gap:15px}
+.s9summary strong{display:block;margin-bottom:10px}
+.s9solrow{padding:9px 0;border-top:1px solid #ded8fa}
+.s9formula{display:block;font-size:1.4rem;margin-top:8px;overflow:auto}
+.s9final p,.s9sol p{margin:8px 0 0}
+.s9-system{display:inline-grid;grid-template-columns:auto 1fr;gap:2px 6px;text-align:left;align-items:center;vertical-align:middle}
+.s9-system::before{content:"{";font:2.9em/.9 Georgia,serif;grid-row:1/3}
+.s9-system>span{grid-column:2}
+.s9tabs{display:flex;gap:6px;margin-bottom:6px}
+.s9tabs button{flex:1;color:#57587a;border:1px solid transparent;background:transparent;font-size:.86rem;font-weight:640;border-radius:9px;padding:7px 4px}
+.s9tabs button[aria-pressed=true]{color:#4932c4;background:#e9e6ff;border-color:#d8d1fe}
+.s9keys{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px;margin-bottom:8px}
+.s9keys button{font-size:1.08rem;font-weight:610;min-width:0;min-height:37px;padding:3px;background:#fff;border:1px solid #ddd9f2;color:#43349f;border-radius:9px}
+.s9keys button:hover,.s9keys button:active,.s9tabs button:hover{background:#e5dfff}
+.s9keys [data-mp="pt"]{font-size:.9rem}
+.s9draft{margin-top:13px;background:#f6f5ff;border:1px solid #dfdaf7;border-radius:14px;padding:11px 14px}
+.s9draft summary{color:var(--vio);display:flex;list-style:none}
+.s9draft summary:after{margin-left:auto;content:"+";font-size:1.2rem}
+.s9draft[open] summary:after{content:"−"}
+.s9draft summary small{font-weight:500;font-size:.82rem}
+.s9line{display:grid;grid-template-columns:18px minmax(0,1fr) 36px;align-items:center;gap:6px;margin:8px 0;color:var(--vio)}
+.s9line>div{display:grid;grid-template-columns:1fr 1fr;min-width:0;gap:6px;align-items:center}
+.s9line input,.s9line .am-preview{min-width:0;width:100%;font-size:1.04rem;background:white;border:1px solid #d6d5ee;padding:9px;border-radius:10px;min-height:44px}
+.s9line .am-preview{display:block;font-size:1.15rem;overflow:auto;background:#eeebff;border:none;white-space:nowrap}
+.s9line button{font-size:1.2rem;padding:5px}
+.s9report{margin:15px 0}
+.s9score{padding:10px 0;border-top:1px solid #e2e1f0;font-size:.88rem}
+.s9score>div{display:flex;flex-wrap:wrap;gap:6px}
+.s9score span{padding:5px 9px;background:#fff2ea;color:#a04317;border-radius:7px}
+.s9score .won{background:#e3f9f2;color:#047155}
+@media(max-width:820px){
+ .s9grid{grid-template-columns:minmax(0,1fr);gap:10px}
+ #s9stage .s9side{padding:0;border:none;box-shadow:none;background:none}
+ .s9side .s9row,.s9mut,.s9best,.s9name{display:none}
+ .s9items{margin:0;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+ .s9pick{display:flex;padding:10px 5px;gap:7px;align-items:center;justify-content:center;text-align:center}
+ .s9pick>b{width:27px;height:27px}
+ #s9stage .s9problem{margin-bottom:10px}
+}
+@media(max-width:670px){
+ #qstage .qtabs .ag-control{grid-column:1/-1}
+ #s9stage .qcard,#s9stage .s9problem{padding:14px}
+ #s9stage .s9problem h2,#s9stage .s9work h3{font-size:1.08rem}
+ .s9choices{flex:1;min-width:min(260px,100%);flex-wrap:nowrap}
+ .s9choices .s9btn{flex:1;padding:8px 2px;min-height:36px}
+ .s9toolbar a{font-size:.84rem}
+ .s9actions,.s9tabs,.s9keys{gap:4px}
+ .s9btn{padding:9px;font-size:.84rem}
+ .s9keys button{font-size:.98rem;min-height:38px;padding:2px}
+ .s9keys [data-mp="pt"]{font-size:.72rem}
+ .s9tabs button{font-size:.8rem;padding:7px 1px}
+ .s9score>div{width:100%;order:3}
+ .s9draft{padding:10px}
+ .s9draft small{display:none}
+ .s9pick small{font-size:.77rem}
+}
+@media(max-width:500px){
+ .s9pick>b{display:none}
+ .s9pick.won .s9cap:before{content:"✓ "}
+ .s9cap{font-size:.8rem}
+ .s9line>div{grid-template-columns:minmax(0,1fr)}
+ .s9line .am-preview:empty{display:none}
+}
+
+
+.s9tabs button{white-space:nowrap;flex:1 1 auto}
+.s9keys [data-mp="sys"] svg{margin:auto;display:block}
+#s9stage .s9actions{gap:7px}
+#qanswer .qfields .am-preview{align-items:center;place-content:center}
+#qanswer .qfields .am-preview:not(:empty){display:flex;justify-content:flex-start;align-items:center;padding:6px 10px}
+#qanswer .qfields .am-preview:not(:empty)>:first-child{margin-left:auto}
+#qanswer .qfields .am-preview:not(:empty)>:last-child{margin-right:auto}
+@media(max-width:410px){
+ .s9tabs button{font-size:clamp(.68rem,3.18vw,.8rem);padding:8px 0}
+ .s9tabs{gap:1px}
+ #s9stage .s9actions{gap:5px}
+ .s9actions .s9btn{font-size:.82rem;padding:9px 7px}
+}
+
+.s9offline{color:#4c3ab6;text-decoration:none;font-weight:650}.s9offline:hover{text-decoration:underline}.ag-running .s9offline{display:none}
 </style></head>
 <body>
 <div id="shell">
@@ -1219,7 +1353,7 @@ aside,.column,.rowtitle,.inside{min-width:0}
  <h2><span class="amath"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" displaystyle="true"><mrow><msup><mi mathvariant="normal">𝑥</mi><mrow><mn>2</mn></mrow></msup><mo lspace="0.175em" rspace="0.175em" stretchy="false">−</mo><mn>8</mn><mi mathvariant="normal">𝑥</mi><mo lspace="0.175em" rspace="0.175em" stretchy="false">+</mo><mn>12</mn><mo lspace="0.235em" rspace="0.235em" stretchy="false">=</mo><mn>0</mn></mrow></math></span> түбірлерін өсу ретімен геометриялық прогрессияның алғашқы екі мүшесі деп ал. Үшінші мүшені тап.</h2><div aria-live="polite" class="qeSolution"><div class="qeRow"><b>1</b><div><span class="amath"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" displaystyle="true"><mrow><mrow><mo lspace="0em" rspace="0em" stretchy="false">(</mo><mrow><mi mathvariant="normal">𝑥</mi><mo lspace="0.175em" rspace="0.175em" stretchy="false">−</mo><mn>2</mn></mrow><mo lspace="0em" rspace="0em" stretchy="false">)</mo></mrow><mrow><mo lspace="0em" rspace="0em" stretchy="false">(</mo><mrow><mi mathvariant="normal">𝑥</mi><mo lspace="0.175em" rspace="0.175em" stretchy="false">−</mo><mn>6</mn></mrow><mo lspace="0em" rspace="0em" stretchy="false">)</mo></mrow></mrow></math><wbr><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" displaystyle="true"><mrow><mo lspace="0.235em" rspace="0.235em" stretchy="false">=</mo><mn>0</mn></mrow></math></wbr></span> болғандықтан, мүшелері 2 және 6.</div></div><div class="qeRow"><b>2</b><div>Еселік <span class="amath afrac"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" displaystyle="true"><mrow><mfrac><mrow><mn>6</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo lspace="0.235em" rspace="0.235em" stretchy="false">=</mo><mn>3</mn></mrow></math></span>.</div></div>
  <div class="qeResult"><strong> Жауабы</strong><div>Үшінші мүше <span class="amath"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" displaystyle="true"><mrow><mn>6</mn><mo lspace="0.15em" rspace="0.15em" stretchy="false">·</mo><mn>3</mn><mo lspace="0.235em" rspace="0.235em" stretchy="false">=</mo><mn>18</mn></mrow></math></span>.</div></div></div>
  </article></div></details></div></div></main>
-<footer class="wrap"><span>Алгебра атласы &nbsp; · &nbsp; 7–9-сыныптар &nbsp; · &nbsp; 8-нұсқа</span><span id="storeHint"></span></footer>
+<footer class="wrap"><span>Алгебра атласы &nbsp; · &nbsp; 7–9-сыныптар &nbsp; · &nbsp; 9-нұсқа</span><span id="storeHint"></span></footer>
 </div>
 <section id="viewer" hidden aria-label="Сабақ терезесі"><div id="viewerbar"></div><div id="screen"></div></section>
 <dialog id="contents"><div class="book-top"><b id="tocTitle">МАЗМҰНЫ</b><button class="ico" id="closeBook" aria-label="Жабу">×</button></div><div id="toc"></div></dialog><dialog id="search" aria-label="Тақырып іздеу"><div class="field"><span id="lens"></span><input id="q" type="search" autocomplete="off" placeholder="Тақырып немесе тарау атауы" aria-label="Тақырып немесе тарау атауы"><button class="ico" id="exit" aria-label="Жабу"></button></div>
@@ -1818,10 +1952,10 @@ function parse(raw){
     let base=parts.pop();parts.push({ml:'<mover accent="true">'+base.ml+'<mo>¯</mo></mover>',join:true})
    }else if(t==='!'&&prev&&!prev.op){
     const last=parts.pop();parts.push({ml:'<mrow>'+last.ml+op('!')+'</mrow>',join:true})
-   }else if(t==='√'){
+   }else if(t==='√'||t==='∛'){
     let inner='';
     if(tok[i]==='('){i++;inner=row(list('bracket').items)}else if(i<tok.length)inner=row(parse(tok[i++]));
-    parts.push({ml:'<msqrt>'+inner+'</msqrt>',join:true})
+    parts.push({ml:t==='∛'?'<mroot>'+inner+'<mn>3</mn></mroot>':'<msqrt>'+inner+'</msqrt>',join:true})
    }else if(/^\d/.test(t))parts.push({num:true,join:true,ml:'<mn>'+t.replace(/[ \u00a0]/g,' ')+'</mn>'});
    else if(['¼','½','¾'].includes(t))parts.push({ml:'<mfrac><mn>'+(t==='¾'?3:1)+'</mn><mn>'+(t==='½'?2:4)+'</mn></mfrac>'});
    else if(/^(sin|cos|ctg|tg)$/.test(t))parts.push({ml:'<mrow><mi mathvariant="normal">'+t+'</mi><mspace width="0.1em"/></mrow>'});
@@ -1913,7 +2047,7 @@ function lessonLine(x){
  return `<a id="${rowId(x)}" class="lessonlink" href="${go(x.k)}" aria-label="${esc(full(x))} · Сабақты ашу"><span class="num">${x.k}${G===8&&x.k.startsWith('6.')?'*':''}.</span><span class="rowtitle">${AtlasMath.heading(x.name)}</span>${d?`<span class="donehint">${d===21?'✓ ':''}${d}/21</span>`:''}<span class="enter"><span>Сабақ</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span></a>`
 }
 function results(){
- return `${Watch.panel(G)}<section class="qhome"><div class="qhline"><h2>${G}-сынып · Жеке жетістіктер</h2><div class="qflex">${stat()}</div></div>
+ return `${V9.gradeBook(G)}${Watch.panel(G)}<section class="qhome"><div class="qhline"><h2>${G}-сынып · Жеке жетістіктер</h2><div class="qflex">${stat()}</div></div>
  <div class="qhline"><b>${num('done')} / ${all.length} есеп</b><small>Ең ұзақ серия · ${S.best} &nbsp; Ойындағы жеңіс · ${S.wins}</small></div>${meter(num('done'),all.length)}
  <div class="qbadges">${badgeDefs().map(([a,b,c])=>`<article class="${c?'won':''}">${icon(c?'cup':'mark',20)}<b>${a}</b><small>${b}</small></article>`).join('')}</div>
  <div class="qflex">${wrong().length?link('Қатені түзету · '+wrong().length,go(S.last||ks[0],'retry'),'qorange'):''}${link('Сынақ нәтижелері',go(S.last||ks[0],'tests'))}</div><p class="qmut">Әр есепке бір рет ұпай беріледі. A деңгейі 10 XP, B деңгейі 15 XP, C деңгейі 20 XP. Әр 300 XP сайын деңгейің өседі.</p>
@@ -1960,8 +2094,8 @@ function routeQ(m,k){
   const row=[current.intro,current.after].find(t=>t&&t.id===k);
   if(row)return renderReview(row);
  }
- if(grade!==G||!X[k]||!['learn','lab','task','pairs','game','exam','retry','tests','year','term1','term2','term3','term4'].includes(m)||chapterByKey.get(X[k].id)!==current)return false;
- K=k;modeQ=m;session=null;labVal=[];tab=['learn','lab','task'].indexOf(m);
+ if(grade!==G||!X[k]||!['learn','lab','task','steps','pairs','game','exam','retry','tests','year','term1','term2','term3','term4'].includes(m)||chapterByKey.get(X[k].id)!==current)return false;
+ K=k;modeQ=m;session=null;labVal=[];tab=['learn','lab','task','steps'].indexOf(m);
  $('screen').replaceChildren();active=null;$('viewer').hidden=true;$('shell').hidden=false;document.body.classList.remove('reading');prev=keyC(current);
  if(tab>=0){S.last=k;S.seen[k]=1;put()}
  header();$('banner').hidden=true;document.title=full(X[k])+' · Алгебра атласы';
@@ -1975,15 +2109,15 @@ function draw(scroll=true){
  let x=X[K],inLesson=tab>=0,saved=S.fav.includes(K),title=inLesson?full(x):modeQ==='pairs'?'Жұбын тап · '+x.name:modeQ==='tests'?'Бақылау жұмысына дайындық':session.name;
  let nav=`<div class="qbar">${G>=8?`<div class="jump8"><button class="grade-index" type="button" data-qa="allEight" aria-haspopup="dialog">${icon('list',18)} Барлық 24 сабақ</button><a class="qback" href="${indexJump(x)}">${current.n}-бөлім</a></div>`:`<div class="jump8"><button class="grade-index" type="button" data-qa="allEight">${icon('list',18)} Барлық 48 сабақ</button><a class="qback" href="${indexJump(x)}">${current.n}-тарау</a></div>`}<div class="qflex">${stat()}${/^https?:$/.test(location.protocol)?'<button class="qbtn qicon copyLesson" type="button" data-copy title="Сабақ сілтемесін көшіру" aria-label="Сабақ сілтемесін көшіру">'+icon('chain',18)+'</button>':''}${inLesson?btn(icon('mark',18,saved),'save','','qicon',`aria-label="Таңдаулыға қосу немесе одан алу" aria-pressed="${saved}"`):''}</div></div>`;
  $('main').innerHTML=`<div id="qstage">${nav}<div class="qtitle"><small>${G}-СЫНЫП &nbsp; / &nbsp; ${G===8&&K.startsWith('6.')?'ҚОСЫМША · ':''}${inLesson?'САБАҚ '+(ks.indexOf(K)+1)+' / '+ks.length:'СЫНАҚ'}</small><h1>${AtlasMath.heading(title)}</h1>
- ${inLesson?`<div class="qtabs">${['Теория','Зертхана','Жаттығу'].map((label,i)=>link(icon(['book','lab','pen'][i],18)+label+(i===2?' · '+done(qs(K))+'/21':''),go(K,['learn','lab','task'][i]),tab===i?'qactive':'')).join('')}${Watch.entry(go(K,'control'))}</div>`:''}</div>
+ ${inLesson?`<div class="qtabs">${['Теория','Зертхана','Жаттығу'].map((label,i)=>link(icon(['book','lab','pen'][i],18)+label+(i===2?' · '+done(qs(K))+'/21':''),go(K,['learn','lab','task'][i]),tab===i?'qactive':'')).join('')}${link(V9.mark+' Қадамдап шешу',go(K,'steps'),tab===3?'qactive':'')}${Watch.entry(go(K,'control'))}</div>`:''}</div>
  ${Watch.strip(go(K,'control'),modeQ)}
- <div class="qbody">${tab===0?theory():tab===1?laboratory():modeQ==='tests'?testList():modeQ==='pairs'?'<div id="qpairbox">'+pairsView()+'</div>':round()}</div>
+ <div class="qbody">${tab===0?theory():tab===1?laboratory():tab===3?V9.enter(G,K,go):modeQ==='tests'?testList():modeQ==='pairs'?'<div id="qpairbox">'+pairsView()+'</div>':round()}</div>
  <div class="qbottom">${inLesson?bottom():link('Барлық сынақтар',go(K,'tests'))+link('Нәтижелерім','#results/'+G)}</div></div>`;
  if(scroll)window.scrollTo(0,0)
 }
 function bottom(){
  let i=ks.indexOf(K);
- return (i?link('← Алдыңғы сабақ',go(ks[i-1])):'')+link(icon('grid',18)+' Жұбын тап',go(K,'pairs'))+link(icon('game',18)+(G===7?' Тарау ойыны':' Бөлім ойыны'),go(K,'game'))+(i<ks.length-1?link('Келесі сабақ →',go(ks[i+1])):link('Жылдық сынақ →',go(K,'year')))
+ return (i?link('← Алдыңғы сабақ',go(ks[i-1],tab===3?'steps':'learn')):'')+link(icon('grid',18)+' Жұбын тап',go(K,'pairs'))+link(icon('game',18)+(G===7?' Тарау ойыны':' Бөлім ойыны'),go(K,'game'))+(i<ks.length-1?link('Келесі сабақ →',go(ks[i+1],tab===3?'steps':'learn')):link('Жылдық сынақ →',go(K,'year')))
 }
 const examplePlacement={'1.1':'1.1.2','1.2':'1.2.1','1.3':'1.3.2','2.1':'2.1.2','2.2':'2.2.2','2.5':'2.5.2','3.2':'3.2.3','3.3':'3.3.2','3.4':'3.4.2','5.1':'5.1.2','5.2':'5.2.2','6.1':'6.1.2','6.2':'6.2.2','6.3':'6.3.2'};
 function bonusExample(k){
@@ -2240,13 +2374,13 @@ function controls(q){
  let opts=session.opts;
  if(['num','fill','plot'].includes(q.m)){
  let names=q.o||(q.m==='plot'?['x','y']:['Жауап']);
- return (q.m==='plot'?`<div id="qplot">${grid('',true)}</div><p class="qmut">Тордағы нүктені бас немесе координаталарын енгіз.</p>`:'')+`<div class="qfields">${names.map((s,i)=>`<label><span class="mp-field-label">${pretty(s)}</span><input type="text" aria-label="${esc(s)}" name="v${i}" id="qv${i}" spellcheck="false" required maxlength="120" inputmode="${MathPad.mode()}" autocapitalize="off" placeholder="…"><span class="am-preview" aria-live="polite"></span></label>`).join('')}</div>`+MathPad.panel(names.length)
+ return (q.m==='plot'?`<div id="qplot">${grid('',true)}</div><p class="qmut">Тордағы нүктені бас немесе координаталарын енгіз.</p>`:'')+`<div class="qfields">${names.map((s,i)=>`<label><span class="mp-field-label">${pretty(s)}</span><input type="text" aria-label="${esc(s)}" name="v${i}" id="qv${i}" spellcheck="false" required maxlength="120" inputmode="${MathPad.mode()}" autocapitalize="off" placeholder="…"><span class="am-preview" aria-live="polite"></span></label>`).join('')}</div>`+(session.kind==='task'?V9.notebook(G+'_'+q.id):'')+MathPad.panel(names.length,session.kind==='task'?'draft':'full')
  }
  if(q.m==='pair')return `<p class="qmut">Әр жолға сәйкес мәнді таңда.</p><div class="qpairs">${q.o.map((s,i)=>`<label><span>${pretty(s)}</span><select required id="qv${i}"><option value="">Таңда</option>${opts.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('')}</select></label>`).join('')}</div>`;
  if(q.m==='order')return `<p class="qmut">Қадамдарды ретімен бас. Таңдауды қайтару үшін сол жолды қайта бас.</p><div class="qchoices">${[...selected,...opts.filter(v=>!selected.includes(v))].map(v=>btn(`<b>${selected.includes(v)?selected.indexOf(v)+1:'＋'}</b><span>${pretty(v)}</span>`,'option',opts.indexOf(v),selected.includes(v)?'qchosen':'')).join('')}</div>`;
  return `<div class="qchoices">${opts.map((v,i)=>btn(`<b>${selected.includes(v)?'✓':'ABCDЕF'[i]}</b><span>${pretty(v)}</span>`,'option',i,selected.includes(v)?'qchosen':'',`aria-pressed="${selected.includes(v)}"`)).join('')}</div>`
 }
-function number(v){return MathPad.number(v)}
+function number(v){return typeof v==='string'&&/(?:sin|cos|ctg|tg)\(/.test(v)?V9.num(v):MathPad.number(v)}
 const numeric=q=>['num','fill','plot'].includes(q.m);
 function correct(q,ans){
  return ans.length===q.a.length&&q.a.every((v,i)=>numeric(q)?Math.abs(number(v)-number(ans[i]))<1e-9:q.m==='many'?ans.includes(v):v===ans[i])
@@ -2880,21 +3014,22 @@ const MathPad=(()=>{
   short:['7','8','9','−','4','5','6','frac','1','2','3','del','0',',','/','+']
  };
  function panel(size,variant='full'){
-  let items=keys[variant]||keys.short;
+  let items=keys[variant]||(['steps','draft'].includes(variant)?keys.full:keys.short);
   if(variant==='list')items=['7','8','9','−','4','5','6',';','1','2','3','del','0',',','/','frac'];
   if(variant==='pct')items=keys.short.slice(0,-1).concat('%');
   return `<section class="mp-box" aria-label="Математикалық пернетақта" data-mode="${variant}"><button class="mp-toggle" type="button" aria-expanded="${expanded}" data-mp="toggle">${drawing.pad}<span>Математикалық пернетақта</span>${drawing.down}</button>
-   <div class="mp-body" ${expanded?'':'hidden'}><div class="mp-keys ${items.length===16?'mp-four':''}">${items.map(key).join('')}</div>
+   <div class="mp-body" ${expanded?'':'hidden'}>${['steps','draft'].includes(variant)?V9.symbols():''}<div class="mp-keys ${items.length===16?'mp-four':''}">${items.map(key).join('')}</div>
    <div class="mp-ops">${['undo','clear','left','right','next'].map(key).join('')}</div>
    <div class="mp-help" role="status">${size>1?'Белсенді ұяшық · 1 / '+size:'Бөлшек үшін алым мен бөлімді кезекпен енгізіңіз.'}</div></div></section>`
  }
 
 
- const mainQuery='#qanswer .qfields input[type="text"]',extQuery='input[type="text"]:not([data-lab])';
+ const mainQuery='#qanswer .qfields input[type="text"],#qanswer input[data-note]',extQuery='input[type="text"]:not([data-lab])';
  const traces=new WeakMap();
  function preview(el){
   let p=el.nextElementSibling;
   if(!p||!p.classList.contains('am-preview'))return;
+  if(el.dataset?.v9||el.dataset?.note||(el.id?.startsWith('qv')&&/(sin|cos|ctg|tg)\(/.test(el.value))){p.innerHTML=V9.notation(el.value);return}
   let v=el.value.trim();p.innerHTML=v?display(v):'';
   let bad=parse(v)?.error;
   p.classList.toggle('mp-invalid',!!bad&&!v.includes(box));
@@ -2959,7 +3094,11 @@ const MathPad=(()=>{
   }
   if(l===r&&s[l]===box){r++;part=box}
   let base=part&&part!==box?part:'';
-  const prev=s[l-1]||'',hasBase=/[0-9π)²³⁰¹⁴⁵⁶⁷⁸⁹|]/.test(prev);
+  const prev=s[l-1]||'',hasBase=/[0-9A-Za-zαβπ)²³⁰¹⁴⁵⁶⁷⁸⁹|]/.test(prev);
+  if(k==='sys'){put('□=□;□=□');return}
+  if(k==='pt'){put('(□;□)');return}
+  if(['sin','cos','tg','ctg'].includes(k)){put(k+'(□)');return}
+  if(k===';'&&(mode==='steps'||mode==='draft')){put(';');return}
   if(k==='frac'){
    if(plain){
     if(!base&&hasBase)put('/□');else put((base||box)+'/□');
@@ -2985,7 +3124,7 @@ const MathPad=(()=>{
   const isExtra=!!legacy,selector=isExtra?extQuery:mainQuery;
   let focus=null,extraBox=null;
   const findPanel=()=>isExtra?extraBox:doc.querySelector('#qanswer .mp-box');
-  const inputs=()=>Array.from(doc.querySelectorAll(selector)).filter(el=>!el.disabled&&!el.readOnly&&(!isExtra||el.getClientRects().length>0));
+  const inputs=()=>Array.from(doc.querySelectorAll(selector)).filter(el=>!el.disabled&&!el.readOnly&&(!el.dataset.note||el.closest("details").open)&&(!isExtra||el.getClientRects().length>0));
   const info=t=>{const p=findPanel()?.querySelector('.mp-help');if(p)p.textContent=t};
   function refresh(el){
    let items=inputs(),idx=items.indexOf(el);
@@ -3127,7 +3266,7 @@ function entry(url){return `<a class="qbtn ag-control" href="${url}">${shield} �
 function mini(){return action('status',shield+' <span>Қорғаныс</span>','ag-mini')}
 function strip(url,mode){
  let opt=['exam','term1','term2','term3','term4','year'].includes(mode)?mode:'';
- return `<div class="ag-strip"><button type="button" data-ag="status">${shield}<span>Көшіру шектелген · Беттен шығу тіркеледі</span><b data-ag-count>${live()?.leaves||0}</b></button>${!url||['learn','lab','task'].includes(mode)?'':`<a href="${url+(opt?'/'+opt:'')}">Бақылау →</a>`}</div>`
+ return `<div class="ag-strip"><button type="button" data-ag="status">${shield}<span>Көшіру шектелген · Беттен шығу тіркеледі</span><b data-ag-count>${live()?.leaves||0}</b></button>${!url||['learn','lab','task','steps'].includes(mode)?'':`<a href="${url+(opt?'/'+opt:'')}">Бақылау →</a>`}</div>`
 }
 function blockState(on){
  if(!enabled)return;
@@ -3255,15 +3394,15 @@ function select(key,title,values,v,locked){
 }
 function settings(){
  let sc=$w('scope').value,n=+$w('qty').value,min=+$w('min').value;
- return {sc,n,min,title:jobTitle(sc),url:context.go(context.K,'control')+'/'+sc+'/'+n+'/'+min}
+ return {sc,n,min,title:(context.steps?'Қадамдар · ':'')+jobTitle(sc),url:context.go(context.K,'control')+(context.steps?'/steps/':'/')+sc+'/'+n+'/'+min}
 }
 function updateSetup(){
- let c=settings();$w('target').textContent=c.title;$w('estimate').textContent=c.n+' тапсырма · '+c.min+' минут';
+ let c=settings();$w('target').textContent=c.title;$w('estimate').textContent=(context.steps?(c.n/3)+' есеп · '+c.n+' қадам':c.n+' тапсырма')+' · '+c.min+' минут';
 }
 function setup(ctx,args){
- context=ctx;let sc=Object.keys(labels).includes(args[0])?args[0]:'lesson';
+ ctx.steps=args[0]==='steps';if(ctx.steps){args=args.slice(1);V9.prepare(ctx)}context=ctx;let sc=Object.keys(labels).includes(args[0])?args[0]:'lesson';
 
- let fixed=formats.includes(+args[1])&&minutes.includes(+args[2])&&args.length===3;
+ let fixed=(ctx.steps?[3,6,9]:formats).includes(+args[1])&&minutes.includes(+args[2])&&args.length===3;
  const tmp=local(keyRun);
  if(tmp&&tmp.url===location.hash&&tmp.G===ctx.G&&tmp.K===ctx.K&&Array.isArray(tmp.ids)&&tmp.ids.length&&tmp.ids.every(i=>ctx.by[i])&&tmp.answers&&tmp.opts&&Array.isArray(tmp.events)){
   run=tmp;record('reload');blockState(true);document.body.classList.add('ag-running');
@@ -3276,14 +3415,15 @@ function setup(ctx,args){
  <div class="ag-hero"><small>${shield} ${ctx.G}-СЫНЫП &nbsp; / &nbsp; БАҚЫЛАУ</small><h1 id="ag-target"></h1><div id="ag-estimate"></div></div>
  <div class="ag-setup"><article class="qcard">
  <h2>${fixed?'Мұғалімнің тапсырмасы':'Жұмыс параметрлері'}</h2>
- <div class="ag-fields">${select('scope','Қамтылатын тақырыптар',Object.keys(labels),sc,fixed)}${select('qty','Тапсырма саны',formats,fixed?+args[1]:12,fixed)}${select('min','Уақыт (минут)',minutes,fixed?+args[2]:25,fixed)}</div>
+ ${fixed?'':`<a class="s9switch" href="${ctx.go(ctx.K,'control')+(ctx.steps?'':'/steps')}">${ctx.steps?'Әдеттегі бақылауға өту →':'Қадамдық бақылауға өту →'}</a>`}
+  <div class="ag-fields">${select('scope','Қамтылатын тақырыптар',Object.keys(labels),sc,fixed)}${select('qty',ctx.steps?'Қадам саны':'Тапсырма саны',ctx.steps?[3,6,9]:formats,fixed?+args[1]:ctx.steps?3:12,fixed)}${select('min','Уақыт (минут)',minutes,fixed?+args[2]:25,fixed)}</div>
  <div class="ag-idrow"><label for="ag-number">Оқушы коды <small>· міндетті емес</small></label><input id="ag-number" aria-describedby="ag-number-help" inputmode="numeric" autocomplete="off" maxlength="6" placeholder="Мысалы, 035" pattern="[0-9]{1,6}"><small id="ag-number-help">Мұғалім берген 1–6 цифрды жазыңыз. Аты-жөніңізді енгізбеңіз.</small></div>
  <label class="ag-check"><input type="checkbox" id="ag-fs" ${document.fullscreenEnabled||document.webkitFullscreenEnabled?'checked':''}> Толық экранда бастау</label>
  <p class="ag-brief">Беттен шығу мен көшіру әрекеттері журналға жазылады. <a href="#ag-rules" data-ag="rules">Ережелерді оқу</a></p>
  ${action('start','Бақылауды бастау →','ag-primary ag-wide')}<span id="ag-err" aria-live="polite"></span>
  </article><div><article class="qcard ag-rules" id="ag-rules" tabindex="-1">
  <h2>${shield} Жұмыс ережелері</h2>
- <p>Әр нұсқада есептердің реті мен жауап нұсқалары араласады. Шешімдер жауап берген тапсырмаларыңыз үшін жұмыс аяқталғанда ашылады.</p>
+ <p>${ctx.steps?'Бір есепте үш қадам бар. Әр дұрыс қадамға бір балл беріледі. Алдыңғы жауап қате болса да, келесі қадамға өтуге болады.':'Әр нұсқада есептердің реті мен жауап нұсқалары араласады.'} Шешімдер жауап берген тапсырмаларыңыз үшін жұмыс аяқталғанда ашылады.</p>
  <p>Мәтінді көшіру мен кірістіру шектелген. Экранда нұсқа коды көрсетіледі. Басқа қойындыға ауысу, бетті жасыру және толық экраннан шығу тіркеледі.</p>
  <p>Үшінші рет беттен шыққанда журналда белгі пайда болады. Ұпай кемімейді. Уақыт біткенде енгізілген жауаптар автоматты есептеледі.</p>
  <p class="ag-note">Деректер осы браузерде сақталады. Мұғалімге есепті өзіңіз жібересіз. Камера мен микрофон қолданылмайды.</p></article>
@@ -3294,9 +3434,10 @@ function setup(ctx,args){
 async function share(){
  let cfg=settings(),url=location.href.split('#')[0]+cfg.url;
  if(location.protocol==='file:')url='https://tleuzhanovalibek1.github.io/algebra/'+cfg.url;
- try{await navigator.clipboard.writeText(url);if($w('sharemsg'))$w('sharemsg').textContent='Сілтеме көшірілді · '+cfg.n+' тапсырма, '+cfg.min+' минут.'}catch{window.prompt('Бақылау сілтемесін көшіріңіз',url)}
+ try{await navigator.clipboard.writeText(url);if($w('sharemsg'))$w('sharemsg').textContent='Сілтеме көшірілді · '+cfg.n+(context.steps?' қадам, ':' тапсырма, ')+cfg.min+' минут.'}catch{window.prompt('Бақылау сілтемесін көшіріңіз',url)}
 }
 function drawList(c){
+ if(context.steps)return V9.choose(context,c);
  const {mix,parts,qs,K,scopes}=context;
  const keys=c.sc==='lesson'?[K]:c.sc==='exam'?parts(+K[0]):scopes[c.sc].flatMap(parts);
  let result=[],rotation=mix(keys);
@@ -3317,7 +3458,7 @@ function start(){
  if(student&&!/^[0-9]{1,6}$/.test(student)){$w('err').textContent='Оқушы кодына тек 1–6 цифр енгізіңіз.';$w('number').focus();return}
  const {G,K,mix}=context,c=settings(),list=drawList(c),want=$w('fs').checked;
  let opts=list.map(q=>{
-  if(['num','fill','plot'].includes(q.m))return [];
+  if(['num','fill','plot','v9'].includes(q.m))return [];
   let src=['pair','order'].includes(q.m)?q.a:q.o,arr=mix(src);
   if(['order','pair'].includes(q.m)&&arr.join('|')===q.a.join('|'))arr.push(arr.shift());return arr
  });
@@ -3337,6 +3478,7 @@ function capture(){
 }
 function completeAnswer(q,a){
  if(!Array.isArray(a)||!a.length)return false;
+ if(q.m==='v9')return a.length===1&&a[0]&&!a[0].includes('□')?true:false;
  if(context.numeric(q))return q.a.length===a.length&&a.every(v=>Number.isFinite(context.number(v)));
  if(q.m==='order'||q.m==='pair')return q.a.length===a.length&&a.every(Boolean);
  return a.every(Boolean)
@@ -3354,8 +3496,8 @@ function renderQ(){
  $('main').innerHTML=`<div id="qstage" class="ag-page"><section id="ag-exam">
   <div class="ag-clock"><span>${shield} Бақылау <b>· ${run.G}-сынып</b></span><span id="ag-timer" role="timer" aria-label="Қалған уақыт">${duration(run.until-Date.now())}</span>${action('finish','Аяқтау','ag-finish')}</div>
   <div class="ag-between ag-caption"><span>№ ${esc(run.code)}${run.student?' · '+esc(run.student):''}</span><div>${action('status','Журнал · <b data-ag-count>'+run.leaves+'</b>','ag-mini')}${action('full',isFull()?'Толық экраннан шығу':'Толық экран','ag-mini')}</div></div>
-  <article class="qcard"><div class="ag-between"><div class="qkicker">${i+1}-тапсырма · ${['A','B','C'][q.d]}</div><small>${esc(ctx.types[q.m])}</small></div>
-  <h2>${ctx.pretty(q.p)}</h2>
+  <article class="qcard"><div class="ag-between"><div class="qkicker">${ctx.steps?(1+Math.floor(i/3))+'-есеп · '+(q.d+1)+'-қадам':(i+1)+'-тапсырма · '+['A','B','C'][q.d]}</div><small>${esc(ctx.types[q.m])}</small></div>
+  ${ctx.steps?V9.prior(run,q):'<h2>'+ctx.pretty(q.p)+'</h2>'}
   <form id="ag-form" autocomplete="off" novalidate><div id="qanswer">${inputs}</div><div role="status" id="ag-err"></div>
   <div class="ag-between ag-actions">${action('prev','← Артқа','ag-prev')}${action('skip','Кейінге қалдыру','ag-skip')}<button class="ag-btn ag-primary" type="submit">${i===len-1?'Қорытынды →':'Келесі →'}</button></div></form></article>
   <article class="qcard ag-map"><div id="ag-count"></div><progress id="ag-meter" max="${len}" value="0"></progress><div class="ag-pips">${run.ids.map((key,j)=>action('jump',j+1,'ag-pip'+(i===j?' ag-current':''),j)).join('')}</div>
@@ -3396,7 +3538,7 @@ function valid(r){
  const int=(v,b=1e7)=>Number.isSafeInteger(v)&&v>=0&&v<=b;
  return r&&r.format==='atlas-check-1'&&[7,8,9].includes(r.G)&&course(r.G).ks.includes(r.K)&&
  typeof r.code==='string'&&/^[A-Z0-9]{8}$/.test(r.code)&&typeof r.student==='string'&&/^\d{0,6}$/.test(r.student)&&
- typeof r.title==='string'&&r.title.length<=400&&formats.includes(r.total)&&int(r.answered,r.total)&&int(r.score,r.answered)&&
+ typeof r.title==='string'&&r.title.length<=400&&[3,...formats].includes(r.total)&&V9.validSteps(r)&&int(r.answered,r.total)&&int(r.score,r.answered)&&
  int(r.started,8.64e15)&&int(r.ended,8.64e15)&&int(r.ended-r.started,3600000)&&typeof r.expired==='boolean'&&
  [r.leaves,r.full,r.blocked,r.ms].every(v=>int(v))&&Array.isArray(r.events)&&r.events.length<=180&&
  r.events.every(ev=>Array.isArray(ev)&&ev.length===4&&typeof ev[0]==='string'&&Object.prototype.hasOwnProperty.call(watches,ev[0])&&int(ev[1],8.64e15)&&int(ev[2])&&int(ev[3],r.total))
@@ -3412,10 +3554,11 @@ function finish(expired){
    let a=s.answers[i],q=c.by[key],complete=completeAnswer(q,a),ok=complete&&c.correct(q,a);
    if(!complete)return '';
    if(ok)correct++;
-   return `<details class="ag-review"><summary><span class="${ok?'ag-pass':'ag-alert'}">${ok?'✓':complete?'×':'–'} ${i+1}</span> ${c.pretty(q.p)}</summary><p>Сіздің жауабыңыз — <b>${a.length?a.map(x=>c.numeric(q)?'<span class="mp-render">'+MathPad.display(x)+'</span>':esc(x||'…')).join(' · '):'берілмеді'}</b></p>${c.solution(q)}</details>`
+   return `<details class="ag-review"><summary><span class="${ok?'ag-pass':'ag-alert'}">${ok?'✓':complete?'×':'–'} ${i+1}</span> ${c.pretty(q.p)}</summary><p>Сіздің жауабыңыз — <b>${a.length?a.map(x=>q.m==='v9'?V9.notation(x):c.numeric(q)?'<span class="mp-render">'+MathPad.display(x)+'</span>':esc(x||'…')).join(' · '):'берілмеді'}</b></p>${c.solution(q)}</details>`
  }).join('');
  const {code,student,G,K,title,started,leaves,ms,full,blocked,events}=s;
  let r=result={format:'atlas-check-1',code,student,G,K,title,started,ended,score:correct,total:s.ids.length,answered,expired,leaves,ms,full,blocked,events};
+ if(c.steps)r.steps=s.ids.map((key,i)=>{const q=c.by[key],a=s.answers[i];return [q.k,completeAnswer(q,a)?Number(c.correct(q,a)):-1]});
  run=null;keep(keyRun,null);study=null;blockState(false);document.body.classList.remove('ag-running','ag-away');
  write(keyBook,[r,...archive().filter(a=>a.code!==r.code)].slice(0,180));
  if(isFull()){stopMark=Date.now()+900;fullscreen()}
@@ -3426,7 +3569,7 @@ function finish(expired){
  <article class="qcard"><h2>Бақылау есебі</h2><p>${student?'Оқушы коды — <b>'+esc(student)+'</b> · ':''}Жауап берілді — ${answered} · Бос қалды — ${r.total-answered}</p>
  <div class="ag-actions">${action('download','Есепті жүктеу (.json)','ag-primary') }${action('again','Қайта бастау')}</div>
  <p class="ag-note">${persistent?'Нәтиже осы браузерде сақталды.':'Браузерде сақтау мүмкін болмады.'} Мұғалімге жіберу үшін есепті жүктеп, файлды өзіңіз бөлісіңіз. Есепте жауап кілті жоқ.</p>
- ${logHTML(r)}</article><article class="qcard"><h2>Жауаптар мен шешімдер</h2>${review||'<p>Аяқталған тапсырма жоқ.</p>'}</article></div>`;
+ ${V9.breakdown(r)}${logHTML(r)}</article><article class="qcard"><h2>Жауаптар мен шешімдер</h2>${review||'<p>Аяқталған тапсырма жоқ.</p>'}</article></div>`;
  window.scrollTo(0,0)
 }
 function saveFile(data,type,name){
@@ -3437,8 +3580,8 @@ function download(r){
  if(r)saveFile(JSON.stringify(r,null,2),'application/json','Algebra_'+r.G+'_'+(r.student?r.student+'_':'')+r.code+'.json')
 }
 function csv(){
- const data=[['Оқушы коды','Нұсқа','Сынып','Тақырып','Басталған уақыт','Ұзақтығы (секунд)','Дұрыс','Барлығы','Жауап берілді','Беттен шығу','Сыртта (секунд)','Толық экраннан шығу','Шектелген әрекет','Уақыт бітті'],
- ...historyRows.map(r=>[r.student,r.code,r.G,r.title,stamp(r.started),Math.floor((r.ended-r.started)/1000),r.score,r.total,r.answered,r.leaves,Math.floor(r.ms/1000),r.full,r.blocked,r.expired?'Иә':'Жоқ'])];
+ const data=[['Оқушы коды','Нұсқа','Сынып','Тақырып','Басталған уақыт','Ұзақтығы (секунд)','Дұрыс','Барлығы','Жауап берілді','Беттен шығу','Сыртта (секунд)','Толық экраннан шығу','Шектелген әрекет','Уақыт бітті','Қадамдық балл'],
+ ...historyRows.map(r=>[r.student,r.code,r.G,r.title,stamp(r.started),Math.floor((r.ended-r.started)/1000),r.score,r.total,r.answered,r.leaves,Math.floor(r.ms/1000),r.full,r.blocked,r.expired?'Иә':'Жоқ',r.steps?r.steps.map(([k,x],i)=>k+' ('+(1+i%3)+') '+(x<0?'бос':x)).join(' | '):''])];
  const cell=v=>{let s=String(v).replace(/[\u0000-\u001f]/g,' ').trim();if(/^[=+\-@]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'};
  saveFile('\ufeff'+data.map(row=>row.map(cell).join(';')).join('\r\n'),'text/csv;charset=utf-8','Algebra_'+grade+'_bakylau.csv')
 }
@@ -3454,7 +3597,7 @@ function panel(G){
 }
 function details(i){
  let r=historyRows[i];if(!r)return;
- modal('details','Бақылау есебі · '+esc(r.code),`<p>${esc(r.title)} · ${stamp(r.started)}</p><p><b>${r.score} / ${r.total}</b> · Оқушы коды — ${esc(r.student||'берілмеді')} · Уақыт — ${duration(r.ended-r.started)}</p>${logHTML(r)}<div class="ag-actions">${action('row','Есепті жүктеу','',''+i)}${action('close','Жабу','ag-primary')}</div>`)
+ modal('details','Бақылау есебі · '+esc(r.code),`<p>${esc(r.title)} · ${stamp(r.started)}</p><p><b>${r.score} / ${r.total}</b> · Оқушы коды — ${esc(r.student||'берілмеді')} · Уақыт — ${duration(r.ended-r.started)}</p>${V9.breakdown(r)}${logHTML(r)}<div class="ag-actions">${action('row','Есепті жүктеу','',''+i)}${action('close','Жабу','ag-primary')}</div>`)
 }
 async function loadReports(list){
  let before=archive(),added=0,dupes=0,invalid=0,g=grade;
@@ -3464,8 +3607,8 @@ async function loadReports(list){
    let obj=JSON.parse(await file.text());
    if(!valid(obj)||obj.G!==g)throw Error();
    if(before.some(r=>r.code===obj.code)){dupes++;continue}
-   let {format,code,student,G,K,title,started,ended,score,total,answered,expired,leaves,ms,full,blocked,events}=obj;
-   before.unshift({format,code,student,G,K,title,started,ended,score,total,answered,expired,leaves,ms,full,blocked,events});added++
+   let {format,code,student,G,K,title,started,ended,score,total,answered,expired,leaves,ms,full,blocked,events,steps}=obj;
+   before.unshift({format,code,student,G,K,title,started,ended,score,total,answered,expired,leaves,ms,full,blocked,events,steps});added++
   }catch{invalid++}
  }
  write(keyBook,before.slice(0,180));
@@ -3479,7 +3622,7 @@ function boot(){
  if(!enabled)return;
  document.body.insertAdjacentHTML('beforeend','<div id="ag-water" hidden aria-hidden="true"></div><dialog aria-labelledby="ag-modal-title" id="ag-dialog"></dialog>');
  const tmp=local(keyRun);
- if(tmp&&typeof tmp.url==='string'&&/^#[789]\/[\w-]+\/control\/[\d.]+\/[a-z0-9]+\/\d+\/\d+$/.test(tmp.url)){
+ if(tmp&&typeof tmp.url==='string'&&/^#[789]\/[\w-]+\/control\/[\d.*]+\/(?:steps\/)?[a-z0-9]+\/\d+\/\d+$/.test(tmp.url)){
   try{history.replaceState(null,'',tmp.url)}catch{}
  }
  hook(document);
@@ -3525,6 +3668,484 @@ return {enabled,entry,mini,strip,boot,change,hold,setup,frame,panel}
 })();
 
 
+const V9=(()=>{
+
+function lesson(g,k,j){
+ const a=j+2,b=a+1,c=a+3,s=a+b,p=a*b,d=b-a,f=a+c,m=a*c,t=a*a,u=b*b,w=a**3;
+ const R=(l,v,h,kind='num')=>({l,a:String(v),h,kind}),X=(l,v,h)=>R(l,v,h,'expr'),F=(l,v,h)=>R(l,v,h,'factor'),E=(l,v,h)=>R(l,v,h,'eq'),P=(l,x,y,h)=>R(l,`(${x};${y})`,h,'point'),L=(l,x,y,h)=>R(l,`${x};${y}`,h,'set'),I=(l,v,h)=>R(l,v,h,'interval');
+ const make=(p,...steps)=>({p,steps,g,k,j,id:g+'_'+k+'_'+j});
+ const xp=`x²−${s}x+${p}`,ex=`${xp}=0`;
+ const plus=`(x+${a})`,minus=`(x−${a})`,prod=plus+minus,quad=`x²−${t}`;
+ const rootpair=L('Екі түбірді жаз.',a,b,'Қосынды мен көбейтінді шарттарын қатар тексер.');
+ const den=R('Айнымалының қандай мәніне тыйым салынады?',a,'Бөлімді нөлге теңестір.');
+ const diff=F('Квадраттар айырмасын көбейткіштерге жікте.',prod,'Қосынды мен айырманың көбейтіндісін жаз.');
+ const V=(x,h)=>R('Өрнектің мәнін тап.',x,h),coef=(n,h)=>R('Коэффициентті тап.',n,h),pol=(x,h)=>X('Көпмүшені ықшамдап жаз.',x,h),dot=(x,y,h)=>P('Нүктенің координаталарын жаз.',x,y,h),line=(v,h)=>E('Түзудің теңдеуін жаз.',v,h);
+ if(g===7)switch(k){
+ case '1.1.1':return make(`${a}·${a}·${a}·${a} көбейтіндісін зертте.`,R('Негізін тап.',a,'Қай сан қайталанады?'),R('Көрсеткішті тап.',4,'Көбейткіштерді сана.'),V(t*t,'Санды екі рет квадратта.'));
+ case '1.1.2':return make(`(${a}⁵·${a}³)/${a}⁶ мәнін тап.`,R('Алымның көрсеткішін тап.',8,'Көрсеткіштерді қос.'),R('Бөлгеннен кейінгі көрсеткішті тап.',2,'Бөлім көрсеткішін азайт.'),V(t,'Қалған дәрежені есепте.'));
+ case '1.1.3':return make(`(${a}x²/${b})³ өрнегін түрлендір.`,R('Алымдағы санды кубта.',w,'Санды үш рет көбейткіш етіп ал.'),R('x көрсеткішін тап.',6,'Көрсеткіштерді көбейт.'),X('Нәтижені жаз.',`${w}x^6/${b**3}`,'Бөлімді де кубта.'));
+ case '1.2.1':return make(`${a}⁻²+${a}⁻¹ мәнін тап.`,R('Бірінші қосылғышты бөлшекпен жаз.',`1/${t}`,'Квадратқа кері санды ал.'),R('Екіншісін бөлшекпен жаз.',`1/${a}`,'Негізге кері санды ал.'),V(`${b}/${t}`,'Ортақ бөлімге келтір.'));
+ case '1.2.2':return make(`(${a}⁻²·${a}⁵)/${a}⁴ мәнін тап.`,R('Алымның көрсеткішін тап.',3,'Көрсеткіштерді қос.'),R('Бөліндінің көрсеткішін тап.',-1,'Бөлім көрсеткішін азайт.'),V(`1/${a}`,'Негізге кері санды жаз.'));
+ case '1.3.1':return make(`${a}, ${t}, ${w}, … тізбегінде әр мүшені тұрақты санға көбейтеді.`,R('Көбейткішті тап.',a,'Екінші мүшені біріншіге бөл.'),R('Төртінші мүшені тап.',t*t,'Үшіншісін тұрақты санға көбейт.'),R('n-ші мүше өрнегін жаз.',`${a}^n`,'Бірінші мүшенің көрсеткіші бір.','formula'));
+ case '1.3.2':case '1.3.3':{let h=k.endsWith('2');return make(h?`${a*100000+b*10000} санын стандарт түрде жаз.`:`${a}·10⁵+${b}·10⁴ қосындысын стандарт түрде жаз.`,h?R('Онның көрсеткішін тап.',5,'Үтірді бірінші цифрдан кейін қою үшін разрядтарды сана.'):R('Екінші санның 10⁵ алдындағы коэффициентін тап.',b/10,'Көрсеткішті бірге арттырғанда коэффициентті онға бөл.'),coef(a+b/10,'Коэффициент бірден кем емес және оннан кіші.'),R('Стандарт түрін жаз.',`${a},${b}×10^5`,'Коэффициентті онның дәрежесіне көбейт.','standard'))}
+ case '1.3.4':return make(`Нақты ұзындық 200 см, өлшенгені ${200-2*a} см.`,R('Абсолюттік қателік (см).',2*a,'Айырма модулін ал.'),R('Салыстырмалы қателік.',a/100,'Қателікті нақты мәнге бөл.'),R('Пайыздық мәні. Тек сан жаз.',a,'100-ге көбейт.'));
+ case '2.1.1':return make(`${a}x²y·${b}xy² бірмүшесін түрлендір.`,coef(p,'Сандарды көбейт.'),R('Жалпы дәрежені тап.',6,'Көрсеткіштерді қос.'),pol(`${p}x³y³`,'Әр айнымалыны бір рет жаз.'));
+ case '2.1.2':return make(`(${a}x²y)²·${b}xy өрнегін ықшамда.`,R('Жақшадағы коэффициентті квадратта.',t,'Сыртқы дәреже барлық көбейткішке қатысты.'),R('x көрсеткішін тап.',5,'Алдымен квадратта, одан кейін көрсеткіштерді қос.'),pol(`${t*b}x^5y³`,'Соңғы бірмүшені ескер.'));
+ case '2.2.1':case '2.2.2':{let h=k.endsWith('1');return make(h?`${a}x²+${c}x+${b}x²−${a}x+1 өрнегін ықшамда.`:`(${c}x²+${a}x−1)−(${a}x²−${b}x+2) айырмасын тап.`,R('x² коэффициентін тап.',h?s:3,'Квадрат мүшелерді біріктір.'),R('x коэффициентін тап.',h?3:s,'Таңбаларға назар аудар.'),pol(h?`${s}x²+3x+1`:`3x²+${s}x−3`,'Бос мүшені де ескер.'))}
+ case '2.3.1':return make(`${a}x(${b}x−${c}) жақшасын аш.`,X('Бірінші көбейтінді.',`${p}x²`,'Екі x-ті көбейт.'),X('Екінші көбейтіндіні таңбасымен жаз.',`−${m}x`,'Минусты сақта.'),pol(`${p}x²−${m}x`,'Екі мүшені қос.'));
+ case '2.4.1':return make(`(x+${a})(x+${b}) көбейтіндісін аш.`,R('Бос мүшені тап.',p,'Сандарды көбейт.'),R('x коэффициентін тап.',s,'Айқас көбейтінділерді қос.'),pol(`x²+${s}x+${p}`,'Мүшелерді дәрежесі бойынша ретте.'));
+ case '2.5.1':return make(`${t}x²+${p}x өрнегін жікте.`,X('Ең үлкен ортақ бірмүшені тап.',`${a}x`,'ЕҮОБ пен x-тің ең кіші дәрежесін ал.'),X('Жақшадағы көпмүшені тап.',`${a}x+${b}`,'Әр мүшені ортақ бірмүшеге бөл.'),F('Көбейтіндіні жаз.',`${a}x(${a}x+${b})`,'Ортақ көбейткішті жақша сыртына шығар.'));
+ case '2.5.2':return make(`x²+${a}x+${b}x+${p} өрнегін топтастыр.`,F('Алғашқы екі мүшені жікте.',`x(x+${a})`,'Ортақ x-ті шығар.'),F('Соңғы екі мүшені жікте.',`${b}(x+${a})`,'Ортақ санды шығар.'),F('Толық көбейтіндіні жаз.',`(x+${a})(x+${b})`,'Бірдей жақшаны шығар.'));
+ case '3.1.1':return make(`y=${a}x+${b} функциясы берілген.`,R('x=0 болса, y неге тең?',b,'Нөлді қой.'),R('x=2 болса, y неге тең?',2*a+b,'Аргументті коэффициентке көбейт.'),R(`y=${3*a+b} болса, x неге тең?`,3,'Бос мүшені азайт.'));
+ case '3.1.2':return make(`x мәндері 0, 1, 2, сәйкес y мәндері ${b}, ${s}, ${b+2*a}. Тәуелділік сызықтық.`,R('Бір қадамдағы өсімді тап.',a,'Көршілес мәндерді азайт.'),line(`y=${a}x+${b}`,'Нөлдегі мәнін пайдалан.'),P('x=3 болғандағы нүктенің координаталарын жаз.',3,3*a+b,'Теңдеуге 3 санын қой.'));
+ case '3.2.1':return make(`y=kx түзуі (2; ${2*a}) арқылы өтеді. x=−3 болғандағы нүктені тап.`,R('k мәнін тап.',a,'y-ті x-ке бөл.'),line(`y=${a}x`,'k мәнін қой.'),dot(-3,-3*a,'Аргумент теріс.'));
+ case '3.2.2':return make(`Түзу (0; ${b}) және (2; ${2*a+b}) нүктелері арқылы өтеді.`,R('Бұрыштық коэффициентті тап.',a,'Ординаталар айырмасын абсциссалар айырмасына бөл.'),R('Бос мүшені тап.',b,'Бірінші нүктені қара.'),line(`y=${a}x+${b}`,'y=kx+b үлгісін қолдан.'));
+ case '3.2.3':return make(`y=${a}x+1 және y=${a}x+${c} түзулерін салыстыр.`,R('Біріншісінің бұрыштық коэффициентін тап.',a,'x алдындағы сан.'),R('Бос мүшелердің оң айырмасын тап.',b+1,'Үлкенінен кішісін азайт.'),R('Ортақ нүктелер саны қанша?',0,'Көлбеуі бірдей, бос мүшелері әртүрлі.'));
+ case '3.2.4':case '3.3.1':{let h=k==='3.2.4';return make(h?`y=${a}x−${p} түзуінің осьтермен қиылысуын тап.`:`${a}x+y=${p} теңдеуінің графигін екі нүктемен анықта.`,h?R('y=0 болғанда x неге тең?',b,'Теңдеуді шеш.'):line(`y=${p}−${a}x`,'y-ті оңаша қалдыр.'),P('Ox осіндегі нүктені жаз.',b,0,'y нөлге тең.'),P('Oy осіндегі нүктені жаз.',0,h?-p:p,'x нөлге тең.'))}
+ case '3.3.2':return make(`y=x+${b} және y=−x+${2*a+b} түзулерінің қиылысуын тап.`,E('Екі өрнекті теңестір.',`x+${b}=−x+${2*a+b}`,'Екі өрнек те y-ке тең.'),R('Абсциссаны тап.',a,'x мүшелерін жина.'),dot(a,s,'x мәнін бірінші теңдеуге қой.'));
+ case '3.4.1':case '3.4.2':{let z=k==='3.4.1'?2:3;return make(`y=ax${z===2?'²':'³'} графигінде (2; ${a*2**z}) нүктесі жатыр. x=−2 болғандағы нүктені тап.`,R('a коэффициентін тап.',a,'y мәнін x дәрежесіне бөл.'),R('x=−1 болғандағы y мәнін тап.',a*(-1)**z,'Дәреженің жұптығын ескер.'),dot(-2,a*(-2)**z,'Симметрияны пайдалан.'))}
+ case '3.5':return make(`y=k/x графигінде (${a}; ${b}) нүктесі жатыр. x=${b} болғандағы нүктені тап.`,R('k санын тап.',p,'Координаталарды көбейт.'),R('x=−1 болғанда y неге тең?',-p,'Теріс санға бөл.'),dot(b,a,'Көбейтінді өзгермейді.'));
+ case '4.1':return make(`${a*100} оқушыдан ${a*20} оқушы сауалнамаға қатысты.`,R('Бас жиынтық көлемі.',a*100,'Барлық оқушыларды ал.'),R('Таңдама көлемі.',a*20,'Қатысқандарды ал.'),R('Қатысу үлесін пайызбен тап. Тек сан жаз.',20,'Қатысушылар санын жалпы санға бөліп, 100-ге көбейт.'));
+ case '4.2':return make(`1, 2, 3 мәндерінің жиіліктері ${a}, ${2*a}, ${a}.`,R('Жалпы жиілікті тап.',4*a,'Жиіліктерді қос.'),R('Екінші мәннің салыстырмалы жиілігін тап.','1/2','Жиілікті жалпы санға бөл.'),P('Салыстырмалы жиіліктер алқабының екінші нүктесін жаз.',2,'1/2','Екінші координатаға үлесті жаз.'));
+
+
+ case '5.1.1':case '5.1.2':case '5.4.1':case '5.4.2':{
+ let z=k.endsWith('1')?a:-a,cube=k.startsWith('5.4'),sign=n=>n>0?'+'+n:''+n;
+ return make(`(x${sign(z)})${cube?'³':'²'} өрнегін көпмүшеге түрлендір.`,
+ R(cube?'x² коэффициентін тап.':'x коэффициентін тап.',(cube?3:2)*z,cube?'Екінші мүшенің үш есесін ал.':'Екі еселенген көбейтіндіге назар аудар.'),
+ R('Бос мүшені тап.',cube?z**3:t,'Екінші мүшені тиісті дәрежеге шығар.'),
+ X('Жақшаларды ашып, көпмүшені жаз.',cube?`x³${sign(3*z)}x²+${3*t}x${sign(z**3)}`:`x²${sign(2*z)}x+${t}`,'Таңбаларды және коэффициенттерді тексер.'))}
+ case '5.2.1':return make(`${prod} көбейтіндісін ықшамда.`,X('Бірінші мүшені квадратта.','x²','Бірінші мүше екі жақшада да бірдей.'),R('Екінші мүшенің квадратын тап.',t,'Санды өзіне көбейт.'),X('Квадраттар айырмасын жаз.',quad,'Бірінші квадраттан екіншісін азайт.'));
+ case '5.2.2':return make(`${quad} көпмүшесін жіктеп, x=${b} кезіндегі мәнін тап.`,R('Бос мүшенің модулінен түбір тап.',a,'Оң санды ал.'),diff,R('Берілген x үшін есепте.',u-t,'Әр жақшаға x мәнін қой.'));
+ case '5.3.1':case '5.3.2':{
+ let sg=k.endsWith('1')?'+':'−',op=sg==='+'?'−':'+',term=`x²${op}${a}x+${t}`;
+ return make(`x³${sg}${w} өрнегін жікте.`,R('Сандық мүшенің модулінен куб түбір тап.',a,'Қай санның кубы осы санға тең?'),X('Квадрат үшмүше болатын көбейткішті жаз.',term,'Ортаңғы мүшенің таңбасы бастапқы таңбаға қарама-қарсы.'),F('Толық көбейтіндіні жаз.',`(x${sg}${a})(${term})`,'Сызықтық көбейткіштегі таңбаны сақта.'))}
+ case '5.5.1':return make(`(x+${a})²−x(x+${a}) өрнегін ықшамда.`,X('Қосындының квадратын аш.',`x²+${2*a}x+${t}`,'Екі еселенген көбейтіндіні ұмытпа.'),X('Азайтқышты жеке аш.',`x²+${a}x`,'Әр мүшені x-ке көбейт.'),X('Айырманы тап.',`${a}x+${t}`,'Квадрат мүшелер қысқарады.'));
+ case '5.5.2':return make(`x³−${t}x өрнегін толық жікте.`,X('Ортақ бірмүшені тап.','x','Екі мүшеге де ортақ айнымалыны тап.'),X('Жақша ішінде қалған көпмүшені жаз.',quad,'Әр мүшені ортақ көбейткішке бөл.'),F('Үш көбейткіштің көбейтіндісін жаз.',`x${prod}`,'Жақшадағы квадраттар айырмасын жікте.'));
+ case '5.6':return make(`Тік төртбұрыштың ұзындығы енінен 3 см артық. Периметрі ${2*f} см. Ені x см.`,E('Периметр бойынша теңдеу құр.',`2(x+x+3)=${2*f}`,'Ұзындық пен еннің қосындысын екі еселе.'),R('Енін тап (см).',a,'Жарты периметрден айырманы азайтып, екіге бөл.'),R('Ауданын тап (см²).',m,'Ені мен ұзындығын көбейт.'));
+ case '6.1.1':return make(`${b}/(x−${a}) өрнегін зертте.`,X('Бөлімді жаз.',`x−${a}`,'Бөлшек сызығының астындағы өрнекті қара.'),den,R('x=@x кезіндегі мәнін тап.'.replace('@x',b),b,'Алдымен бөлімді есепте.'));
+ case '6.1.2':return make(`(${quad})/(x−${a}) бөлшегін қысқарт.`,den,diff,X('Қысқартылған өрнекті жаз.',`x+${a}`,'Алым мен бөлімнің ортақ көбейткішін қысқарт.'));
+ case '6.2.1':return make(`(x+${c})/(x−${a})−${c}/(x−${a}) айырмасын тап.`,den,X('Айырманың алымын ықшамда.','x','Алымдарды азайт.'),X('Қорытынды бөлшекті жаз.',`x/(x−${a})`,'Ортақ бөлімді өзгертпе.'));
+ case '6.2.2':return make(`1/(x−${a})+1/(x+${a}) бөлшектерін қос.`,X('Ортақ бөлімді ашып жаз.',quad,'Екі бөлімді көбейт.'),X('Ортақ алымды ықшамда.','2x','Қосымша көбейткіштерді қос.'),X('Қосындыны бір бөлшекпен жаз.',`2x/(${quad})`,'Күрделі бөлімді жақшаға ал.'));
+ case '6.3.1':return make(`((x−${a})/x)·(x/(x+${a})) көбейтіндісін ықшамда.`,L('Анықталмайтын екі мәнді жаз.',0,-a,'Екі бөлімді де нөлге теңестір.'),X('Қысқаратын ортақ көбейткішті жаз.','x','Алым мен бөлімдегі бірдей көбейткішті ізде.'),X('Қысқартылған бөлшекті жаз.',`(x−${a})/(x+${a})`,'Қалған екі көбейткіштің қатынасын жаз.'));
+ case '6.3.2':return make(`(${a}/x) : (${p}/x²) өрнегін ықшамда.`,R('Тыйым салынған мәнді тап.',0,'Айнымалы бөлімде тұр.'),X('Бөлгішке кері бөлшекті жаз.',`x²/${p}`,'Алым мен бөлімді ауыстыр.'),X('Бөліндіні ықшамда.',`x/${b}`,'Бірінші бөлшекті кері бөлшекке көбейт.'));
+ case '6.3.3':return make(`(${quad})/(x−${a})−x өрнегін ықшамда.`,den,X('Бөлшектің өзін қысқарт.',`x+${a}`,'Квадраттар айырмасын қолдан.'),R('Қалған өрнектің мәнін тап.',a,'Қысқартылған өрнектен x-ті азайт.'));
+ }
+ if(g===8)switch(k){
+ case '1.1':return make(`Шаршының ауданы ${t*9} см². Қабырғасын x деп белгіле.`,E('Аудан бойынша теңдеу құр.',`x²=${t*9}`,'Қабырғаны квадратта.'),R('Қабырға ұзындығын тап (см).',3*a,'Оң түбірді таңда.'),R('Периметрді тап (см).',12*a,'Төрт қабырғаның ұзындықтарын қос.'));
+ case '1.2':return make(`√${t+1} санын көршілес бүтін сандардың арасына орналастыр.`,R('Төменгі бүтін шекті тап.',a,'Түбір астындағы саннан кіші ең жақын толық квадратты тап.'),R('Жоғарғы бүтін шекті тап.',b,'Келесі бүтін санды ал.'),R('Түбірді ондық үлеске дейін дөңгелекте.',Math.round(Math.sqrt(t+1)*10)/10,'Жүздік үлес цифрын тексер.'));
+ case '1.3':return make(`Сан түзуінде A(−${a}) және B(${a+4}) нүктелері жатыр.`,R('AB арақашықтығын тап.',2*a+4,'Координаталардың айырмасының модулін тап.'),R('Ортасының координатасын есепте.',2,'Координаталардың арифметикалық ортасын тап.'),R('A нүктесінен кесінді ортасына дейінгі қашықтықты тап.',a+2,'Кесіндінің ұзындығын екіге бөл.'));
+ case '1.4':return make(`√${2*t}+√${2*u} өрнегін ықшамда.`,R('Бірінші түбірден шығарылатын ең үлкен көбейткішті тап.',a,'Ең үлкен квадрат көбейткішті тап.'),R('Екінші түбірден шығарылатын көбейткішті тап.',b,'Түбір астында 2 қалсын.'),R('Ұқсас түбірлерді біріктір.',`${s}√(2)`,'Түбір алдындағы сандарды қос.','radical'));
+ case '1.5':return make(`y=√x графигін зертте. Ординатасы ${a} болатын нүктені тап.`,I('Анықталу облысын аралықпен жаз.','[0;+∞)','Түбір астындағы өрнек теріс болмайды.'),R('Абсциссаны тап.',t,'Ординатаны квадратта.'),P('Нүктені толық жаз.',t,a,'Алдымен x, содан соң y.'));
+ case '2.1':return make(`${a}x²−${a*t}=0 толымсыз квадрат теңдеуін шеш.`,R('Квадрат мүшенің коэффициентін тап.',a,'x² алдындағы санды анықта.'),R('x² мәнін тап.',t,'Бос мүшені көшіріп, коэффициентке бөл.'),L('Екі нақты түбірін жаз.',-a,a,'Оң және теріс түбірді қатар ал.'));
+ case '2.2':{const lo=[2,-2,-3][j],hi=[3,5,-1][j],eqn=['x²−5x+6=0','x²−3x−10=0','x²+4x+3=0'][j];return make(`${eqn} теңдеуін түбірлер формуласы арқылы шеш.`,
+ R('Дискриминантты есепте.',(hi-lo)**2,'D=b²−4ac. Сызықтық коэффициентті таңбасымен ал.'),
+ R('Кіші түбірді тап.',lo,'Алымда −b−√D, бөлімде 2a болады.'),
+ R('Үлкен түбірді тап.',hi,'Алымда −b+√D, бөлімде 2a болады.'));}
+ case '2.3':return make(`${ex} теңдеуін Виет теоремасымен шеш.`,R('Түбірлердің қосындысын тап.',s,'Сызықтық коэффициентті қарама-қарсы таңбамен ал.'),R('Түбірлердің көбейтіндісін тап.',p,'Келтірілген теңдеудің бос мүшесін қара.'),rootpair);
+ case '2.4':return make(`${ex} теңдеуінің түбірлері x₁ және x₂. Түбірлер квадраттарының қосындысын тап.`,R('Түбірлер қосындысының квадратын тап.',s*s,'Виет теоремасы бойынша қосындыны тауып, квадратта.'),R('Көбейтіндінің екі есесін есепте.',2*p,'Бос мүшені екі еселе.'),R('Квадраттар қосындысын тап.',t+u,'Қосынды квадратынан екі еселенген көбейтіндіні азайт.'));
+ case '2.5':return make(`x⁴−${t+u}x²+${t*u}=0 теңдеуінде t=x² алмастыруын қолдан.`,E('t арқылы квадрат теңдеуді жаз.',`t²−${t+u}t+${t*u}=0`,'x⁴ орнына t² жаз.'),L('t мәндерін тап.',t,u,'Қосындысы мен көбейтіндісіне қара.'),R('Барлық нақты x түбірлерін жаз.',`-${b};-${a};${a};${b}`,'Әр оң t екі нақты түбір береді.','set'));
+ case '2.6':return make(`Тік төртбұрыштың ауданы ${p} см². Ұзындығы енінен 1 см артық. Ені x см.`,E('Ауданға арналған теңдеу құр.',`x(x+1)=${p}`,'Ені мен ұзындығын көбейт.'),R('Оң түбірді тап.',a,'Теріс ұзындық жарамайды.'),R('Периметрді есепте (см).',2*s,'Ұзындығы енінен бірге артық.'));
+ case '2.7':return make(`x+y=${s}, xy=${p} жүйесін x<y шартымен шеш.`,X('y мәнін x арқылы өрнекте.',`${s}−x`,'Қосындыдан x-ті азайт.'),E('Бір айнымалысы бар квадрат теңдеуді жаз.',ex,'Өрнекті екінші теңдеуге қой.'),P('Шартқа сай шешім жұбын жаз.',a,b,'Кіші сан x болады.'));
+ case '3.1':return make(`y=x²−${2*a}x+${t-b} параболасының төбесін тап.`,R('Симметрия осінің абсциссасын тап.',a,'−b/(2a) формуласын қолдан.'),R('Төбенің ординатасын тап.',-b,'Табылған абсциссаны функцияға қой.'),P('Төбені координаталарымен жаз.',a,-b,'Координаталардың ретін сақта.'));
+ case '3.2':return make(`y=x² графигін оңға ${a} бірлік, жоғары ${b} бірлік жылжыт.`,X('Жақша ішіндегі өрнекті жаз.',`x−${a}`,'Оңға ығысқанда аргументтен ығысуды азайт.'),E('Жаңа функцияның теңдеуін жаз.',`y=(x−${a})²+${b}`,'Тік жылжуды жақша сыртына қос.'),P('Жаңа төбені жаз.',a,b,'Бастапқы төбе координаталар басында.'));
+ case '4.1':return make(`Бағанды диаграммадағы 1, 2, 3 мәндерінің жиіліктері тиісінше ${a}, ${2*a}, ${a}.`,R('Таңдама көлемін тап.',4*a,'Жиіліктерді қос.'),R('Моданы тап.',2,'Ең биік бағанның мәнін анықта.'),R('Арифметикалық ортаны тап.',2,'Мәндерді жиілігіне көбейтіп қос та, жалпы санға бөл.'));
+ case '4.2':return make(`Таңдама берілген — ${10-a}, ${10-a}, ${10+a}, ${10+a}. Дисперсияны n-ге бөліп есепте.`,R('Орта мәнді тап.',10,'Мәндерді қосып, төрткe бөл.'),R('Дисперсияны есепте.',t,'Ауытқу квадраттарының орта мәнін тап.'),R('Стандартты ауытқуды есепте.',a,'Дисперсиядан арифметикалық квадрат түбір ал.'));
+ case '5.1':return make(`x²+${t}≥${2*a}x теңсіздігін квадратқа келтіріп дәлелде.`,X('Сол жақ пен оң жақтың айырмасын жаз.',`x²−${2*a}x+${t}`,'Оң жақты сол жаққа көшір.'),R('Айырманы толық квадрат түрінде жаз.',`(x−${a})²`,'Айырма квадраты формуласын қолдан.','square'),R('Теңдік орындалатын x мәнін тап.',a,'Квадрат теріс болмайды. Оның негізін нөлге теңестір.'));
+ case '5.2':return make(`${xp}≤0 теңсіздігін шеш.`,rootpair,F('Сол жақты көбейткіштерге жікте.',`(x−${a})(x−${b})`,'Түбірлер арқылы жіктеу формуласын қолдан.'),I('Шешімді аралықпен жаз.',`[${a};${b}]`,'Параболаның тармақтары жоғары бағытталған. Шекараларды қос.'));
+ case '5.3':return make(`(x−${a})/(x−${b})≥0 теңсіздігін шеш.`,R('Алымның нөлін тап.',a,'Алымды нөлге теңестір.'),R('Бөлім нөлге тең болатын мәнді тап.',b,'Бұл нүктені шешімге қосуға болмайды.'),I('Шешімді екі аралықтың бірігуі түрінде жаз.',`(−∞;${a}]∪(${b};+∞)`,'Алым мен бөлім таңбалары бірдей аралықтарды ал. Алымның нөлін қос.'));
+
+
+ case '6.1':return make(`${a*102} санының бөлінгіштігін тексер.`,R('Цифрлар қосындысын тап.',3*a,'Жүздік, ондық және бірліктерді қос.'),R('3-ке бөлгендегі бөліндіні тап.',34*a,'Цифрлар қосындысы 3-ке бөлінеді.'),R('6-ға бөлгендегі бөліндіні тап.',17*a,'Алдыңғы бөліндіні екіге бөл.'));
+ case '6.2':return make(`${2*[5,7,11][j]} санын жай көбейткіштерге жікте.`,R('Ең кіші жай бөлгішін тап.',2,'Соңғы цифр жұп.'),R('Екінші жай бөлгішін тап.',[5,7,11][j],'Бірінші бөлгішке бөл.'),R('Оң бөлгіштер саны қанша?',4,'1 мен санның өзін ұмытпа.'));
+ case '6.3':return make(`${6*a} және ${9*a} сандары берілген.`,R('ЕҮОБ-ты тап.',3*a,'Екі санның ортақ бөлгіштерін қара.'),R('Екі санның көбейтіндісін тап.',54*t,'Екі санды көбейт.'),R('ЕКОЕ-ні тап.',18*a,'Көбейтіндіні ЕҮОБ-қа бөл.'));
+ case '6.4':return make(`${7*a+5} санын 7-ге қалдықпен бөл.`,R('Толымсыз бөліндіні тап.',a,'7-нің берілген саннан аспайтын ең үлкен еселігін қара.'),R('Қалдықты тап.',5,'Бөлінгіштен көбейтіндіні азайт.'),R('Келесі еселікке дейін қанша жетпейді?',2,'Бөлгіш пен қалдықтың айырмасын тап.'));
+ case '6.5':return make(`${4*a+1} кітап ${a} сөреге қойылды. Ең толы сөреде кемінде неше кітап бар?`,R('Әр сөреге төрттен қойғанда қанша кітап сыяды?',4*a,'Сөре санын төртке көбейт.'),R('Қанша кітап артық қалады?',1,'Жалпы саннан сыйғанын азайт.'),R('Ең толы сөредегі кітап санының ең кіші мүмкін мәні қандай?',5,'Қалған кітапты бір сөреге қою керек.'));
+ }
+ if(g===9)switch(k){
+ case '1.1':return make(`(x−${a})²+(y+${b})²=${c*c} шеңберін зертте.`,P('Центрін жаз.',a,-b,'Жақшадағы таңбаларды ескер.'),R('Радиусын тап.',c,'Оң жақтан квадрат түбір ал.'),P('Ең оң жақ нүктесін жаз.',a+c,-b,'Центрдің абсциссасына радиусты қос.'));
+ case '1.2':return make(`x+y=${s}, x²+y²=${t+u} жүйесін x>y шартымен шеш.`,R('xy көбейтіндісін тап.',p,'Қосындының квадратынан квадраттардың қосындысын азайтып, екіге бөл.'),E('Түбірлері x және y болатын t арқылы теңдеу жаз.',`t²−${s}t+${p}=0`,'Виет теоремасына кері теореманы қолдан.'),P('Реттелген жұпты жаз.',b,a,'Үлкен сан бірінші тұрады.'));
+ case '1.3':return make(`Дәптер мен қалам бірге ${100*s} теңге. Дәптер қаламнан 100 теңге қымбат. Бағаларын x және y деп ал.`,R('Қосынды және айырма теңдеулерінен жүйе құр.',`x+y=${100*s};x−y=100`,'Алдымен қосындыны, кейін айырманы теңестір.','system'),R('Дәптер бағасын тап.',100*b,'Екі теңдеуді қос.'),R('Қалам бағасын тап.',100*a,'Жалпы бағадан дәптер бағасын азайт.'));
+ case '1.4':return make(`${a}x+y≤${2*a+b} теңсіздігін y арқылы өрнектеп, x=2 кезінде зертте.`,R('y-ті сол жақта жалғыз қалдыр.',`y≤${2*a+b}−${a}x`,'x мүшесін оң жаққа көшір.','ineq'),R('y-тің ең үлкен мәнін тап.',b,'x орнына 2 қой.'),I('y мәндерін аралықпен жаз.',`(−∞;${b}]`,'Жоғарғы шекараны қос.'));
+ case '2.1':return make(`Сөреде ${a} алгебра, ${b} геометрия, ${c} физика кітабы бар. Барлығы әртүрлі.`,R('Математика кітабын таңдаудың неше жолы бар?',s,'Екі математикалық пәнді біріктір.'),R('Кез келген бір кітапты таңдаудың неше жолы бар?',s+c,'Үш топты қос.'),R('Алгебрадан басқа бір кітапты неше тәсілмен алуға болады?',b+c,'Жалпы саннан алгебра кітаптарын алып таста.'));
+ case '2.2':return make(`Сахнаға ${a} жейде, ${b} шалбар және 2 баскиім дайындалды.`,R('Жейде мен шалбарды жұптау саны.',p,'Әр жейдеге барлық шалбар сәйкес келеді.'),R('Баскиімді де таңдағанда неше жиынтық бар?',2*p,'Жұптар санын баскиім санына көбейт.'),R('Бір жейде жарамаса, қанша жиынтық қалады?',2*(a-1)*b,'Жейделер санын бірге азайт.'));
+ case '2.3':return make(`${a} түрлі таңбадан қайталауға рұқсат етілген үш таңбалы код жасалады.`,R('Бірінші орынға неше таңба жарайды?',a,'Шектеу жоқ.'),R('Алғашқы екі орынның нұсқа саны.',t,'Әр орынға бірдей таңдау бар.'),R('Толық кодтар санын тап.',w,'Таңба санын үшінші дәрежеге шығар.'));
+ case '2.4':return make(`${c} оқушыдан капитан мен орынбасар сайланады.`,R('Капитанға үміткерлер саны.',c,'Барлығы үміткер.'),R('Капитан сайланған соң қанша үміткер қалады?',c-1,'Бір адам екі қызмет атқармайды.'),R('Таңдаудың жалпы саны.',c*(c-1),'Қызметтердің реті маңызды.'));
+ case '2.5':return make(`${c} оқушыдан екі адамдық команда құрылады.`,R('Реті ескерілген жұптар саны.',c*(c-1),'Таңдалған адамды қайта алма.'),R('Әр топ неше рет саналды?',2,'Екі адамның орнын ауыстыр.'),R('Әртүрлі командалар саны.',c*(c-1)/2,'Қайталануды жой.'));
+ case '2.6':return make(`(x+${a})⁵ өрнегіндегі x³ бар мүшені тап.`,R('Сандық қосылғыштың дәреже көрсеткіші.',2,'Екі дәреже көрсеткішінің қосындысы бес.'),R('Биномдық коэффициентті тап.',10,'Бес орыннан екеуін таңда.'),X('Ізделінді мүшені толық жаз.',`${10*t}x³`,'Биномдық коэффициентті санның квадратына көбейт.'));
+ case '3.1':return make(`Тізбектің жалпы мүшесі aₙ=${a}n+1.`,R('Бірінші мүшені тап.',b,'n орнына бір қой.'),R('Бесінші мүшені тап.',5*a+1,'n орнына бес қой.'),R(`Қай нөмірлі мүше ${a*8+1} санына тең?`,8,'Жалпы мүшені осы санға теңестір.'));
+ case '3.2*':case '3.2':return make(`${a}+${2*a}+…+${a}n қосындысы үшін индукция қадамын толықтыр.`,R('n=1 кезіндегі қосындыны тап.',a,'Бірінші қосылғышты ал.'),X('n=k болғанда келесі қосылғышты жаз.',`${a}(k+1)`,'n орнына k+1 қой.'),X('Алғашқы k+1 мүшенің қосындысын k арқылы жаз.',`${a}(k+1)(k+2)/2`,'Алғашқы k мүшенің қосындысына келесі мүшені қос.'));
+ case '3.3':return make(`Арифметикалық прогрессияның алғашқы мүшелері ${b}, ${s}, ${s+a}, …`,R('Айырымды тап.',a,'Көршілес мүшелерді азайт.'),X('n-ші мүшенің өрнегін жаз.',`${a}n+1`,'Бірінші мүшеге n−1 айырымды қос.'),R('Оныншы мүшені есепте.',10*a+1,'n орнына он қой.'));
+ case '3.4':return make(`Геометриялық прогрессия берілген — 3, ${3*a}, ${3*t}, …`,R('Еселігін тап.',a,'Екінші мүшені біріншіге бөл.'),R('n-ші мүшенің өрнегін жаз.',`3×${a}^(n−1)`,'Бірінші мүшені еселіктің n−1 дәрежесіне көбейт.','formula'),R('Бесінші мүшені есепте.',3*t*t,'Еселіктің төртінші дәрежесін ал.'));
+ case '3.5':return make(`Арифметикалық прогрессияның бірінші мүшесі ${b}, айырмасы ${a}. Алты мүшенің қосындысын тап.`,R('Алтыншы мүшені тап.',b+5*a,'Бес айырымды қос.'),R('Бірінші мен соңғы мүшенің арифметикалық ортасын тап.',(2*b+5*a)/2,'Қосындыны екіге бөл.'),R('Алты мүшенің қосындысын тап.',3*(2*b+5*a),'Орта мәнді алтыға көбейт.'));
+ case '3.6':return make(`${t}, ${a}, 1, … шексіз кемімелі геометриялық прогрессиясы берілген.`,R('Еселігін тап.',`1/${a}`,'Көршілес мүшелердің қатынасын ал.'),R('1−q мәнін тап.',`${a-1}/${a}`,'Ортақ бөлімге келтір.'),R('Шексіз қосындыны тап.',`${w}/${a-1}`,'Бірінші мүшені 1−q мәніне бөл.'));
+ case '4.1':{const angle=[60,45,30][j],n=180/angle;return make(`${angle}° бұрышын радианға айналдырып, радиусы ${2*n} см шеңбердің сәйкес доғасын тап.`,R('Бұрыштың 180°-қа қатынасын тап.',`1/${n}`,'Градус санын 180-ге бөл.'),R('Радиандық өлшемді π арқылы жаз.',`π/${n}`,'Қатынасты π санына көбейт.','pi'),R('Доға ұзындығын π арқылы жаз (см).','2π','Радиандық өлшемді радиусқа көбейт.','pi'))}
+ case '4.2':return make(`Бұрыштың соңғы қабырғасы (${3*a}; ${4*a}) нүктесі арқылы өтеді.`,R('Координаталар басына дейінгі қашықтықты тап.',5*a,'Пифагор теоремасын қолдан.'),R('Бұрыштың синусын тап.','4/5','Ординатаны радиусқа бөл.'),R('Бұрыштың косинусын тап.','3/5','Абсциссаны радиусқа бөл.'));
+ case '4.3':{let z=[30,45,60][j],r=['1/2','√(2)/2','√(3)/2'][j];return make(`sin(${360+z}°) және sin(−${z}°) мәндерін салыстыр.`,R('Алғашқы бұрыштың бір айналымнан қалған бөлігін градуспен жаз.',z,'360°-ты азайт.'),R('Алғашқы синусты есепте.',r,'Периодтылықты қолдан.'),R('Екінші синусты тап.',`−${r}`,'Синус тақ функция.'))}
+ case '4.4':{let z=[30,45,60][j];return make(`cos(${180-z}°) мәнін келтіру формуласымен тап.`,R('180°-қа дейінгі сүйір бұрышты градуспен тап.',z,'Берілген бұрышты 180°-тан азайт.'),R('Сүйір бұрыштың косинусын есепте.',['√(3)/2','√(2)/2','1/2'][j],'Кестелік мәнін еске түсір.'),R('Бастапқы бұрыштың косинусын тап.',['−√(3)/2','−√(2)/2','−1/2'][j],'Екінші ширекте косинус теріс.'))}
+ case '4.5':{let z=[30,45,60][j];return make(`sin(2·${z}°) мәнін қос бұрыш формуласымен тап.`,R('Бастапқы бұрыштың синусын тап.',['1/2','√(2)/2','√(3)/2'][j],'Кестелік синусты ал.'),R('Бастапқы бұрыштың косинусын тап.',['√(3)/2','√(2)/2','1/2'][j],'Кестелік косинусты ал.'),R('Қос бұрыштың синусын есепте.',['√(3)/2','1','√(3)/2'][j],'Синус пен косинус көбейтіндісін екі еселе.'))}
+ case '5.1':return make(`Қорапта ${a} көк және ${b} ақ шар бар. Бір шар кездейсоқ алынады.`,R('Барлық шар санын тап.',s,'Екі санды қос.'),R('Көк шар шығу ықтималдығын тап.',`${a}/${s}`,'Көк шар санын жалпы санға бөл.'),R('Ақ шар шығу ықтималдығын тап.',`${b}/${s}`,'Қарама-қарсы оқиғаны қолдан.'));
+ case '5.2':return make(`Қабырғасы ${2*a} см шаршының ішінде қабырғасы ${a} см боялған шаршы бар. Нүкте бірқалыпты кездейсоқ таңдалады.`,R('Үлкен шаршының ауданын тап.',4*t,'Қабырғаны квадратта.'),R('Боялған ауданды тап.',t,'Кіші шаршының ауданын есепте.'),R('Боялған бөлікке түсу ықтималдығын тап.','1/4','Аудандардың қатынасын ал.'));
+ case '6.1':return make(`${ex} теңдеуінің түбірлерінен арифметикалық прогрессия басталады. Кіші түбір бірінші тұрады.`,rootpair,R('Прогрессияның айырымын тап.',1,'Үлкенінен кішісін азайт.'),R('Алғашқы он мүшенің қосындысын тап.',5*(2*a+9),'Бірінші мен оныншы мүшелердің қосындысын беске көбейт.'));
+ }
+ throw Error(g+' '+k)
+}
+
+
+
+const stepsKind={num:'Сан немесе бөлшек',expr:'Өрнек',eq:'Теңдеу',point:'(x; y)',set:'Мәндерді «;» арқылы бөл',system:'Екі теңдеуді «;» арқылы бөл',factor:'Көбейтінді',interval:'Аралық',square:'Толық квадрат',radical:'Ықшам түбір',formula:'n арқылы өрнек',ineq:'Теңсіздік',standard:'Стандарт түр',pi:'π арқылы өрнек'};
+const clean9=v=>String(v).trim().replace(/−|–|—/g,'-').replace(/[×·]/g,'*').replace(/÷/g,'/').replace(/,/g,'.').replace(/х/gi,'x').replace(/у/gi,'y').replace(/π|pi/gi,'π').replace(/sqrt/gi,'√').replace(/cbrt/gi,'∛').replace(/>=/g,'≥').replace(/<=/g,'≤').replace(/([⁻⁺]?[⁰¹²³⁴⁵⁶⁷⁸⁹]+)/g,(_,v)=>'^'+[...v].map(c=>c==='⁻'?'-':c==='⁺'?'+':'⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)).join('')).replace(/\s/g,'');
+const tiny=(x,y)=>Number.isFinite(x)&&Number.isFinite(y)&&Math.abs(x-y)<1e-9;
+const num=v=>{
+ let t=String(v);if(/\d\s+\d/.test(t))return NaN;
+ t=clean9(t);
+ for(let n=0;n<9;n++){
+  let found=Array.from(t.matchAll(/(sin|cos|ctg|tg)\(/g)).pop();if(!found)break;
+  let i=found.index+found[0].length,end=i,depth=1;
+  for(;end<t.length&&depth;end++){if(t[end]==='(')depth++;if(t[end]===')')depth--}
+  if(depth)return NaN;
+  let name=found[1],arg=t.slice(i,end-1);
+  let angle=MathPad.number(arg.replace(/°$/,''))*(arg.endsWith('°')?Math.PI/180:1);
+  if(!Number.isFinite(angle)||Math.abs(angle)>1e6)return NaN;
+  let c=Math.cos(angle),s=Math.sin(angle);
+  if(name==='tg'&&Math.abs(c)<1e-12||name==='ctg'&&Math.abs(s)<1e-12)return NaN;
+  const value=({sin:s,cos:c,tg:s/c,ctg:c/s})[name];
+  t=t.slice(0,found.index)+'('+value.toFixed(14)+')'+t.slice(end)
+ }
+ return MathPad.number(t)
+};
+function notation(value){
+ const v=String(value).trim();if(!v)return '';
+ if(v.length>240)return esc(v);
+ if(!/[A-Za-zхуХУαβ<>≤≥=∪∞∈\[\]{}]/.test(v)&&!(v.includes(';')&&v.startsWith('(')))return MathPad.display(v);
+ if(/[^0-9a-zA-ZхуХУαβπ√∛□.±+\-−,*×·÷/:;()²³⁴⁵⁶⁷⁸⁹⁰¹⁻⁺ⁿ^=<>≤≥≠∅∪∩∞∈\[\]{}°!|_%\s]/.test(v))return esc(v);
+ const supers='⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺ⁿᵏ';
+ const exp=t=>Array.from(t,x=>supers['0123456789-+nk'.indexOf(x)]).join('');
+ let raw=clean9(v).replace(/\^\(([0-9nk+-]+)\)|\^([+-]?\d+|n|k)/g,(_,a,b)=>exp(a||b)).replace(/\*/g,'·').replace(/-/g,'−').replace(/\./g,',');
+ let lines=raw.includes('=')&&raw.includes(';')?raw.split(';'):[raw];
+ return (lines.length>1?'<span class="s9-system">':'')+lines.map(t=>'<span>'+AtlasMath.equation(t)+'</span>').join('')+(lines.length>1?'</span>':'')
+}
+// Sparse polynomials in a bounded grammar, with rational coefficients represented by a common denominator.
+function poly(input){
+ let s=clean9(input).replace(/\/(\d+(?:\.\d+)?(?:[xyabntk](?:\^(?:\d+|\(\d+\)))?)+)/g,'/($1)'),i=0,ops=0,variables='xyabntk';
+ const bad=()=>{throw Error('syntax')},take=c=>s[i]===c?(i++,true):false;
+ if(!s||s.length>130||/\d\s+\d/.test(input))bad();
+ const unit=(v,l='')=>new Map(v?[[l,v]]:[]),one=()=>unit(1);
+ function combine(A,B,mode){
+  let out=mode===2?new Map():new Map(A);
+  function inc(k,v){
+   if(++ops>6000||k.length>14||out.size>80)bad();
+   v=(out.get(k)||0)+v;if(!Number.isSafeInteger(v))bad();if(v)out.set(k,v);else out.delete(k)
+  }
+  for(let [x,n] of B)if(mode===2){for(let [y,m] of A)inc([...(x+y)].sort().join(''),n*m)}
+   else inc(x,n*mode);
+  return out
+ }
+ const mul=(A,B)=>combine(A,B,2);
+ function expr(depth){
+  let a=prod(depth);
+  while(s[i]==='+'||s[i]==='-'){
+   let c=s[i++],b=prod(depth);
+   a=[combine(mul(a[0],b[1]),mul(a[1],b[0]),c==='+'?1:-1),mul(a[1],b[1]),'sum']
+  }
+  return a
+ }
+ function prod(depth){
+  const parts=p=>p[2]==='mul'?p[4]:[...p[0].keys()].some(t=>t)?1:0;
+  const weight=p=>p[2]==='mul'?p[3]:parts(p)||Math.abs(p[0].get('')||0)!==Math.abs(p[1].get('')||0)?1:0;
+  let a=atom(depth);
+  while(i<s.length&&('*/('+variables).includes(s[i])){
+   let div=take('/');if(!div)take('*');
+   let b=atom(depth);
+   if(div){if(!b[0].size||[...b[1].keys()].some(x=>x))bad();b=[b[1],b[0]]}
+   a=[mul(a[0],b[0]),mul(a[1],b[1]),div?'div':'mul',weight(a)+weight(b),parts(a)+parts(b)]
+  }
+  return a
+ }
+ function atom(depth){
+  if(depth>20||i>=s.length)bad();
+  let sign=take('-')?-1:(take('+'),1),a;
+  if(take('(')){a=expr(depth+1);if(!take(')'))bad()}
+  else if(s[i]&&variables.includes(s[i]))a=[unit(1,s[i++]),one(),'var'];
+  else{
+   let tok=/^(?:\d+(?:\.\d+)?|\.\d+)/.exec(s.slice(i));if(!tok||tok[0].length>10)bad();
+   i+=tok[0].length;
+   let parts=tok[0].split('.');a=[unit(Number(parts.join(''))),unit(10**(parts[1]||'').length),'const']
+  }
+  if(take('^')){
+   let group=take('('),p=/^\d+/.exec(s.slice(i));if(!p||+p[0]>12)bad();i+=p[0].length;
+   if(group&&!take(')'))bad();
+   let x=one(),y=one();for(let j=0;j<+p[0];j++){x=mul(x,a[0]);y=mul(y,a[1])}
+   if(+p[0]===0&&!a[0].size)bad();
+   a=[x,y,'power',+p[0]]
+  }
+  if(sign<0)a[0]=mul(unit(-1),a[0]);return a
+ }
+ let out=expr(0);if(i!==s.length||!out[1].size)bad();return out
+}
+function proportional(A,B){
+ if(!A.size||A.size!==B.size)return null;
+ let [key,a]=A.entries().next().value,b=B.get(key);if(!b)return null;
+ for(const [k,n] of A)if(!B.has(k)||BigInt(n)*BigInt(b)!==BigInt(B.get(k))*BigInt(a))return null;
+ return [a,b]
+}
+function same(A,B){
+ let d=proportional(A[1],B[1]);if(!d)return false;
+ if(!A[0].size&&!B[0].size)return true;
+ let n=proportional(A[0],B[0]);return !!n&&BigInt(n[0])*BigInt(d[1])===BigInt(n[1])*BigInt(d[0])
+}
+function relation(a,b){
+ const get=s=>{
+  let t=clean9(s).match(/^([^=<>≤≥]+)([=<>≤≥])([^=<>≤≥]+)$/);if(!t)throw Error('relation');
+  let p=poly('('+t[1]+')-('+t[3]+')');if([...p[1].keys()].some(x=>x))throw Error();
+  return [p[0],t[2],p[1].get('')]
+ };
+ let [p,u,e]=get(a),[q,v,f]=get(b),r=proportional(p,q);
+ if(!r)return false;
+ return (r[0]*r[1]*e*f>0?u:({'=':'=','<':'>','>':'<','≤':'≥','≥':'≤'})[u])===v
+}
+function entries(s,point){
+ let v=clean9(s);
+ if(v.startsWith('{')&&v.endsWith('}')||v.startsWith('(')&&v.endsWith(')')&&v.includes(';')&&!v.includes(');'))v=v.slice(1,-1);
+ if(point&&/^[xy]=/.test(v)&&!/^x=[^;]+;y=/.test(v))return [];
+ if(!point&&/^±/.test(v))v=v.slice(1)+';−('+v.slice(1)+')';
+ return v.split(';').map(x=>num(x.replace(/^[xyt](?:[1234₁₂₃₄])?=/,'')))
+}
+function interval(v){
+ let t=clean9(v).replace(/^[xy]∈/,'').replace(/U/g,'∪').replace(/\+∞/g,'∞');
+ let h=/^([^<>≤≥]+)(<|≤)[xy](<|≤)([^<>≤≥]+)$/.exec(t);
+ if(h)t=(h[2]==='<'?'(':'[')+h[1]+';'+h[4]+(h[3]==='<'?')':']');
+ h=/^[xy]([<>≤≥])(.+)$/.exec(t);
+ if(h)t=['≥','>'].includes(h[1])?(h[1]==='≥'?'[':'(')+h[2]+';∞)':'(-∞;'+h[2]+(h[1]==='≤'?']':')');
+ return t.split('∪').map(s=>{
+  const p=s.match(/^(\[|\()([^;]+);([^;]+)(\]|\))$/);if(!p)throw Error();
+  const end=v=>v==='-∞'||v==='∞'?v:Number.isFinite(num(v))?num(v).toFixed(8):(()=>{throw Error()})();
+  return p[1]+end(p[2])+';'+end(p[3])+p[4]
+ }).sort().join('∪')
+}
+function judge(row,input){
+ const raw=String(input??'').trim(),a=clean9(raw),b=clean9(row.a),k=row.kind;
+ if(!raw||a.includes('□'))return 'Бос орындарды толтыр.';
+ if(a.length>140||/\d\s+\d/.test(raw))return 'Өрнектің жазылуын тексер.';
+ try{
+ let ok=false;
+ if(k==='point'||k==='set'){
+  let x=entries(a,k==='point'),y=entries(b,k==='point');
+  if(x.length!==y.length||x.some(v=>!isFinite(v)))return k==='point'?'Координаталарды нүктелі үтірмен бөл.':'Мәндер санын тексер. Арасына нүктелі үтір қой.';
+  if(k==='set'){x.sort((a,b)=>a-b);y.sort((a,b)=>a-b)}
+  ok=y.every((v,i)=>tiny(v,x[i]));
+  if(!ok&&k==='point'&&tiny(x[0],y[1])&&tiny(x[1],y[0]))return 'Абсцисса мен ординатаның орнын ауыстырдың.';
+  if(!ok&&k==='set'&&y.length===2&&tiny(x[0]*x[1],y[0]*y[1]))return 'Көбейтінді дұрыс. Екі санның қосындысы мен таңбаларын тексер.';
+ }else if(k==='system'){
+  let x=a.split(';'),y=b.split(';');if(x.length!==2)return 'Екі теңдеуді нүктелі үтірмен бөл.';
+  ok=relation(x[0],y[0])&&relation(x[1],y[1])||relation(x[1],y[0])&&relation(x[0],y[1])
+ }else if(k==='interval'){
+  let x=interval(a),y=interval(b);ok=x===y;
+  if(!ok&&x.replace(/[()[\]]/g,'')===y.replace(/[()[\]]/g,''))return 'Шекаралар дұрыс. Қай шеткі нүкте шешімге кіретінін тексер.';
+ }else if(k==='eq'||k==='ineq'){
+  ok=relation(a,b);
+  if(ok&&/^y[=≤]/.test(b)&&!/^y[=≤]/.test(a))return 'y айнымалысын сол жақта жеке қалдыр.';
+ }else if(['expr','factor','square'].includes(k)){
+  let x=poly(a),y=poly(b);ok=same(x,y);
+  if(ok&&k==='factor'&&(x[2]!=='mul'||x[3]<y[3]||x[4]<y[4]))return 'Мәні сәйкес, енді толық көбейткіштерге жікте.';
+  if(ok&&k==='square'&&(x[2]!=='power'||x[3]!==2))return 'Екімүшені жақшаға алып, квадратта.';
+  if(ok&&k==='expr'&&y[2]==='sum'&&x[2]!=='sum'&&!b.includes('('))return 'Тепе-теңдік дұрыс. Жақшаларды ашып жаз.';
+ }else if(k==='formula'){
+  let norm=s=>s.replace(/^[ab](?:_?n|ₙ)?=/,'').replace(/\^\(([0-9n]+)\)/g,'^$1').replace(/\*\(/g,'(').replace(/\*/g,'·');
+  ok=norm(a)===norm(b);
+ }else{
+  let v=a;
+  if(row.l?.startsWith('Дискриминант'))v=v.replace(/^[dD]=/,'');
+  if(row.l?.includes('түбірді тап'))v=v.replace(/^x(?:[12₁₂])?=/,'');
+  let x=num(v),y=num(b);if(!Number.isFinite(x))return MathPad.message(a)||'Сандық өрнекті тексер.';
+  ok=tiny(x,y);
+  if(ok&&k==='pi'&&!a.includes('π'))return 'Жауапты π арқылы дәл жаз.';
+  if(ok&&k==='radical'&&(!a.includes('√')||a.split('√').length!==2||!a.match(/√\(?2\)?$/)))return 'Ұқсас түбірлерді қосып, түбір астында 2 қалдыр.';
+  if(ok&&k==='standard'&&!/^[1-9](\.\d+)?\*10\^\(?[+-]?\d+\)?$/.test(a))return 'Коэффициент бірден кем емес, оннан кіші болсын. Онның дәрежесін көрсет.';
+  if(!ok&&tiny(x,-y))return 'Санның модулі дұрыс. Таңбасын тексер.'
+ }
+ return ok?'':row.h
+ }catch{return k==='interval'?'Аралықтың шекараларын «;» арқылы бөл.':k==='system'?'Әр теңдеуде теңдік белгісі болсын.':k==='eq'||k==='ineq'?'Екі жақты және салыстыру белгісін тексер.':'Көбейту белгісін, жақшаларды және дәрежелерді тексер.'}
+}
+
+
+
+const key='atlas.steps.v9.',mapKey=g=>key+g+'.progress',progress=g=>read(mapKey(g),{});
+const st=i=>['I','II','III'][i],idx='123',mark='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M3 19h6v-5h6V9h6M3 4h7v4M3 11l7-7"/></svg>';
+const b9=(a,t,v='',cl='')=>`<button type="button" class="s9btn ${cl}" data-s9="${a}" data-num="${v}">${t}</button>`;
+const special={'sin':'Синус','cos':'Косинус','tg':'Тангенс','ctg':'Котангенс','sys':'Теңдеулер жүйесі','pt':'Координаталар','int':'Жабық аралық','both':'Екі ашық аралық',';':'Нүктелі үтір','°':'Градус'};
+function symbols(){
+ const list=[['Алгебра',['x','y','a','b','n','k','t','=','(',')',';','±','pt','sys','³','%']],['Аралық',['x','y','<','>','≤','≥','≠','=','[',']','(',')',';','∞','∪','∈']],['Тригонометрия',['sin','cos','tg','ctg','π','°','α','β','x','y','=','+','−','(',')',';']]];
+ return `<div class="s9symbols"><div class="s9tabs">${list.map(([t],i)=>`<button type="button" data-s9="symbols" data-num="${i}" aria-pressed="${i===0}">${t}</button>`).join('')}</div>${list.map(([,l],i)=>`<div class="s9keys" ${i?'hidden':''}>${l.map(k=>`<button type="button" title="${esc(special[k]||k)}" aria-label="${esc(special[k]||k)}" data-mp="${esc(k)}">${k==='pt'?'(x;y)':k==='sys'?'<svg viewBox="0 0 24 22" width="21" height="20" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M8 2C2 2 8 11 2 11C8 11 2 20 8 20M12 5h9M12 8h9M12 14h9M12 17h9"/></svg>':esc(k)}</button>`).join('')}</div>`).join('')}</div>`
+}
+function notebook(id){
+ const a=read(key+'note.'+id,['']);
+ const lines=(Array.isArray(a)&&a.length?a:['']).slice(0,12);
+ return `<details class="s9draft" data-notebook="${esc(id)}"><summary>${mark} Шешу дәптері <small>· еркін жазба</small></summary><p>Әр түрлендіруді жеке жолға жаз. Бұл жазбаларға балл берілмейді. Бағаланатын есептер «Қадамдап шешу» бөлімінде.</p><div class="s9lines">${lines.map((v,i)=>line(v,i)).join('')}</div><div class="s9row">${b9('add','＋ Жол қосу') }${b9('backanswer','Жауапқа оралу ↑','','s9soft')}</div></details>`
+}
+function line(v,i){
+ return `<div class="s9line"><b>${i+1}</b><div><input type="text" maxlength="130" data-note="1" aria-label="${i+1}-жол" spellcheck="false" inputmode="${MathPad.mode()}" value="${esc(v)}" placeholder="…"><span class="am-preview" aria-live="polite">${notation(v)}</span></div><button type="button" data-s9="remove" aria-label="Жолды өшіру">×</button></div>`
+}
+function saveNote(d){write(key+'note.'+d.dataset.notebook,Array.from(d.querySelectorAll('input'),el=>el.value))}
+function field(v,prompt='Жауап',id='s9value'){
+ return `<div class="qfields"><label><span class="mp-field-label">${esc(prompt)}</span><input type="text" data-v9="1" maxlength="130" value="${esc(v)}" spellcheck="false" autocomplete="off" inputmode="${MathPad.mode()}" id="${id}" aria-label="${esc(prompt)}" placeholder="Жауабыңды жаз"><span class="am-preview" aria-live="polite">${notation(v)}</span></label></div>${MathPad.panel(1,'steps')}`
+}
+let env=null;
+function fresh(q){return {id:q.id,i:0,answers:['','',''],status:['','',''],tries:[0,0,0],hint:[false,false,false]}}
+const tally=s=>s.status.filter(v=>v==='ok').length;
+function enter(g,k,go,j){
+ const id=key+'choose.'+g+'_'+k;
+ if(j===undefined)j=read(id,0);
+ if(![0,1,2].includes(j))j=0;
+ const q=lesson(g,k,j),saved=read(key+q.id,null);
+ let s=saved&&saved.id===q.id&&Array.isArray(saved.answers)&&q.steps[saved.i]?saved:fresh(q);
+ env={g,k,go,q,s};write(id,j);
+ return '<section id="s9stage">'+screen()+'</section>'
+}
+function gradeBook(g){
+ let pr=progress(g),keys=course(g).ks,sum=0,active=[];
+ for(let k of keys){
+  let best=[0,1,2].map(j=>pr[g+'_'+k+'_'+j]||0),t=best.reduce((x,y)=>x+y,0);
+  sum+=t;if(t)active.push(`<a href="${course(g).go(k,'steps')}"><b>${esc(k)}</b> · ${t}/9</a>`)
+ }
+ return `<section class="qhome s9res"><div class="s9row"><h2>${mark} Қадамдап шешу</h2><b>${sum} / ${keys.length*9} балл</b></div><p>Әр нұсқаның ең жоғары ұпайы сақталады. Жаттығудағы XP бөлек есептеледі.</p><div class="s9links">${active.join('')||`<a href="${course(g).go(keys[0],'steps')}">Алғашқы есепті ашу →</a>`}</div></section>`
+}
+function save(){
+ let {g,s,q}=env;write(key+q.id,s);let p=progress(g),v=tally(s);
+ if((p[q.id]||0)<v){p[q.id]=v;write(mapKey(g),p)}
+}
+function screen(){
+ const {g,k,q,s,go}=env,i=s.i,r=q.steps[i],state=s.status[i],earned=tally(s),best=progress(g),done=s.status.every(x=>x==='ok'||x==='seen'),locked=state==='ok'||state==='seen';
+ let next=[1,2,3].map(n=>(i+n)%3).find(n=>!['ok','seen'].includes(s.status[n]));
+ let feed=state==='bad'?judge(r,s.answers[i]):'',body=locked?`<div class="s9final ${state==='ok'?'won':'seen'}"><b>${state==='ok'?'✓ Дұрыс · 1 балл':'Үлгі жауап · 0 балл'}</b><div class="s9formula">${notation(state==='ok'?s.answers[i]:r.a)}</div><p>${AtlasMath.text(r.h)}</p></div>`:
+ `<div id="qanswer">${field(s.answers[i],stepsKind[r.kind])}</div>`;
+ return `<div class="s9toolbar"><div class="s9choices" aria-label="Есеп нұсқасы">${[0,1,2].map(j=>b9('variant',st(j)+' нұсқа'+((best[g+'_'+k+'_'+j]||0)===3?' ✓':''),j,j===q.j?'s9on':'')).join('')}</div><a href="${go(k,'control')}/steps">${icon('test',17)} Қадамдық бақылау →</a></div>
+ <article class="qcard s9problem"><div class="s9row"><b>ЕСЕП · ${st(q.j)} НҰСҚА</b><strong>${earned} / 3 балл</strong></div><h2>${AtlasMath.text(q.p)}</h2>
+ <div class="s9meter">${s.status.map((o,n)=>`<i class="${o==='ok'?'won':o==='seen'?'seen':i===n?'now':''}"></i>`).join('')}</div></article>
+ <div class="s9grid"><aside class="qcard s9side"><div class="s9row"><h3>Шешу жолы</h3><small>3 қадам</small></div><div class="s9items">
+ ${q.steps.map((r,n)=>{let h=s.status[n],won=h==='ok',seen=h==='seen';return `<button type="button" data-s9="pick" data-num="${n}" class="s9pick ${i===n?'active':''} ${won?'won':seen?'seen':''}" aria-current="${i===n?'step':'false'}"><b>${won?'✓':n+1}</b><span><span class="s9cap">${n+1}-қадам</span><span class="s9name">${AtlasMath.text(r.l)}</span><small>${won?'1 / 1 балл':seen?'Үлгі · 0 / 1':h==='bad'?'Қайта тексер':s.answers[n]?'Жазылды':'1 балл'}</small></span></button>`}).join('')}</div>
+ <p class="s9mut">Қадамдарды кез келген ретпен орындауға болады. Дұрыс қадамның балы сақталады.</p>
+ <div class="s9best">Үздік нәтиже <b>${best[q.id]||0} / 3</b></div></aside>
+ <article class="qcard s9work"><div class="s9row"><b class="s9label">${i+1}-ҚАДАМ</b><small>${s.tries[i]?'Тексеру саны · '+s.tries[i]:'1 балл'}</small></div>
+ <h3>${AtlasMath.text(r.l)}</h3><form id="s9form" novalidate>${body}
+ <div id="s9feed" role="status">${feed?`<p class="s9bad">${AtlasMath.text(feed)}</p>`:s.hint[i]&&!locked?`<p class="s9hint">${AtlasMath.text(r.h)}</p>`:''}</div>
+ <div class="s9actions">${locked?(done?'':b9('pick','Келесі қадам →',next,'s9main')):`<button class="s9btn s9main" type="submit">Қадамды тексеру</button>${b9('hint','Ишара') }${b9('pick','Өткізу →',(i+1)%3,'s9soft')}`}</div>
+ ${locked?'':`<details class="s9solution"><summary>Үлгі жауапты көру</summary><p>Үлгіні ашсаң, осы әрекетте бұл қадамға балл берілмейді.</p>${b9('show','Жауапты ашу · 0 балл')}</details>`}
+ </form>
+ ${done?`<div class="s9summary"><strong>${earned===3?'Барлық қадам дұрыс!':'Жұмыс аяқталды'} · ${earned}/3</strong>${q.steps.map((r,n)=>`<div class="s9solrow"><span>${n+1}. ${notation(s.status[n]==='ok'?s.answers[n]:r.a)}</span><b>${s.status[n]==='ok'?'1':'0'}/1</b></div>`).join('')}<div class="s9actions">${b9('retry','Қайта шығару') }${b9('variant','Келесі нұсқа →',(q.j+1)%3,'s9main')}</div></div>`:''}
+ </article></div>`
+}
+function paint(){
+ const stg=$('s9stage');if(!stg)return;
+ save();stg.innerHTML=screen();
+ const top=stg.querySelector('.s9work').getBoundingClientRect().top;
+ if(top<0||top>window.innerHeight*.72)stg.querySelector('.s9work').scrollIntoView({block:'start'});
+}
+function act(a,n,el){
+ if(a==='symbols'){
+  let root=el.closest('.s9symbols');root.querySelectorAll('.s9keys').forEach((it,i)=>it.hidden=i!==n);
+  root.querySelectorAll('.s9tabs button').forEach((it,i)=>it.setAttribute('aria-pressed',String(i===n)));return
+ }
+ const note=el.closest('.s9draft');
+ if(note){
+  let lines=note.querySelector('.s9lines');if(lines.querySelector('input:disabled'))return;
+  if(a==='add'){
+   if(lines.childElementCount>=12)return notify('Дәптерде 12 жол бар.');
+   lines.insertAdjacentHTML('beforeend',line('',lines.childElementCount));lines.lastElementChild.querySelector('input').focus()
+  }
+  if(a==='remove'){
+   let li=el.closest('.s9line');
+   if(lines.childElementCount===1)lines.innerHTML=line('',0);else li.remove();
+   Array.from(lines.children).forEach((e,i)=>{e.querySelector('b').textContent=i+1;e.querySelector('input').setAttribute('aria-label',i+1+'-жол')});
+   lines.lastElementChild.querySelector('input').focus()
+  }
+  if(a==='backanswer'){note.open=false;document.querySelector('#qanswer .qfields input').focus()}
+  saveNote(note);return
+ }
+ if(!env||!$('s9stage'))return;
+ let {q,s,g,k,go}=env,i=s.i;
+ if(a==='variant')enter(g,k,go,n);
+ if(a==='pick')s.i=n;
+ if(a==='retry')env.s=fresh(q);
+ if(a==='hint')s.hint[i]=true;
+ if(a==='show')s.status[i]='seen';
+ if(a==='check'){
+  if(!$('s9value'))return;
+  let v=$('s9value').value.trim();s.answers[i]=v;s.tries[i]++;
+  s.status[i]=judge(q.steps[i],v)?'bad':'ok';
+ }
+ paint()
+}
+function boot(){
+ if(!document.documentElement)return;
+ if(location.protocol==='https:'&&$('storeHint'))$('storeHint').insertAdjacentHTML('beforebegin','<a class="s9offline" href="./index.html?v=9" download="Algebra_7-9_V9.html">↓ Офлайн нұсқаны жүктеу</a>');
+ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.dataset?.note&&!e.target.value.includes('□')){e.preventDefault();const li=e.target.closest('.s9line'),next=li.nextElementSibling?.querySelector('input');if(next)next.focus();else li.closest('.s9draft').querySelector('[data-s9="add"]').click()}});
+ document.addEventListener('submit',e=>{if(e.target.id==='s9form'){e.preventDefault();act('check',0,e.target)}});
+ document.addEventListener('click',e=>{let b=e.target.closest?.('[data-s9]');if(b){e.preventDefault();act(b.dataset.s9,+b.dataset.num,b)}});
+ document.addEventListener('input',e=>{
+  if(e.target.dataset?.note){saveNote(e.target.closest('.s9draft'));return}
+  if(e.target.id!=='s9value'||!env)return;
+  let {s}=env;s.answers[s.i]=e.target.value;
+  if(s.status[s.i]==='bad'){s.status[s.i]='';$('s9feed').innerHTML=''}
+  save()
+ });
+ document.addEventListener('toggle',e=>{
+  let d=e.target;if(!d.matches?.('.s9draft'))return;
+  if(d.open)d.querySelector('input')?.focus({preventScroll:true});else document.querySelector('#qanswer .qfields input')?.focus({preventScroll:true})
+ },true)
+}
+
+
+
+function prepare(ctx){
+ const by={};
+ for(let k of course(ctx.G).ks)for(let j=0;j<3;j++){
+  let q=lesson(ctx.G,k,j);
+  q.steps.forEach((row,i)=>{
+   let id='s9_'+q.id+'_'+i;
+   by[id]={m:'v9',id,k,d:i,row,a:[row.a],p:q.p+' '+row.l,q};
+  })
+ }
+ Object.assign(ctx,{by,types:{...ctx.types,v9:'Қадамдық бағалау · 1 балл'},
+  present:q=>field('',stepsKind[q.row.kind],'qv0'),
+  correct:(q,a)=>!judge(q.row,a[0]),
+  solution:q=>`<div class="s9sol"><b>Үлгі жауап</b><span class="s9formula">${notation(q.row.a)}</span><p>${AtlasMath.text(q.row.h)}</p></div>`
+ })
+}
+function choose(ctx,c){
+ const {K,parts,scopes,mix,G,by}=ctx;
+ const keys=c.sc==='lesson'?[K]:c.sc==='exam'?parts(+K[0]):scopes[c.sc].flatMap(parts);
+ let results=[],pool=[],versions={};
+ for(let n=0;n<c.n/3;n++){
+  if(!pool.length)pool=mix(keys);
+  const k=pool.pop(),j=(versions[k]=versions[k]||mix([0,1,2])).pop();
+  for(let i=0;i<3;i++)results.push(by['s9_'+G+'_'+k+'_'+j+'_'+i])
+ }
+ return results
+}
+function prior(run,q){
+ let i=run.i,n=i%3;
+ return `<h2>${AtlasMath.text(q.q.p)}</h2>${!n?'':'<div class="s9prev">'+run.answers.slice(i-n,i).map((a,j)=>'<div>'+(j+1)+'-қадам · '+(a[0]?notation(a[0]):'—')+'</div>').join('')+'</div>'}<h3>${AtlasMath.text(q.row.l)}</h3>`
+}
+function breakdown(r){
+ if(!r.steps)return '';
+ let s='';
+ for(let i=0;i<r.steps.length;i+=3){
+  let rows=r.steps.slice(i,i+3);
+  s+=`<div class="s9score"><b>${1+i/3}-есеп · ${esc(rows[0][0])}</b><div>${rows.map(([k,n],j)=>`<span class="${n===1?'won':''}">${j+1} · ${n<0?'бос':n+'/1'}</span>`).join('')}</div><b>${rows.filter(o=>o[1]===1).length} / 3</b></div>`
+ }
+ return '<div class="s9report"><h3>Қадамдар бойынша балл</h3>'+s+'</div>'
+}
+function validSteps(r){
+ if(r.steps===undefined)return r.total!==3;
+ return [3,6,9].includes(r.total)&&Array.isArray(r.steps)&&r.steps.length===r.total&&
+  r.steps.every((a,i)=>Array.isArray(a)&&a.length===2&&course(r.G).ks.includes(a[0])&&a[0]===r.steps[i-i%3][0]&&[-1,0,1].includes(a[1]))&&
+  r.steps.filter(x=>x[1]===1).length===r.score&&r.steps.filter(x=>x[1]>=0).length===r.answered
+}
+return {lesson,judge,notation,num,enter,gradeBook,symbols,notebook,field,mark,boot,prepare,choose,prior,breakdown,validSteps}
+
+
+})();
 const Quest=createQuest(7), Quest8=createQuest(8), Quest9=createQuest(9);
 function route(){
  if(Watch.hold())return;
@@ -3554,7 +4175,7 @@ if(!location.hash){
  try{history.replaceState(null,'',Quest9.go('1.1'))}catch(e){location.hash=Quest9.go('1.1')}
 }
 window.addEventListener('hashchange',()=>set('atlas.g',String(grade)));
-MathPad.boot();Watch.boot();route();set('atlas.g',String(grade));
+MathPad.boot();Watch.boot();V9.boot();route();set('atlas.g',String(grade));
 </script></body></html>
 
 <!--
