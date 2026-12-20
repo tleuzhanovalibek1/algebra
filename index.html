@@ -1826,7 +1826,7 @@ body.lxOpen{overflow:hidden}
  <h2><span class="amath"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" displaystyle="true"><mrow><msup><mi mathvariant="normal">𝑥</mi><mrow><mn>2</mn></mrow></msup><mo lspace="0.175em" rspace="0.175em" stretchy="false">−</mo><mn>8</mn><mi mathvariant="normal">𝑥</mi><mo lspace="0.175em" rspace="0.175em" stretchy="false">+</mo><mn>12</mn><mo lspace="0.235em" rspace="0.235em" stretchy="false">=</mo><mn>0</mn></mrow></math></span> түбірлерін өсу ретімен геометриялық прогрессияның алғашқы екі мүшесі деп ал. Үшінші мүшені тап.</h2><div aria-live="polite" class="qeSolution"><div class="qeRow"><b>1</b><div><span class="amath"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" displaystyle="true"><mrow><mrow><mo lspace="0em" rspace="0em" stretchy="false">(</mo><mrow><mi mathvariant="normal">𝑥</mi><mo lspace="0.175em" rspace="0.175em" stretchy="false">−</mo><mn>2</mn></mrow><mo lspace="0em" rspace="0em" stretchy="false">)</mo></mrow><mrow><mo lspace="0em" rspace="0em" stretchy="false">(</mo><mrow><mi mathvariant="normal">𝑥</mi><mo lspace="0.175em" rspace="0.175em" stretchy="false">−</mo><mn>6</mn></mrow><mo lspace="0em" rspace="0em" stretchy="false">)</mo></mrow></mrow></math><wbr><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" displaystyle="true"><mrow><mo lspace="0.235em" rspace="0.235em" stretchy="false">=</mo><mn>0</mn></mrow></math></wbr></span> болғандықтан, мүшелері 2 және 6.</div></div><div class="qeRow"><b>2</b><div>Еселік <span class="amath afrac"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" displaystyle="true"><mrow><mfrac><mrow><mn>6</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo lspace="0.235em" rspace="0.235em" stretchy="false">=</mo><mn>3</mn></mrow></math></span>.</div></div>
  <div class="qeResult"><strong> Жауабы</strong><div>Үшінші мүше <span class="amath"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" displaystyle="true"><mrow><mn>6</mn><mo lspace="0.15em" rspace="0.15em" stretchy="false">·</mo><mn>3</mn><mo lspace="0.235em" rspace="0.235em" stretchy="false">=</mo><mn>18</mn></mrow></math></span>.</div></div></div>
  </article></div></details></div></div></main>
-<footer class="wrap"><span>Алгебра атласы &nbsp; · &nbsp; 7–9-сыныптар &nbsp; · &nbsp; 10-нұсқа</span><span id="storeHint"></span></footer>
+<footer class="wrap"><span>Алгебра атласы &nbsp; · &nbsp; 7–9-сыныптар &nbsp; · &nbsp; 10.2-нұсқа</span><span id="storeHint"></span></footer>
 </div>
 <section id="viewer" hidden aria-label="Сабақ терезесі"><div id="viewerbar"></div><div id="screen"></div></section>
 <dialog id="contents"><div class="book-top"><b id="tocTitle">МАЗМҰНЫ</b><button class="ico" id="closeBook" aria-label="Жабу">×</button></div><div id="toc"></div></dialog><dialog id="search" aria-label="Тақырып іздеу"><div class="field"><span id="lens"></span><input id="q" type="search" autocomplete="off" placeholder="Тақырып немесе тарау атауы" aria-label="Тақырып немесе тарау атауы"><button class="ico" id="exit" aria-label="Жабу"></button></div>
@@ -4602,7 +4602,7 @@ function act(a,n,el){
 }
 function boot(){
  if(!document.documentElement)return;
- if(location.protocol==='https:'&&$('storeHint'))$('storeHint').insertAdjacentHTML('beforebegin','<a class="s9offline" href="./index.html?v=10" download="Algebra_7-9_V10.html">↓ Офлайн нұсқаны жүктеу</a>');
+ if(location.protocol==='https:'&&$('storeHint'))$('storeHint').insertAdjacentHTML('beforebegin','<a class="s9offline" href="./index.html?v=10.2" download="Atlas_10_2.html">↓ Офлайн нұсқаны жүктеу</a>');
  document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.dataset?.note&&!e.target.value.includes('□')){e.preventDefault();const li=e.target.closest('.s9line'),next=li.nextElementSibling?.querySelector('input');if(next)next.focus();else li.closest('.s9draft').querySelector('[data-s9="add"]').click()}});
  document.addEventListener('submit',e=>{if(e.target.id==='s9form'){e.preventDefault();act('check',0,e.target)}});
  document.addEventListener('click',e=>{let b=e.target.closest?.('[data-s9]');if(b){e.preventDefault();act(b.dataset.s9,+b.dataset.num,b)}});
@@ -5322,7 +5322,7 @@ function formula(){
 }
 function resetView(){A.cx=A.cy=0;A.zoom=1;A.probe=null}
 async function share(){
- let url='https://tleuzhanovalibek1.github.io/algebra/?v=10'+A.base+'/'+A.id+'/'+encodeURIComponent(JSON.stringify({v:A.v,expr:A.expr,goal:A.goal,probe:A.probe,zoom:A.zoom,cx:A.cx,cy:A.cy}));
+ let url='https://tleuzhanovalibek1.github.io/algebra/?v=10.2'+A.base+'/'+A.id+'/'+encodeURIComponent(JSON.stringify({v:A.v,expr:A.expr,goal:A.goal,probe:A.probe,zoom:A.zoom,cx:A.cx,cy:A.cy}));
  try{await navigator.clipboard.writeText(url);notify('Модель параметрлері бар сілтеме көшірілді.')}catch{window.prompt('Модель сілтемесі',url)}
 }
 function board(on){
