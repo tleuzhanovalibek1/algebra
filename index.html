@@ -2,7 +2,7 @@
 <html lang="kk">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Алгебра атласы · 7–9-сыныптар</title>
+<title>Алгебра атласы · 7–9-сыныптар · 10.3</title>
 <meta property="og:title" content="Алгебра атласы · 7–9-сыныптар">
 <meta property="og:description" content="96 интерактивті сабақ. Теория, қадамдық мысалдар, зертханалар және деңгейлік жаттығулар.">
 <meta property="og:type" content="website">
@@ -1407,6 +1407,147 @@ body.lxOpen{overflow:hidden}
 #qstage .qtitle .qtabs .qbtn:focus-visible{outline-offset:-3px}
 @media(max-width:380px){#main #qstage .lxBar .lxNav .lxBtn{column-gap:3px;font-size:.7rem}#main #qstage .lxBar .lxNav{gap:4px}}
 
+</style><style id="atlas-focus">
+/* Keep one quiet toolbar above the current page. */
+#afMenu,#afStatus,#afContext,.af #afMode,#afDrawer:not([open]),.af .top #nav{display:none}
+#afMode,#afMenu,#afStatus,#afList,#afClose{color:var(--ink);border:0;align-items:center;background:transparent;justify-content:center;min-height:40px;min-width:40px;gap:8px;border-radius:10px;cursor:pointer;font:650 14px/1.2 Inter,Arial,sans-serif}
+#afMode,.af #afMenu,.af #afList,.af #afContext,.af body:has(#qstage .qtabs):has(.au-tools .ag-strip) #afStatus,#afClose{display:flex}
+#afMode{flex:none;color:var(--sub);padding:0;border:1px solid var(--line)}
+.af #shell .topin{height:66px;display:flex;flex-flow:row nowrap;align-items:center;gap:12px;padding:0;justify-content:flex-start}
+.af #shell .logo{margin:0;flex:none;font-size:1.16rem}
+.af #shell .logo svg{width:32px;height:32px}
+.af #afContext{align-items:center;gap:7px;margin:0 auto 0 5px;padding-left:14px;border-left:1px solid var(--line)}
+#afContext .au-grade,#afList,#afMenu{font-size:.9rem;padding:7px 10px;font-weight:650;border:0}
+#afList{color:var(--primary)}
+#afStatus{padding:4px 6px;color:var(--sub);font-size:.765rem;font-weight:500;gap:6px}
+#afStatus svg{width:16px}
+.af #find{margin:0;min-height:40px;min-width:40px;padding:6px 10px;gap:8px;display:flex;align-items:center;justify-content:center;background:transparent;border:0;color:var(--ink);font-weight:550}
+.af #find kbd{display:none}
+#afMenu:is(:hover,:focus-visible),#afMode:hover,#afList:hover,#afStatus:hover,#afClose:hover,.af #find:hover,#afContext .au-grade:hover{color:var(--primary);background:var(--au-soft)}
+/* Utility drawer */
+#afDrawer{padding:18px 20px;width:min(410px,calc(100% - 24px));max-width:100vw;max-height:calc(100dvh - 36px);margin:0;position:fixed;inset:16px max(12px,calc((100vw - 1180px)/2)) auto auto;border:1px solid var(--line);border-radius:21px;box-shadow:0 12px 64px #12113226;color:var(--ink);overflow:auto;background:white;overscroll-behavior:contain}
+#afDrawer::backdrop{background:#15122d40}
+body:has(#afDrawer[open]){overflow:hidden}
+.afDtop,.afStats{display:flex;align-items:center;gap:8px}
+.afDtop{justify-content:space-between}
+.afDtop h2{margin:0 8px;font-size:1.22rem}
+.afStats{padding:14px 7px 6px;font-size:.8rem}
+.afStats span{padding:5px 8px;border-radius:7px;white-space:nowrap;font-weight:600}
+.afStats span:last-child{margin-left:auto;color:var(--primary)}
+.afL{padding:7px 0;display:grid;gap:1px;border-top:1px solid var(--line)}
+.afL :is(a,button),#afDrawer #at10card>summary{display:flex;align-items:center;gap:12px;color:var(--ink);padding:11px 10px;border:0;background:none;font:600 .91rem/1.4 Inter,Arial,sans-serif;width:100%;cursor:pointer;text-align:left;text-decoration:none;border-radius:10px;min-height:44px}
+.afL svg,#afDrawer #at10card>summary svg{color:var(--sub);flex:none;width:19px;height:19px}
+.afL :is(a,button):hover,#afDrawer #at10card>summary:hover,.afL a[aria-current=page]{background:var(--light);color:var(--primary)}
+#afDrawer #at10card{background:white;box-shadow:none;border:0;border-radius:0;border-block:1px solid var(--line);margin:0;padding:6px 0}
+#afDrawer #at10card>summary svg:last-child{margin-left:auto;width:15px}
+#afDrawer #at10card p{background:var(--au-canvas);font-size:1rem}
+#afDrawer #at10card nav a{background:var(--light);color:var(--primary)}
+#afDrawer .afL #afFull{color:var(--primary)}
+/* Lesson */
+.af body:not(.ag-running) #ag-water{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));grid-auto-rows:310px;opacity:.029!important}
+.af #qstage:has(.qtabs)>.qbar,.af #qstage:has(.qtabs)>.au-tools,.af #qstage .qtitle:has(.qtabs) :is(small,.atlas-scene,.au-score),.af #qstage .qtitle:has(.qtabs):before{display:none}
+.af #qstage:has(.qtabs){padding:24px 0 30px}
+.af #qstage .qtitle:has(.qtabs){background:none;border:0;overflow:visible;box-shadow:none;color:var(--ink);border-radius:0;margin:0 0 20px}
+.af #qstage .qtitle:has(.qtabs)>h1{color:var(--ink);font-size:clamp(1.36rem,2.1vw,1.82rem);font-weight:700;margin:0;letter-spacing:-.03em;line-height:1.3;max-width:none;padding:0 0 14px;text-wrap:pretty}
+.af #qstage .qtitle:has(.qtabs)>h1 .amath{color:var(--ink)}
+.af #qstage .qtitle .qtabs{border:0;background:transparent;box-shadow:inset 0 -1px var(--line);border-radius:0;padding:0;grid-template-columns:repeat(5,max-content);gap:clamp(10px,2.4vw,36px);justify-content:start}
+.af #qstage .qtitle .qtabs .qbtn{border:0;border-bottom:3px solid transparent;border-radius:0;background:none;color:#535c78;box-shadow:none;min-height:46px;gap:8px;padding:6px 3px 11px;font-weight:600;font-size:.94rem}
+.af #qstage .qtitle .qtabs .qbtn:is(:hover,.qactive){color:var(--primary);background:none;border-color:var(--primary);box-shadow:none}
+.af #qstage .qtitle .qtabs .qbtn svg{width:18px;height:18px}
+.af #qstage .qtitle .qtabs .qbtn:not(.qactive):hover{border-color:#c8c5eb}
+.af #main :is(.qeGrid,.qcolumns,.qbody){margin-top:0}
+.af #main .qcard{border-color:#e5e6f1;box-shadow:none}
+.af #main .qeConcept .qeHead .qePen{color:var(--sub);background:transparent}
+.af #main .qeConcept .qeHead .qePen[aria-pressed=true]{color:var(--primary);background:var(--light)}
+.af #main .qeConcept .qeHead .qePen:hover{background:var(--light)}
+.af #main .qbottom a[href*="/pairs/"]:is(.qbtn):where(:not(:only-child)){display:inline-flex}
+.af #qstage:has(.qbody a[href*="/pairs/"]) .qbottom a[href*="/pairs/"]{display:none!important}
+.af #main .qeGrid .qwide[href*="/task/"]:not(.qmain){display:none}
+.af #main .qbody .qePaper .qeHead{flex-wrap:wrap}
+.af #main .qbody .qeKey{box-shadow:none}
+.af #main .qbody .qeNotice{box-shadow:none}
+.af #main .qbottom{gap:8px;flex-wrap:wrap}
+.af #main .afNext{margin-left:auto}
+.af #main #qstage .ag-between.au-est{margin-top:0}
+/* Chapters */
+.af #banner{display:none}
+.af #main>.body,.af #main>.qhome,.af #main>.layout{margin-top:24px}
+.af #main .body .qhome:has(.qtools){display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:0;background:none;border:0;box-shadow:none;gap:10px;margin:0 0 16px}
+.af #main .body .qhome:has(.qtools)>.qhline:first-child,.af #main .body .qhome:has(.qtools)>.qprogress,.af #main .body .qhome:has(.qtools)>.qhline>div{display:none}
+.af #main .body .qhome:has(.qtools)>.qhline{margin:0;padding:0;width:auto;order:1}
+.af #main .body .qhome:has(.qtools) .qmain{margin:0;font-size:.87rem;padding:10px 14px;min-height:39px}
+.af #main .body .qhome:has(.qtools):has(.afExtras[open])>.qhline{order:0}
+.afExtras>summary{display:none}
+.af .afExtras>summary{display:flex;cursor:pointer;align-items:center;gap:8px;min-height:40px;padding:7px 12px;border:1px solid var(--line);background:white;border-radius:10px;color:var(--sub);font-weight:600;font-size:.85rem;list-style:none}
+.af .afExtras>summary::-webkit-details-marker{display:none}
+.af .afExtras>summary svg{flex:none}
+.af .afExtras[open]>summary svg{transform:rotate(180deg)}
+.af .afExtras[open] .qtools{padding:10px 0 0}
+.af #main .body .sectionhead{margin-top:0}
+.af #main .lessonlink .enter{background:none;border:0;min-width:20px;color:var(--primary);padding-inline:2px}
+.af #main .lessonlink .enter span{display:none}
+.af #main .lessonlink{box-shadow:none}
+.af #main .sideStatus{margin-top:14px}
+@media(max-width:1100px){.af #find span{display:none}.af #find{width:42px}.af #shell .topin{gap:8px}}
+@media(max-width:895px){.af #afMenu span{display:none}.af #shell .topin{gap:4px}.af #shell .logo span{display:none}.af #afContext{margin-left:0;padding-left:4px;border:0}.af #qstage .qtitle .qtabs{gap:9px;grid-template-columns:repeat(5,minmax(0,1fr))}.af #qstage .qtitle .qtabs .qbtn{font-size:.85rem;gap:5px;padding-inline:1px}.af #qstage .qtabs .au-long{display:none}.af #qstage .qtabs .au-short{display:inline}}
+@media(max-width:720px){
+ .af #shell .topin{height:58px;gap:3px}
+ .af #afContext{gap:2px;padding:0;margin-left:2px}
+ .af #afList span{display:none}
+ .af #afMenu,.af #afList,.af #find{min-width:36px;width:36px;padding:0}
+ #afContext .au-grade{font-size:.825rem;padding:4px 6px;gap:4px}
+ #afStatus{font-size:.675rem;gap:3px;padding:3px 1px;line-height:1.12;min-width:0;text-align:left}
+ #afStatus span{max-width:55px}
+ #afStatus svg{width:15px;flex:none}
+ .af #shell .logo svg{width:30px;height:30px}
+ .af #qstage:has(.qtabs){padding:15px 0 25px}
+ .af #qstage .qtitle:has(.qtabs){margin:0 0 14px}
+ .af #qstage .qtitle:has(.qtabs)>h1{font-size:clamp(1.08rem,4.83vw,1.4rem);padding:0 2px 11px;line-height:1.32;letter-spacing:-.025em}
+ .af #qstage .qtitle .qtabs{gap:2px;grid-template-columns:.9fr 1.16fr 1.03fr 1fr 1fr}
+ .af #qstage .qtitle .qtabs .qbtn{font-size:clamp(.6rem,2.9vw,.8rem);letter-spacing:-.02em;min-height:55px;flex-direction:column;line-height:1.3;padding:6px 0 9px;gap:5px;white-space:nowrap;border-bottom-width:2px}
+ .af #main>.body,.af #main>.qhome{margin-top:15px}
+ .af #main .body .qhome:has(.qtools) .qmain,.af .afExtras>summary{font-size:.78rem;padding:7px 9px;min-height:38px}
+ .af #main :is(.lessonlink,.leafbox){border-radius:12px}
+ .af #main .qeConcept .qeHead .qePen{font-size:0;padding:6px;gap:0}
+ .af #main .qeConcept .qeHead .qePen svg{width:17px;height:17px}
+ #afDrawer{padding:12px;top:12px}
+}
+@media(max-width:380px){.af #shell .topin{gap:1px}.af #afContext{margin-left:0}.af #afStatus svg{display:none}.af #afMenu,.af #afList,.af #find{min-width:33px;width:33px}.af #afContext .au-grade{font-size:.77rem;padding:2px 3px}.af #afStatus{font-size:.65rem}.af #main .body .qhome:has(.qtools) .qmain,.af .afExtras>summary{font-size:.716rem;padding:6px}.af #qstage .qtitle .qtabs .qbtn{font-size:2.77vw}.afStats span{font-size:.7rem;padding:5px}}
+
+
+.af #main .sidehead .tocBtn,.af #main .qbar .jump8 :is(.au-grade,.grade-index),.af #main .qbar .jump8 .qback:before{display:none}
+.af #main .qbar .jump8 .qback{display:inline-flex}
+.af #main .qbar .jump8 .qback:before{content:"←";display:inline;padding-right:7px}
+.af #main .body .lessonlink>.enter{background:none!important;color:var(--primary);min-width:30px;justify-content:center}
+.af #qstage .qtabs .qbtn:focus-visible,.af #afContext button:focus-visible,.af #afMenu:focus-visible,#afDrawer :focus-visible{outline:2px solid var(--primary);outline-offset:0}
+.af #qstage .qtitle:has(.qtabs)>h1 math{color:var(--ink)}
+.af #qstage .qtitle:has(.qtabs)>h1 .amath .katex{color:inherit}
+.af #main .qeConcept .qeHead .qePen{min-width:36px}
+.af #main .qeAfter + .qbody{margin-top:0}
+.af #main .body .qhome:has(.afExtras[open]) .afExtras{width:100%}
+.af #main .body .qhome:has(.afExtras[open]) .afExtras>summary{width:max-content}
+@media(max-width:720px){
+ .af #main .body aside .sidehead{display:none}
+ .af #main .body aside:has(#chapterSelect) #chapterSelect{margin:0}
+ .af #main .body aside{padding:0}
+}
+@media(max-width:380px){.af #qstage .qtitle .qtabs .qbtn{font-size:clamp(9.5px,3.1vw,11px)}}
+
+
+.afTitleSelect{display:contents}
+.afTitleSelect>.afChapLabel{display:none}
+@media(max-width:720px){
+ .af #main .body .afTitleSelect{display:block;position:relative;border-radius:12px;color:var(--ink);background:white;border:1px solid var(--line)}
+ .af #main .body .afTitleSelect:focus-within{outline:2px solid var(--primary);outline-offset:2px}
+ .af #main .body .afChapLabel{display:flex;gap:10px;align-items:center;padding:12px 13px;justify-content:space-between;font:700 1.02rem/1.4 Inter,Arial,sans-serif;letter-spacing:-.02em}
+ .af #main .body .afChapLabel svg{color:var(--primary);flex:none}
+ .af #main .body aside .afTitleSelect #chapterSelect{position:absolute;inset:0;display:block;width:100%;height:100%;opacity:0;cursor:pointer}
+ .af #main .body .sectionhead>h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .af #main .body .sectionhead:has(#allBtn[hidden]){display:none}
+ .af #main .body .sectionhead{margin:10px 0;min-height:0;padding:0}
+ .af #main .body #allBtn{font-size:.77rem;background:none;padding:4px;min-height:32px}
+}
+
 </style></head>
 <body>
 <div id="shell">
@@ -1826,7 +1967,7 @@ body.lxOpen{overflow:hidden}
  <h2><span class="amath"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" displaystyle="true"><mrow><msup><mi mathvariant="normal">𝑥</mi><mrow><mn>2</mn></mrow></msup><mo lspace="0.175em" rspace="0.175em" stretchy="false">−</mo><mn>8</mn><mi mathvariant="normal">𝑥</mi><mo lspace="0.175em" rspace="0.175em" stretchy="false">+</mo><mn>12</mn><mo lspace="0.235em" rspace="0.235em" stretchy="false">=</mo><mn>0</mn></mrow></math></span> түбірлерін өсу ретімен геометриялық прогрессияның алғашқы екі мүшесі деп ал. Үшінші мүшені тап.</h2><div aria-live="polite" class="qeSolution"><div class="qeRow"><b>1</b><div><span class="amath"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" displaystyle="true"><mrow><mrow><mo lspace="0em" rspace="0em" stretchy="false">(</mo><mrow><mi mathvariant="normal">𝑥</mi><mo lspace="0.175em" rspace="0.175em" stretchy="false">−</mo><mn>2</mn></mrow><mo lspace="0em" rspace="0em" stretchy="false">)</mo></mrow><mrow><mo lspace="0em" rspace="0em" stretchy="false">(</mo><mrow><mi mathvariant="normal">𝑥</mi><mo lspace="0.175em" rspace="0.175em" stretchy="false">−</mo><mn>6</mn></mrow><mo lspace="0em" rspace="0em" stretchy="false">)</mo></mrow></mrow></math><wbr><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" displaystyle="true"><mrow><mo lspace="0.235em" rspace="0.235em" stretchy="false">=</mo><mn>0</mn></mrow></math></wbr></span> болғандықтан, мүшелері 2 және 6.</div></div><div class="qeRow"><b>2</b><div>Еселік <span class="amath afrac"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" displaystyle="true"><mrow><mfrac><mrow><mn>6</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo lspace="0.235em" rspace="0.235em" stretchy="false">=</mo><mn>3</mn></mrow></math></span>.</div></div>
  <div class="qeResult"><strong> Жауабы</strong><div>Үшінші мүше <span class="amath"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" displaystyle="true"><mrow><mn>6</mn><mo lspace="0.15em" rspace="0.15em" stretchy="false">·</mo><mn>3</mn><mo lspace="0.235em" rspace="0.235em" stretchy="false">=</mo><mn>18</mn></mrow></math></span>.</div></div></div>
  </article></div></details></div></div></main>
-<footer class="wrap"><span>Алгебра атласы &nbsp; · &nbsp; 7–9-сыныптар &nbsp; · &nbsp; 10.2-нұсқа</span><span id="storeHint"></span></footer>
+<footer class="wrap"><span>Алгебра атласы &nbsp; · &nbsp; 7–9-сыныптар &nbsp; · &nbsp; 10.3-нұсқа</span><span id="storeHint"></span></footer>
 </div>
 <section id="viewer" hidden aria-label="Сабақ терезесі"><div id="viewerbar"></div><div id="screen"></div></section>
 <dialog id="contents"><div class="book-top"><b id="tocTitle">МАЗМҰНЫ</b><button class="ico" id="closeBook" aria-label="Жабу">×</button></div><div id="toc"></div></dialog><dialog id="search" aria-label="Тақырып іздеу"><div class="field"><span id="lens"></span><input id="q" type="search" autocomplete="off" placeholder="Тақырып немесе тарау атауы" aria-label="Тақырып немесе тарау атауы"><button class="ico" id="exit" aria-label="Жабу"></button></div>
@@ -1915,7 +2056,7 @@ function at10(g,k){
  <p>${AtlasMath.text(x.q)}</p>
  <details><summary>Жауап пен негіздемені ашу</summary><p>${AtlasMath.text(x.answer)}</p></details>
  <nav>${x.links.map((h,j)=>'<a href="'+h+'">'+['Зертхана','Теория','Қадамдар','Жаттығу'][j]+'</a>').join('')}</nav>
- <small>10.2 · ЖИ көмегімен әзірленді. Жауапты мұғаліммен бірге тексеріңіз.</small></details>`
+ <small>10.3 · ЖИ көмегімен әзірленді. Жауапты мұғаліммен бірге тексеріңіз.</small></details>`
 }
 // Chapter drawings share a grid and a fixed box so changing tabs never moves the title.
 function atlasScene(kind){
@@ -2138,6 +2279,7 @@ let grade=7,current=chapters[0],mode='study',active=null,returnPage='',scrollY0=
 function notify(s){$('toast').textContent=s;$('toast').hidden=false;clearTimeout(timer);timer=setTimeout(()=>$('toast').hidden=true,1900)}
 const fav=t=>`<button type="button" class="ico fav" data-save="${t.id}" aria-pressed="${saved.has(t.id)}" aria-label="${esc(t.label)} · ${saved.has(t.id)?'Таңдаулылардан алу':'Таңдаулыларға қосу'}" title="${saved.has(t.id)?'Таңдаулылардан алу':'Таңдаулыларға қосу'}">${icon('mark',19,saved.has(t.id))}</button>`;
 function header(){
+ FocusAtlas.headerInfo();
  $('logo').setAttribute('aria-label','Алгебра атласы · Сыныпты таңдау');
  $('logo').href=gradeLink(grade);
  $('nav').innerHTML=[['study','book','Сабақтар'],['studio','lab','Зертхана'],['saved','mark','Таңдаулылар'],['results','chart','Нәтижелерім']].map(([k,ic,name])=>`<a href="${k==='study'?gradeLink(grade):k==='studio'?Studio.home(grade):'#'+k+'/'+grade}" ${(location.hash.split('/')[2]==='lab'?'studio':mode)===k?'aria-current="page"':''}>${icon(ic,19)}${name}</a>`).join('');
@@ -2219,7 +2361,7 @@ function side(){
  let links=gradeChapters(grade).map(c=>`<a href="#${keyC(c)}" ${current===c?'aria-current="true"':''}><span class="type">${c.n}${grade===8&&c.n===6?"*":""}</span><span>${esc(c.name)}</span></a>`).join('');
  return `<aside><div class="sidehead"><h2>${grade===7?'Тараулар':'Бөлімдер'}</h2><button class="tocBtn" onclick="showBookIndex()">${icon('list',16)} Мазмұны</button></div>
  <div class="chapters">${links}</div>
- <select id="chapterSelect" aria-label="Бөлімді таңдау" onchange="location.hash=this.value">${gradeChapters(grade).map(c=>`<option value="${keyC(c)}" ${current===c?'selected':''}>${c.title}</option>`).join('')}</select>
+ <div class="afTitleSelect"><span class="afChapLabel" aria-hidden="true"> ${esc(current.title)}${icon('down',18)}</span><select id="chapterSelect"  aria-label="Бөлімді таңдау" onchange="location.hash=this.value">${gradeChapters(grade).map(c=>`<option value="${keyC(c)}" ${current===c?'selected':''}>${c.title}</option>`).join('')}</select></div>
  <div class="sideStatus">${t?`<a class="continue" href="${esc(last.link.startsWith(keyM(t.m))?'#'+last.link:href(t))}"><span>${icon('clock',17)} Соңғы сабақ</span><b>${esc(t.section?full(t.section):t.label)}</b><em>${icon('play',14,true)} Жалғастыру</em></a>`:''}
  <a class="overview" href="#results/${grade}"><div class="between"><b>Жаттығулар</b><strong>${d===n?100:Math.min(99,Math.round(d/n*100))}%</strong></div><progress value="${d}" max="${n}" aria-label="Орындалған тапсырмалар"></progress><span>${d} / ${n} тапсырма орындалды</span></a></div></aside>`;
 }
@@ -2557,7 +2699,7 @@ function dashboard(c){
  return `<section class="qhome"><div class="qhline"><div class="qflex">${stat()}</div><a class="qsmall" href="#results/${G}">Жетістіктерім →</a></div>
  <div class="qhline"><div><small>${c.n}${G===8&&c.n===6?'*':''}-${G===7?'тарау':'бөлім'} · ${seq.length} сабақ</small><h3>${AtlasMath.heading(full(X[last]))}</h3></div>${link((S.last===last||done(qs(last))?'Жалғастыру':'Сабақты бастау')+' →',go(last),'qmain')}</div>
  <div class="qflex qprogress">${meter(dt,total)}<small>${dt} / ${total}</small></div>
- <div class="qflex qtools">${link(icon('lab',18)+' Зертхана',go(last,'lab'))}${Watch.entry(go(last,'control'))}${link(icon('game',18)+' Жұлдыздар жарысы',go(last,'game'))}${link(icon('test',17)+(G===8&&c.n===6?' Қосымша сынақ':' БЖБ-ға дайындық'),go(last,'exam'))}${wrong().length?link('Қателер · '+wrong().length,go(last,'retry'),'qorange'):''}${link('ТЖБ · Жылдық сынақ',go(last,'tests'))}</div></section>`
+ <details class="afExtras" ${document.documentElement.classList.contains("af")?"":"open"}><summary>Ойындар мен сынақтар ${icon("down",16)}</summary><div class="qflex qtools">${link(icon('lab',18)+' Зертхана',go(last,'lab'))}${Watch.entry(go(last,'control'))}${link(icon('game',18)+' Жұлдыздар жарысы',go(last,'game'))}${link(icon('test',17)+(G===8&&c.n===6?' Қосымша сынақ':' БЖБ-ға дайындық'),go(last,'exam'))}${wrong().length?link('Қателер · '+wrong().length,go(last,'retry'),'qorange'):''}${link('ТЖБ · Жылдық сынақ',go(last,'tests'))}</div></details></section>`
 }
 function lessonLine(x){
  const d=done(qs(x.k));
@@ -4602,7 +4744,7 @@ function act(a,n,el){
 }
 function boot(){
  if(!document.documentElement)return;
- if(location.protocol==='https:'&&$('storeHint'))$('storeHint').insertAdjacentHTML('beforebegin','<a class="s9offline" href="./index.html?v=10.2" download="Atlas_10_2.html">↓ Офлайн нұсқаны жүктеу</a>');
+ if(location.protocol==='https:'&&$('storeHint'))$('storeHint').insertAdjacentHTML('beforebegin','<a class="s9offline" href="./index.html?v=10.3" download="Atlas_10_3.html">↓ Офлайн нұсқаны жүктеу</a>');
  document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.dataset?.note&&!e.target.value.includes('□')){e.preventDefault();const li=e.target.closest('.s9line'),next=li.nextElementSibling?.querySelector('input');if(next)next.focus();else li.closest('.s9draft').querySelector('[data-s9="add"]').click()}});
  document.addEventListener('submit',e=>{if(e.target.id==='s9form'){e.preventDefault();act('check',0,e.target)}});
  document.addEventListener('click',e=>{let b=e.target.closest?.('[data-s9]');if(b){e.preventDefault();act(b.dataset.s9,+b.dataset.num,b)}});
@@ -5322,7 +5464,7 @@ function formula(){
 }
 function resetView(){A.cx=A.cy=0;A.zoom=1;A.probe=null}
 async function share(){
- let url='https://tleuzhanovalibek1.github.io/algebra/?v=10.2'+A.base+'/'+A.id+'/'+encodeURIComponent(JSON.stringify({v:A.v,expr:A.expr,goal:A.goal,probe:A.probe,zoom:A.zoom,cx:A.cx,cy:A.cy}));
+ let url='https://tleuzhanovalibek1.github.io/algebra/?v=10.3'+A.base+'/'+A.id+'/'+encodeURIComponent(JSON.stringify({v:A.v,expr:A.expr,goal:A.goal,probe:A.probe,zoom:A.zoom,cx:A.cx,cy:A.cy}));
  try{await navigator.clipboard.writeText(url);notify('Модель параметрлері бар сілтеме көшірілді.')}catch{window.prompt('Модель сілтемесі',url)}
 }
 function board(on){
@@ -5501,6 +5643,63 @@ if(!location.hash){
  try{history.replaceState(null,'',Quest9.go('1.1'))}catch(e){location.hash=Quest9.go('1.1')}
 }
 window.addEventListener('hashchange',()=>set('atlas.g',String(grade)));
+
+/* Atlas 10.3 • оқу көрінісі */
+const FocusAtlas=(()=>{
+ const key='atlas.103.layout';
+ const root=document.documentElement;
+ const focus=on=>{root.classList.toggle('af',on);$('afMode').setAttribute('aria-pressed',String(on))};
+ const glyph=path=>`<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${path}"/></svg>`;
+ const hamburger=glyph('M3 6h18M3 12h18M3 18h18'), expand=glyph('M8 3H3v5M16 3h5v5M3 16v5h5M21 16v5h-5'), shrink=glyph('M3 8h5V3M16 3v5h5M3 16h5v5M21 16h-5v5'), cross=glyph('M6 6l12 12M18 6 6 18'),shield=glyph('M12 3L4 6v5c0 5 3 8 8 10 5-2 8-5 8-10V6L12 3ZM9 12l2 2 4-5');
+ $('nav').insertAdjacentHTML('beforebegin',`<div id="afContext"></div><button id="afStatus" type="button" aria-label="Көшіру шектелген. Беттен шығу тіркеледі. Толығырақ" title="Беттен шығу тіркеледі">${shield}<span>Шығу тіркеледі</span></button>`);
+ $('find').insertAdjacentHTML('afterend',`<button id="afMenu" type="button" aria-haspopup="dialog" aria-label="Мәзір" title="Мәзір">${hamburger}<span>Мәзір</span></button><button id="afMode" type="button" title="Ықшам көрініс" aria-label="Ықшам көрініс">${shrink}</button>`);
+ document.body.insertAdjacentHTML('beforeend',`<dialog id="afDrawer" aria-labelledby="afTitle"><div class="afDtop"><h2 id="afTitle">Мәзір</h2><button aria-label="Жабу" id="afClose" type="button">${cross}</button></div><div id="afLinks"></div><div id="afTeach"></div><div id="afOpts"></div></dialog>`);
+ const dlg=$('afDrawer');
+ focus(get(key)!=='full');
+ function changeMode(){
+   if(dlg.open)dlg.close();
+   const on=!root.classList.contains('af');
+   set(key,on?'study':'full');focus(on);document.querySelectorAll('.afExtras').forEach(d=>d.open=!on);
+   window.dispatchEvent(new Event('resize'));
+   (on?$('afMenu'):$('afMode')).focus({preventScroll:true});
+ }
+ function headerInfo(){
+  const ctx=$('afContext');
+  ctx.innerHTML=atlasGrade(grade)+`<button type="button" id="afList" title="Барлық сабақ" aria-label="Сабақтар тізімі" aria-haspopup="dialog">${icon('list',19)}<span>Сабақтар</span></button>`;
+  $('afList').onclick=()=>showBookIndex();
+ }
+ $('afMode').onclick=changeMode;
+ $('afStatus').onclick=()=>document.querySelector('#qstage .au-tools [data-ag="status"]')?.click();
+ $('afClose').onclick=()=>dlg.close();
+ dlg.addEventListener('click',event=>{
+   if(event.target.closest('a'))dlg.close();
+   if(event.target===dlg){const r=dlg.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dlg.close()}
+ });
+ const clearCard=()=>{
+  let card=$('afTeach').querySelector('#at10card');
+  if(card){card.querySelectorAll('details').forEach(d=>d.open=false);card.open=false;
+    let parent=document.querySelector('#qstage .au-tools');if(parent&&!parent.querySelector('#at10card')&&parent.closest('#qstage').querySelector('.qtabs'))parent.prepend(card);else card.remove()}
+ };
+ dlg.addEventListener('close',clearCard);
+ window.addEventListener('hashchange',()=>{if(dlg.open)dlg.close();$('afTeach').replaceChildren()});
+ $('afMenu').onclick=()=>{
+  if(document.body.classList.contains('ag-running'))return;
+  const q=sel=>document.querySelector('#main #qstage .qbar '+sel);
+  const fav=q('[data-qa="save"]'),copy=q('[data-copy]'),back=q('.jump8 .qback'),teacher=document.querySelector('#qstage #at10card');
+  const action=(id,ico,label)=>`<button type="button" id="${id}">${ico}<span>${label}</span></button>`;
+  const stats=[...document.querySelectorAll('#main :is(.qhome,.qbar) :is(.qtag,.qxp)')].slice(0,2).map(n=>n.outerHTML).join('');
+  $('afLinks').innerHTML=`<div class="afL">${$('nav').innerHTML}</div>`+(fav||copy||back?`<div class="afL">${back?`<a href="${back.getAttribute('href')}">${icon('list',19)}${esc(back.textContent)} сабақтары</a>`:''}${fav?action('afFav',icon('mark',19),fav.getAttribute('aria-pressed')==='true'?'Таңдаулыдан алу':'Таңдаулыға қосу'):''}${copy?action('afCopy',icon('chain',19),'Сабақ сілтемесін көшіру'):''}</div>`:'');
+  if(fav)$('afFav').onclick=()=>{dlg.close();fav.click()};
+  if(copy)$('afCopy').onclick=()=>{dlg.close();copy.click()};
+  if(teacher)$('afTeach').replaceChildren(teacher);
+  $('afOpts').innerHTML=(stats?`<a class="afStats" href="#results/${grade}">${stats}<span>Жетістіктерім →</span></a>`:'')+`<div class="afL">${action('afFull',expand,'Толық көрініс')}</div>`;
+  $('afFull').onclick=changeMode;
+  dlg.showModal();dlg.scrollTop=0;
+ };
+ return {headerInfo};
+})();
+
+
 MathPad.boot();Watch.boot();V9.boot();Studio.boot();route();set('atlas.g',String(grade));
 </script></body></html>
 
